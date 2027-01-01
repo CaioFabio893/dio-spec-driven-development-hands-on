@@ -1,9 +1,11 @@
 import { type EventBusService } from "../application/event-bus/event-bus.service.js";
+import { type GameEvent } from "../domain/events/game-events.js";
+import { type GameDefinition } from "../domain/games/game-definition.js";
 import {
-  GAME_TOPIC,
-  type GameEvent,
-  type GameTopic,
-} from "../domain/events/game-events.js";
+  gameOf,
+  isTelemetryTopic,
+  rejectionReason,
+} from "../domain/games/registry.js";
 
 export interface TimedEvent {
   event: GameEvent;
@@ -11,17 +13,9 @@ export interface TimedEvent {
 }
 
 export interface Fita {
+  game: GameDefinition;
   sessionId: string;
   timed: TimedEvent[];
-}
-
-const TELEMETRY_TOPICS: readonly string[] = Object.values(GAME_TOPIC).filter(
-  (topic): topic is Exclude<GameTopic, typeof GAME_TOPIC.profileChanged | typeof GAME_TOPIC.recommendations> =>
-    topic.startsWith("game/telemetry/"),
-);
-
-function isTelemetryTopic(topic: unknown): topic is GameTopic {
-  return typeof topic === "string" && TELEMETRY_TOPICS.includes(topic);
 }
 
 /**
@@ -30,6 +24,7 @@ function isTelemetryTopic(topic: unknown): topic is GameTopic {
  */
 export function parseFita(json: string): Fita {
   const raw = JSON.parse(json) as {
+    game?: string;
     sessionId?: unknown;
     entries?: unknown;
   };
@@ -39,25 +34,30 @@ export function parseFita(json: string): Fita {
   if (!Array.isArray(raw.entries)) {
     throw new Error("fita: entries deve ser uma lista");
   }
+  const game = gameOf(raw);
+  if (game === undefined) {
+    throw new Error(`fita: jogo desconhecido "${String(raw.game)}"`);
+  }
   const timed: TimedEvent[] = raw.entries.map((entry, i) => {
     const record = entry as { topic?: unknown; data?: unknown };
     if (!isTelemetryTopic(record.topic)) {
       throw new Error(`fita: tópico desconhecido na entrada ${i}`);
     }
-    const topic = record.topic as GameTopic;
-    return {
-      event: {
-        type: topic,
-        sessionId: raw.sessionId as string,
-        ts: 0,
-        data: (record.data ?? {}) as Record<string, unknown>,
-      } as unknown as GameEvent,
-      delayMs: typeof (entry as { delayMs?: unknown }).delayMs === "number"
-        ? (entry as { delayMs: number }).delayMs
-        : 0,
-    };
+    const event = {
+      type: record.topic,
+      game: game.slug,
+      sessionId: raw.sessionId as string,
+      ts: 0,
+      data: record.data ?? {},
+    } as GameEvent;
+    const motivo = rejectionReason(event);
+    if (motivo !== undefined) {
+      throw new Error(`fita: entrada ${i} (${record.topic}): ${motivo}`);
+    }
+    const { delayMs } = entry as { delayMs?: unknown };
+    return { event, delayMs: typeof delayMs === "number" ? delayMs : 0 };
   });
-  return { sessionId: raw.sessionId as string, timed };
+  return { game, sessionId: raw.sessionId, timed };
 }
 
 const sleep = (ms: number): Promise<void> =>
@@ -82,14 +82,10 @@ export async function runPlaythrough(
     elapsed += delayMs;
     const wait = speed > 0 ? delayMs / speed : 0;
     if (wait > 0) await sleep(wait);
-    bus.publish({
-      type: event.type,
-      sessionId: fita.sessionId,
-      ts: elapsed,
-      data: event.data,
-    } as unknown as GameEvent);
+    const atual = { ...event, ts: elapsed };
+    bus.publish(atual);
     await bus.drain();
-    published.push({ ...event, ts: elapsed });
+    published.push(atual);
   }
   return published;
 }

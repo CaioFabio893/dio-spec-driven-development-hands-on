@@ -7,9 +7,10 @@ import { GAME_TOPIC, type GameEvent } from "../src/domain/events/game-events.js"
 import {
   emptyWorldState,
   observeWorld,
-  progressionRecommendation,
+  recommend,
   type PlayerWorldState,
-} from "../src/domain/progression/progression-rules.js";
+} from "../src/domain/progression/progression-engine.js";
+import { superMarioWorld } from "../src/domain/games/super-mario-world/index.js";
 import { loadKnowledge } from "../src/infrastructure/knowledge/knowledge-loader.js";
 import { EventBusDouble } from "./helpers/event-bus-double.js";
 
@@ -48,15 +49,16 @@ describe("progressão: a dica acompanha o que o jogador já fez", () => {
   const concluir = (level: string, exit: string): void => {
     state = observeWorld(state, {
       type: GAME_TOPIC.levelCompleted,
+      sessionId: "s1",
       ts: 1,
-      data: { level, exit },
+      data: { level, exit, durationMs: 90_000 },
     });
   };
   const dica = (): string =>
-    progressionRecommendation(index, state)?.message ?? "";
+    recommend(superMarioWorld, index, state)?.message ?? "";
 
   beforeEach(() => {
-    state = emptyWorldState("s1", "casual");
+    state = emptyWorldState(superMarioWorld);
   });
 
   it("avança o objetivo quando o castelo é concluído", () => {
@@ -75,6 +77,7 @@ describe("progressão: a dica acompanha o que o jogador já fez", () => {
   it("para de dar a dica do chefe depois que o castelo foi concluído", () => {
     state = observeWorld(state, {
       type: GAME_TOPIC.bossEngaged,
+      sessionId: "s1",
       ts: 1,
       data: { boss: "iggy", level: "iggys-castle" },
     });

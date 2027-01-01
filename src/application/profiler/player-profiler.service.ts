@@ -1,9 +1,11 @@
 import { Inject, Injectable } from "@nestjs/common";
 import {
   GAME_TOPIC,
+  TELEMETRY_TOPICS,
   type GameEvent,
   type PlayerProfile,
 } from "../../domain/events/game-events.js";
+import { gameOf, sessionKey } from "../../domain/games/registry.js";
 import { EventBusService } from "../event-bus/event-bus.service.js";
 import {
   inferProfile,
@@ -20,7 +22,8 @@ interface ProfileSnapshot {
 /**
  * Assina a telemetria no construtor, agrega os sinais da sessão e publica
  * `game/profile_changed` — na primeira inferência (após o bootstrap) e em
- * mudanças. As regras de inferência são puras (`domain/profiler`).
+ * mudanças. As regras de inferência são puras (`domain/profiler`) e os
+ * limiares vêm do jogo do evento.
  */
 @Injectable()
 export class PlayerProfilerService {
@@ -30,22 +33,25 @@ export class PlayerProfilerService {
   constructor(
     @Inject(EventBusService) private readonly bus: EventBusService,
   ) {
-    this.bus.subscribe(GAME_TOPIC.areaEntered, (e) => this.onTelemetry(e));
-    this.bus.subscribe(GAME_TOPIC.levelStarted, (e) => this.onTelemetry(e));
-    this.bus.subscribe(GAME_TOPIC.levelCompleted, (e) => this.onTelemetry(e));
-    this.bus.subscribe(GAME_TOPIC.inventoryOpened, (e) => this.onTelemetry(e));
-    this.bus.subscribe(GAME_TOPIC.bossEngaged, (e) => this.onTelemetry(e));
+    for (const topic of TELEMETRY_TOPICS) {
+      this.bus.subscribe(topic, (e) => this.onTelemetry(e));
+    }
   }
 
   private onTelemetry(event: GameEvent): void {
-    const state = this.sessions.get(event.sessionId) ?? [];
-    const next = observe(state, event);
-    this.sessions.set(event.sessionId, next);
+    const game = gameOf(event);
+    if (game === undefined) return;
+    const key = sessionKey(game, event.sessionId);
+    const next = observe(this.sessions.get(key) ?? [], event);
+    this.sessions.set(key, next);
 
-    const result: ProfileResult | undefined = inferProfile(next);
+    const result: ProfileResult | undefined = inferProfile(
+      next,
+      game.profiling,
+    );
     if (!result) return;
 
-    const previous = this.inferred.get(event.sessionId);
+    const previous = this.inferred.get(key);
     if (previous?.profile === result.profile) return;
 
     const snapshot: ProfileSnapshot = {
@@ -53,9 +59,10 @@ export class PlayerProfilerService {
       confidence: result.confidence,
       signals: result.signals,
     };
-    this.inferred.set(event.sessionId, snapshot);
+    this.inferred.set(key, snapshot);
     this.bus.publish({
       type: GAME_TOPIC.profileChanged,
+      game: game.slug,
       sessionId: event.sessionId,
       ts: event.ts,
       data: snapshot,

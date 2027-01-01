@@ -58,7 +58,7 @@ const FIXTURE_INDEX: KnowledgeIndex = {
     ]),
     level("wendys-castle", "forest-of-illusion", "main", true, [{ kind: "normal", goesTo: "chocolate-island-1" }]),
   ],
-  switchPalaces: [],
+  extras: {},
   powerUps: [
     { id: "cape-feather", name: "Cape Feather", effect: "voo planado", recommendedFor: ["castelos"] },
   ],
@@ -75,7 +75,10 @@ describe("ProgressionAdvisor (pela seam do barramento)", () => {
   beforeEach(() => {
     recommendations = [];
     bus = new EventBusDouble();
-    new ProgressionAdvisorService(bus, FIXTURE_INDEX);
+    new ProgressionAdvisorService(
+      bus,
+      new Map([[FIXTURE_INDEX.game, FIXTURE_INDEX]]),
+    );
     bus.subscribe("game/recommendations", (e) => {
       const data = e.data as unknown as Omit<RecommendationView, "sessionId">;
       recommendations.push({ ...data, sessionId: e.sessionId });

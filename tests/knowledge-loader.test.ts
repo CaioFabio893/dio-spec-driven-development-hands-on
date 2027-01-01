@@ -126,7 +126,7 @@ describe("loadKnowledge — integração com as páginas reais de SMW", () => {
     expect(index.levels.length).toBeGreaterThanOrEqual(20);
     expect(index.powerUps).toHaveLength(3);
     expect(index.bosses).toHaveLength(5);
-    expect(index.switchPalaces.length).toBeGreaterThanOrEqual(2);
+    expect(index.extras["switch-palace"]?.length).toBeGreaterThanOrEqual(2);
   });
 
   it("responde o gating canônico validado na Super Mario Wiki", () => {

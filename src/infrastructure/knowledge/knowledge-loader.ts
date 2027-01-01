@@ -2,12 +2,18 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { parse as parseYaml } from "yaml";
 import {
+  COMMON_ENTITIES,
+  type GameDefinition,
+  type WikiContract,
+} from "../../domain/games/game-definition.js";
+import { findGame, GAMES } from "../../domain/games/registry.js";
+import {
   type KnowledgeArea,
-  type KnowledgeBoss,
+  type KnowledgeCatalog,
+  type KnowledgeEntity,
   type KnowledgeIndex,
   type KnowledgeLevel,
   type KnowledgePowerUp,
-  type KnowledgeSwitchPalace,
 } from "../../domain/knowledge/knowledge-index.js";
 
 export class KnowledgeLoaderError extends Error {
@@ -16,30 +22,6 @@ export class KnowledgeLoaderError extends Error {
     this.name = "KnowledgeLoaderError";
   }
 }
-
-const ENTITY_DIRS = [
-  "areas",
-  "levels",
-  "power-ups",
-  "bosses",
-  "switch-palaces",
-] as const;
-
-const REQUIRED_FIELDS: Record<string, readonly string[]> = {
-  area: ["id", "name", "order", "unlocks"],
-  level: ["id", "name", "area", "kind", "exits", "prerequisites", "rewards", "boss"],
-  "switch-palace": ["id", "name", "unlocks"],
-  "power-up": ["id", "name", "effect", "recommendedFor"],
-  boss: ["id", "name", "castle", "defeatedUnlocks"],
-};
-
-const TYPE_BY_DIR: Record<string, string> = {
-  areas: "area",
-  levels: "level",
-  "power-ups": "power-up",
-  bosses: "boss",
-  "switch-palaces": "switch-palace",
-};
 
 function toCamel(key: string): string {
   return key.replace(/-([a-z])/g, (_, c: string) => c.toUpperCase());
@@ -99,53 +81,68 @@ function requireFields(
   }
 }
 
-export function loadKnowledge(gameSlug: string, root = "openwiki"): KnowledgeIndex {
+/** Os tipos que o motor lê em campos próprios; os demais vão para `extras`. */
+const CORE_TYPES: ReadonlySet<string> = new Set(
+  Object.values(COMMON_ENTITIES).map((entity) => entity.type),
+);
+
+/**
+ * Lê a wiki de um jogo pelo contrato dele. Falha no primeiro arquivo fora do
+ * schema, com o caminho e o campo.
+ */
+export function loadKnowledge(
+  gameSlug: string,
+  root = "openwiki",
+  contract: WikiContract = findGame(gameSlug)?.wiki ?? {
+    entities: COMMON_ENTITIES,
+  },
+): KnowledgeIndex {
   const gameDir = join(root, gameSlug);
   if (!existsSync(gameDir)) {
     throw new KnowledgeLoaderError(`${gameDir}: base de conhecimento do jogo ausente`);
   }
 
-  const pages: {
-    type: string;
-    data: Record<string, unknown>;
-  }[] = [];
-
-  for (const dir of ENTITY_DIRS) {
+  const byType: Record<string, KnowledgeEntity[]> = {};
+  for (const [dir, { type: expectedType, requiredFields }] of Object.entries(
+    contract.entities,
+  )) {
+    const entities: KnowledgeEntity[] = (byType[expectedType] = []);
     const dirPath = join(gameDir, dir);
     if (!existsSync(dirPath)) continue;
     const files = readdirSync(dirPath).filter(
       (f) => f.endsWith(".md") && f !== "index.md",
     );
-    const expectedType = TYPE_BY_DIR[dir];
-    if (!expectedType) {
-      throw new KnowledgeLoaderError(
-        `${dirPath}: diretório de entidades desconhecido`,
-      );
-    }
     for (const file of files) {
       const path = join(dirPath, file);
-      const text = readFileSync(path, "utf8");
-      const data = schemaData(text, path);
-      const type = data["type"];
-      if (typeof type !== "string" || type !== expectedType) {
+      const data = schemaData(readFileSync(path, "utf8"), path);
+      if (data["type"] !== expectedType) {
         throw new KnowledgeLoaderError(
-          `${path}: "type" esperado "${expectedType}", recebido ${JSON.stringify(type)}`,
+          `${path}: "type" esperado "${expectedType}", recebido ${JSON.stringify(data["type"])}`,
         );
       }
-      requireFields(data, REQUIRED_FIELDS[expectedType] ?? [], path);
-      pages.push({ type: expectedType, data: normalizeObject(data) });
+      requireFields(data, requiredFields, path);
+      entities.push(data as KnowledgeEntity);
     }
   }
 
-  const byType = (type: string) =>
-    pages.filter((p) => p.type === type).map((p) => p.data);
-
   return {
     game: gameSlug,
-    areas: byType("area") as unknown as KnowledgeArea[],
-    levels: byType("level") as unknown as KnowledgeLevel[],
-    switchPalaces: byType("switch-palace") as unknown as KnowledgeSwitchPalace[],
-    powerUps: byType("power-up") as unknown as KnowledgePowerUp[],
-    bosses: byType("boss") as unknown as KnowledgeBoss[],
+    areas: (byType["area"] ?? []) as KnowledgeArea[],
+    levels: (byType["level"] ?? []) as KnowledgeLevel[],
+    powerUps: (byType["power-up"] ?? []) as KnowledgePowerUp[],
+    bosses: byType["boss"] ?? [],
+    extras: Object.fromEntries(
+      Object.entries(byType).filter(([type]) => !CORE_TYPES.has(type)),
+    ),
   };
+}
+
+/** A wiki de todos os jogos registrados, pelo slug. */
+export function loadCatalog(
+  games: readonly GameDefinition[] = GAMES,
+  root = "openwiki",
+): KnowledgeCatalog {
+  return new Map(
+    games.map((game) => [game.slug, loadKnowledge(game.slug, root, game.wiki)]),
+  );
 }
