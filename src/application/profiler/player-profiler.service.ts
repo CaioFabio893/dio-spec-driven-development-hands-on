@@ -37,14 +37,6 @@ export class PlayerProfilerService {
     this.bus.subscribe(GAME_TOPIC.bossEngaged, (e) => this.onTelemetry(e));
   }
 
-  onModuleInit(): void {
-    this.bus.subscribe(GAME_TOPIC.areaEntered, (e) => this.onTelemetry(e));
-    this.bus.subscribe(GAME_TOPIC.levelStarted, (e) => this.onTelemetry(e));
-    this.bus.subscribe(GAME_TOPIC.levelCompleted, (e) => this.onTelemetry(e));
-    this.bus.subscribe(GAME_TOPIC.inventoryOpened, (e) => this.onTelemetry(e));
-    this.bus.subscribe(GAME_TOPIC.bossEngaged, (e) => this.onTelemetry(e));
-  }
-
   private onTelemetry(event: GameEvent): void {
     const state = this.sessions.get(event.sessionId) ?? [];
     const next = observe(state, event);

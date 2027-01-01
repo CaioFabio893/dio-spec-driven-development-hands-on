@@ -1,0 +1,27 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`fitas de Super Mario World (app Nest completa) > casual 1`] = `
+[
+  "0 casual: Próximo objetivo: progredir na área yoshis-island até o castelo Iggy's Castle. <openwiki/super-mario-world/areas/yoshis-island.md>",
+  "1300 perfil casual",
+  "2200 casual: A saída normal de forest-of-illusion-4 não progride — o caminho é a saída secreta, que leva a forest-secret-area. <openwiki/super-mario-world/levels/forest-of-illusion-4.md>",
+]
+`;
+
+exports[`fitas de Super Mario World (app Nest completa) > completionist 1`] = `
+[
+  "0 casual: Próximo objetivo: progredir na área yoshis-island até o castelo Iggy's Castle. <openwiki/super-mario-world/areas/yoshis-island.md>",
+  "750 perfil casual",
+  "1000 completionist: Próximo objetivo: progredir na área yoshis-island até o castelo Iggy's Castle. <openwiki/super-mario-world/areas/yoshis-island.md>",
+  "1000 perfil completionist",
+]
+`;
+
+exports[`fitas de Super Mario World (app Nest completa) > speedrunner 1`] = `
+[
+  "0 casual: Próximo objetivo: progredir na área yoshis-island até o castelo Iggy's Castle. <openwiki/super-mario-world/areas/yoshis-island.md>",
+  "280 speedrunner: Próximo objetivo: progredir na área yoshis-island até o castelo Iggy's Castle. <openwiki/super-mario-world/areas/yoshis-island.md>",
+  "280 perfil speedrunner",
+  "570 speedrunner: Boss em Ludwig's Castle: leve o Cape Feather — voo planado e ataque de giro. <openwiki/super-mario-world/power-ups/cape-feather.md>",
+]
+`;
