@@ -1,26 +1,27 @@
 import { Inject, Injectable } from "@nestjs/common";
 import {
   GAME_TOPIC,
-  type PlayerProfile,
+  TELEMETRY_TOPICS,
+  type GameEvent,
 } from "../../domain/events/game-events.js";
-import { EventBusService } from "../event-bus/event-bus.service.js";
+import { type GameDefinition } from "../../domain/games/game-definition.js";
+import { gameOf, sessionKey } from "../../domain/games/registry.js";
+import {
+  KNOWLEDGE_CATALOG,
+  type KnowledgeCatalog,
+} from "../../domain/knowledge/knowledge-index.js";
 import {
   emptyWorldState,
-  nextGoalArea,
   observeWorld,
-  progressionRecommendation,
+  recommend,
   type PlayerWorldState,
-  type ProgressionRecommendation,
-} from "../../domain/progression/progression-rules.js";
-import {
-  KNOWLEDGE_INDEX,
-  type KnowledgeIndex,
-} from "../../domain/knowledge/knowledge-index.js";
+} from "../../domain/progression/progression-engine.js";
+import { EventBusService } from "../event-bus/event-bus.service.js";
 
 /**
- * Assina a telemetria e o perfil, consulta o `KnowledgeIndex` (in-memory,
- * carregado no boot) e publica `game/recommendations` — no máximo 1
- * recomendação por gatilho, prioridade gating > power-up > objetivo.
+ * Assina a telemetria e o perfil, aplica as regras do jogo do evento sobre o
+ * conhecimento daquele jogo e publica `game/recommendations` — no máximo uma
+ * recomendação por gatilho, sem repetir a última da sessão.
  */
 @Injectable()
 export class ProgressionAdvisorService {
@@ -29,87 +30,49 @@ export class ProgressionAdvisorService {
 
   constructor(
     @Inject(EventBusService) private readonly bus: EventBusService,
-    @Inject(KNOWLEDGE_INDEX) private readonly index: KnowledgeIndex,
+    @Inject(KNOWLEDGE_CATALOG) private readonly catalog: KnowledgeCatalog,
   ) {
-    this.bus.subscribe(GAME_TOPIC.areaEntered, (e) => this.onTelemetry(e));
-    this.bus.subscribe(GAME_TOPIC.levelStarted, (e) => this.onTelemetry(e));
-    this.bus.subscribe(GAME_TOPIC.levelCompleted, (e) => this.onTelemetry(e));
-    this.bus.subscribe(GAME_TOPIC.inventoryOpened, (e) => this.onTelemetry(e));
-    this.bus.subscribe(GAME_TOPIC.bossEngaged, (e) => this.onTelemetry(e));
-    this.bus.subscribe(GAME_TOPIC.profileChanged, (e) => this.onProfile(e));
-  }
-
-  private stateOf(sessionId: string): PlayerWorldState {
-    let state = this.states.get(sessionId);
-    if (state === undefined) {
-      state = emptyWorldState(sessionId, "casual");
-      this.states.set(sessionId, state);
+    for (const topic of TELEMETRY_TOPICS) {
+      this.bus.subscribe(topic, (e) =>
+        this.update(e, (state) => observeWorld(state, e)),
+      );
     }
-    return state;
-  }
-
-  private onTelemetry(event: {
-    sessionId: string;
-    ts: number;
-    type: string;
-    data: {
-      area?: string;
-      level?: string;
-      exit?: string;
-      boss?: string;
-      reason?: string;
-    };
-  }): void {
-    const state = this.stateOf(event.sessionId);
-    const next = observeWorld(state, {
-      type: event.type,
-      ts: event.ts,
-      data: event.data,
-    });
-    this.states.set(event.sessionId, next);
-    this.publishIfNew(
-      next,
-      progressionRecommendation(this.index, next),
-      event.ts,
+    this.bus.subscribe(GAME_TOPIC.profileChanged, (e) =>
+      this.update(e, (state) => ({ ...state, profile: e.data.profile })),
     );
   }
 
-  private onProfile(event: {
-    sessionId: string;
-    ts: number;
-    data: { profile: PlayerProfile };
-  }): void {
-    const state = this.stateOf(event.sessionId);
-    const updated: PlayerWorldState = { ...state, profile: event.data.profile };
-    this.states.set(event.sessionId, updated);
-    this.publishIfNew(
-      updated,
-      progressionRecommendation(this.index, updated),
-      event.ts,
-    );
+  private update(
+    event: GameEvent,
+    change: (state: PlayerWorldState) => PlayerWorldState,
+  ): void {
+    const game = gameOf(event);
+    if (game === undefined) return;
+    const key = sessionKey(game, event.sessionId);
+    const state = change(this.states.get(key) ?? emptyWorldState(game));
+    this.states.set(key, state);
+    this.publishIfNew(game, key, state, event);
   }
 
   private publishIfNew(
+    game: GameDefinition,
+    key: string,
     state: PlayerWorldState,
-    recommendation: ProgressionRecommendation | undefined,
-    ts: number,
+    { sessionId, ts }: GameEvent,
   ): void {
+    const index = this.catalog.get(game.slug);
+    if (index === undefined) return;
+    const recommendation = recommend(game, index, state);
     if (recommendation === undefined) return;
-    const key = `${recommendation.profile}:${recommendation.message}`;
-    if (this.lastMessage.get(state.sessionId) === key) return;
-    this.lastMessage.set(state.sessionId, key);
+    const message = `${recommendation.profile}:${recommendation.message}`;
+    if (this.lastMessage.get(key) === message) return;
+    this.lastMessage.set(key, message);
     this.bus.publish({
       type: GAME_TOPIC.recommendations,
-      sessionId: state.sessionId,
+      game: game.slug,
+      sessionId,
       ts,
-      data: {
-        source: recommendation.source,
-        profile: recommendation.profile,
-        message: recommendation.message,
-        evidence: recommendation.evidence,
-      },
+      data: recommendation,
     });
   }
 }
-
-export { nextGoalArea };

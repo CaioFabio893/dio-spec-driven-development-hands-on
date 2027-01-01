@@ -1,16 +1,14 @@
 // As regras puras de inferência de perfil — sem Nest, testáveis sem framework.
-// A linguagem do domínio: perfis casual, completionist e speedrunner.
+// A ordem de inferência é comum; os limiares vêm da política de cada jogo.
 
 import {
   GAME_TOPIC,
   type GameEvent,
   type PlayerProfile,
 } from "../events/game-events.js";
+import { type ProfilingPolicy } from "../games/game-definition.js";
 
 export const BOOTSTRAP_EVENTS = 5;
-const SPEED_MEDIAN_MS = 60_000;
-const COMPLETION_SECRETS = 2;
-const COMPLETION_COLLECTS = 4;
 
 export interface ProfileResult {
   profile: PlayerProfile;
@@ -21,10 +19,6 @@ export interface ProfileResult {
 type LevelCompletedEvent = Extract<
   GameEvent,
   { type: typeof GAME_TOPIC.levelCompleted }
->;
-type InventoryOpenedEvent = Extract<
-  GameEvent,
-  { type: typeof GAME_TOPIC.inventoryOpened }
 >;
 
 export function observe(
@@ -50,30 +44,31 @@ export interface ProfilerSignals {
   plentyCollects: boolean;
 }
 
-export function collectSignals(state: readonly GameEvent[]): ProfilerSignals {
+export function collectSignals(
+  state: readonly GameEvent[],
+  policy: ProfilingPolicy,
+): ProfilerSignals {
   const completions = state.filter(
     (e): e is LevelCompletedEvent => e.type === GAME_TOPIC.levelCompleted,
   );
   const durations = completions.map((e) => e.data.durationMs);
   const secrets = completions.filter((e) => e.data.exit !== "normal").length;
-  const collects = state.filter(
-    (e): e is InventoryOpenedEvent =>
-      e.type === GAME_TOPIC.inventoryOpened && e.data.reason === "collect",
-  ).length;
+  const collects = state.filter((e) => policy.isCollect(e)).length;
   return {
-    medianFast: durations.length > 0 && medianOf(durations) < SPEED_MEDIAN_MS,
+    medianFast: durations.length > 0 && medianOf(durations) < policy.speedMedianMs,
     noSecrets: secrets === 0,
-    plentySecrets: secrets >= COMPLETION_SECRETS,
-    plentyCollects: collects >= COMPLETION_COLLECTS,
+    plentySecrets: secrets >= policy.completionExits,
+    plentyCollects: collects >= policy.completionCollects,
   };
 }
 
 export function inferProfile(
   state: readonly GameEvent[],
+  policy: ProfilingPolicy,
 ): ProfileResult | undefined {
   if (state.length < BOOTSTRAP_EVENTS) return undefined;
   const { medianFast, noSecrets, plentySecrets, plentyCollects } =
-    collectSignals(state);
+    collectSignals(state, policy);
 
   if (medianFast && noSecrets) {
     return {

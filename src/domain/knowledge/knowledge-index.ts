@@ -1,27 +1,29 @@
-// O token de DI do índice de conhecimento (infrastructure fornece, domain consulta).
-export const KNOWLEDGE_INDEX = Symbol("KnowledgeIndex");
+// O token de DI do catálogo: o índice de cada jogo, pelo slug.
+export const KNOWLEDGE_CATALOG = Symbol("KnowledgeCatalog");
+export type KnowledgeCatalog = ReadonlyMap<string, KnowledgeIndex>;
 
 // O índice em memória do mundo — o que o motor de regras consulta.
 // Imutável e consultado sem I/O: as regras de progressão são puras sobre ele.
 
-export interface KnowledgeArea {
+/** Toda página tem id e nome; o resto é do schema de cada jogo. */
+export interface KnowledgeEntity {
   id: string;
   name: string;
+  [field: string]: unknown;
+}
+
+export interface KnowledgeArea extends KnowledgeEntity {
   order: number;
   unlocks: string[];
 }
 
-export type ExitKind = "normal" | "secret" | "keyhole";
-
 export interface KnowledgeExit {
-  kind: ExitKind;
+  kind: string;
   goesTo: string;
   requirement?: string;
 }
 
-export interface KnowledgeLevel {
-  id: string;
-  name: string;
+export interface KnowledgeLevel extends KnowledgeEntity {
   area: string;
   kind: "main" | "side";
   exits: KnowledgeExit[];
@@ -30,33 +32,19 @@ export interface KnowledgeLevel {
   boss: boolean;
 }
 
-export interface KnowledgeSwitchPalace {
-  id: string;
-  name: string;
-  unlocks: string[];
-}
-
-export interface KnowledgePowerUp {
-  id: string;
-  name: string;
+export interface KnowledgePowerUp extends KnowledgeEntity {
   effect: string;
   recommendedFor: string[];
-}
-
-export interface KnowledgeBoss {
-  id: string;
-  name: string;
-  castle: string;
-  defeatedUnlocks: string[];
 }
 
 export interface KnowledgeIndex {
   game: string;
   areas: KnowledgeArea[];
   levels: KnowledgeLevel[];
-  switchPalaces: KnowledgeSwitchPalace[];
   powerUps: KnowledgePowerUp[];
-  bosses: KnowledgeBoss[];
+  bosses: KnowledgeEntity[];
+  /** Os tipos de página que só existem neste jogo, pelo `type`. */
+  extras: Record<string, KnowledgeEntity[]>;
 }
 
 export function levelsByArea(
