@@ -11,7 +11,6 @@ export interface PlayerWorldState {
   profile: PlayerProfile;
   completedLevels: string[];
   secretExitsTaken: string[];
-  bossesDefeated: string[];
   currentArea: string;
   bossEngaged?: { boss: string; level: string };
 }
@@ -25,7 +24,6 @@ export function emptyWorldState(
     profile,
     completedLevels: [],
     secretExitsTaken: [],
-    bossesDefeated: [],
     currentArea: "yoshis-island",
   };
 }
@@ -66,6 +64,8 @@ export function observeWorld(
         ? state.secretExitsTaken
         : [...state.secretExitsTaken, level];
     }
+    // Concluir a fase do chefe encerra o confronto.
+    if (state.bossEngaged?.level === level) delete next.bossEngaged;
   }
   if (event.type === "game/telemetry/boss_engaged" && event.data.boss) {
     next.bossEngaged = {
@@ -89,7 +89,8 @@ export function nextGoalArea(
         level.area === area.id && level.boss && level.kind === "main",
     );
     if (!castle) continue;
-    if (state.bossesDefeated.includes(castle.id)) continue;
+    // Concluir o castelo é derrotar o boss dele.
+    if (state.completedLevels.includes(castle.id)) continue;
     return { area: area.id, castle };
   }
   return undefined;
@@ -100,8 +101,10 @@ export function progressionRecommendation(
   state: PlayerWorldState,
 ): ProgressionRecommendation | undefined {
   // 1. O gating: nível cuja saída normal aponta para si mesmo (o loop da
-  // Forest of Illusion) — o progresso exige o secret daquele nível.
+  // Forest of Illusion) — o progresso exige o secret daquele nível. Quem já
+  // usou o secret saiu do loop.
   const looped = state.completedLevels.find((levelId) => {
+    if (state.secretExitsTaken.includes(levelId)) return false;
     const level = index.levels.find((l) => l.id === levelId);
     const normal = level?.exits.find((exit) => exit.kind === "normal");
     return normal !== undefined && normal.goesTo === levelId;
