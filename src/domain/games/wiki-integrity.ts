@@ -3,7 +3,7 @@ import { type KnowledgeIndex } from "../knowledge/knowledge-index.js";
 /**
  * As ligações que todo jogo com páginas completas precisa respeitar: fase em
  * área que existe, pré-requisito e destino com página, tipo de saída aceito
- * pela telemetria. `terminals` são os destinos sem página (o final do jogo).
+ * pela telemetria. `terminals` são os destinos sem página (o fim do jogo).
  */
 export function brokenLinks(
   index: KnowledgeIndex,
