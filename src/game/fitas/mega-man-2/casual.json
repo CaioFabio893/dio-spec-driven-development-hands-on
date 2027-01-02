@@ -1,0 +1,109 @@
+{
+  "game": "mega-man-2",
+  "sessionId": "mega-man-2-casual-demo",
+  "entries": [
+    {
+      "delayMs": 0,
+      "topic": "game/telemetry/area_entered",
+      "data": {
+        "area": "stage-select"
+      }
+    },
+    {
+      "delayMs": 200,
+      "topic": "game/telemetry/level_started",
+      "data": {
+        "level": "metal-man-stage"
+      }
+    },
+    {
+      "delayMs": 300,
+      "topic": "game/telemetry/boss_engaged",
+      "data": {
+        "boss": "metal-man",
+        "level": "metal-man-stage"
+      }
+    },
+    {
+      "delayMs": 300,
+      "topic": "game/telemetry/level_completed",
+      "data": {
+        "level": "metal-man-stage",
+        "exit": "normal",
+        "durationMs": 260000
+      }
+    },
+    {
+      "delayMs": 200,
+      "topic": "game/telemetry/level_started",
+      "data": {
+        "level": "bubble-man-stage"
+      }
+    },
+    {
+      "delayMs": 300,
+      "topic": "game/telemetry/boss_engaged",
+      "data": {
+        "boss": "bubble-man",
+        "level": "bubble-man-stage"
+      }
+    },
+    {
+      "delayMs": 300,
+      "topic": "game/telemetry/level_completed",
+      "data": {
+        "level": "bubble-man-stage",
+        "exit": "normal",
+        "durationMs": 235000
+      }
+    },
+    {
+      "delayMs": 200,
+      "topic": "game/telemetry/level_started",
+      "data": {
+        "level": "heat-man-stage"
+      }
+    },
+    {
+      "delayMs": 300,
+      "topic": "game/telemetry/boss_engaged",
+      "data": {
+        "boss": "heat-man",
+        "level": "heat-man-stage"
+      }
+    },
+    {
+      "delayMs": 300,
+      "topic": "game/telemetry/level_completed",
+      "data": {
+        "level": "heat-man-stage",
+        "exit": "normal",
+        "durationMs": 248000
+      }
+    },
+    {
+      "delayMs": 200,
+      "topic": "game/telemetry/level_started",
+      "data": {
+        "level": "wood-man-stage"
+      }
+    },
+    {
+      "delayMs": 300,
+      "topic": "game/telemetry/boss_engaged",
+      "data": {
+        "boss": "wood-man",
+        "level": "wood-man-stage"
+      }
+    },
+    {
+      "delayMs": 300,
+      "topic": "game/telemetry/level_completed",
+      "data": {
+        "level": "wood-man-stage",
+        "exit": "normal",
+        "durationMs": 221000
+      }
+    }
+  ]
+}

@@ -4,6 +4,7 @@ import {
   type TelemetryTopic,
 } from "../events/game-events.js";
 import { type GameDefinition } from "./game-definition.js";
+import { megaMan2 } from "./mega-man-2/index.js";
 import { sonicTheHedgehog } from "./sonic-the-hedgehog/index.js";
 import { superMarioWorld } from "./super-mario-world/index.js";
 
@@ -11,6 +12,7 @@ import { superMarioWorld } from "./super-mario-world/index.js";
 export const GAMES: readonly GameDefinition[] = [
   superMarioWorld,
   sonicTheHedgehog,
+  megaMan2,
 ];
 
 /** O jogo dos eventos sem o campo `game`, anteriores ao suporte a vários. */
