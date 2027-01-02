@@ -1,0 +1,129 @@
+{
+  "game": "sonic-the-hedgehog",
+  "sessionId": "sonic-casual-demo",
+  "entries": [
+    {
+      "delayMs": 0,
+      "topic": "game/telemetry/area_entered",
+      "data": {
+        "area": "green-hill"
+      }
+    },
+    {
+      "delayMs": 300,
+      "topic": "game/telemetry/level_started",
+      "data": {
+        "level": "green-hill-1"
+      }
+    },
+    {
+      "delayMs": 400,
+      "topic": "game/telemetry/level_completed",
+      "data": {
+        "level": "green-hill-1",
+        "exit": "normal",
+        "durationMs": 118000
+      }
+    },
+    {
+      "delayMs": 200,
+      "topic": "game/telemetry/level_started",
+      "data": {
+        "level": "green-hill-2"
+      }
+    },
+    {
+      "delayMs": 400,
+      "topic": "game/telemetry/level_completed",
+      "data": {
+        "level": "green-hill-2",
+        "exit": "normal",
+        "durationMs": 131000
+      }
+    },
+    {
+      "delayMs": 200,
+      "topic": "game/telemetry/level_started",
+      "data": {
+        "level": "green-hill-3"
+      }
+    },
+    {
+      "delayMs": 300,
+      "topic": "game/telemetry/boss_engaged",
+      "data": {
+        "boss": "egg-wrecker",
+        "level": "green-hill-3"
+      }
+    },
+    {
+      "delayMs": 400,
+      "topic": "game/telemetry/level_completed",
+      "data": {
+        "level": "green-hill-3",
+        "exit": "normal",
+        "durationMs": 164000
+      }
+    },
+    {
+      "delayMs": 200,
+      "topic": "game/telemetry/area_entered",
+      "data": {
+        "area": "marble"
+      }
+    },
+    {
+      "delayMs": 300,
+      "topic": "game/telemetry/level_started",
+      "data": {
+        "level": "marble-1"
+      }
+    },
+    {
+      "delayMs": 400,
+      "topic": "game/telemetry/level_completed",
+      "data": {
+        "level": "marble-1",
+        "exit": "normal",
+        "durationMs": 205000
+      }
+    },
+    {
+      "delayMs": 300,
+      "topic": "game/telemetry/area_entered",
+      "data": {
+        "area": "labyrinth"
+      }
+    },
+    {
+      "delayMs": 300,
+      "topic": "game/telemetry/level_started",
+      "data": {
+        "level": "labyrinth-1"
+      }
+    },
+    {
+      "delayMs": 80,
+      "topic": "game/telemetry/item_collected",
+      "data": {
+        "item": "shield"
+      }
+    },
+    {
+      "delayMs": 400,
+      "topic": "game/telemetry/level_completed",
+      "data": {
+        "level": "labyrinth-1",
+        "exit": "normal",
+        "durationMs": 298000
+      }
+    },
+    {
+      "delayMs": 300,
+      "topic": "game/telemetry/level_started",
+      "data": {
+        "level": "scrap-brain-3"
+      }
+    }
+  ]
+}

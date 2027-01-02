@@ -12,22 +12,15 @@ import {
 import { attachConsole } from "../presentation/console/console-ui.js";
 import { readFileSync } from "node:fs";
 import { type ChildProcess } from "node:child_process";
+import { parseDemoOptions } from "./demo-options.js";
 import { parseFita, runPlaythrough } from "./playthrough-runner.js";
 
-const args = process.argv.slice(2);
-const argValue = (key: string, fallback: string): string => {
-  const found = args.find(
-    (a) => a.startsWith(`--${key}=`) || a.startsWith(`${key}=`),
-  );
-  return found === undefined
-    ? fallback
-    : found.split("=").slice(1).join("=");
-};
-
-const fitaNome = argValue("fita", "casual");
-const speed = Number(argValue("speed", "1"));
-
 async function demo(): Promise<void> {
+  const { game, fita: nome, fitaPath, speed } = parseDemoOptions(
+    process.argv.slice(2),
+  );
+  const fita = parseFita(readFileSync(fitaPath, "utf8"));
+
   startBroker();
   await waitForBroker();
 
@@ -40,13 +33,7 @@ async function demo(): Promise<void> {
   const bus = app.get(EventBusService);
   attachConsole(bus, (line) => console.log(line));
 
-  const json = readFileSync(
-    new URL(`./fitas/${fitaNome}.json`, import.meta.url),
-    "utf8",
-  );
-  const fita = parseFita(json);
-
-  console.log(`▶ Game Copilot — fita "${fitaNome}" (speed ${speed}x)\n`);
+  console.log(`▶ Game Copilot — ${game.title}, fita "${nome}" (speed ${speed}x)\n`);
   const observer: ChildProcess = await startMqttxObserver();
   try {
     await runPlaythrough(fita, bus, { speed });
@@ -57,4 +44,7 @@ async function demo(): Promise<void> {
   }
 }
 
-void demo();
+demo().catch((error: unknown) => {
+  console.error(`[demo] ${(error as Error).message}`);
+  process.exitCode = 1;
+});
