@@ -19,6 +19,13 @@ function unknownWeapons(index: KnowledgeIndex): string[] {
     .map((id) => `arma "${id}" não tem página`);
 }
 
+/** Chefe com fraqueza no recorte precisa dizer como usar a arma. */
+function missingTips(index: KnowledgeIndex): string[] {
+  return index.bosses
+    .filter((b) => weaknessOf(b).length > 0 && !b["weaknessTip"])
+    .map((b) => `chefe ${b.id}: falta weakness-tip`);
+}
+
 /** Um recorte de Mega Man 2 (1988, NES): quatro das oito fases iniciais. */
 export const megaMan2: GameDefinition = {
   slug: "mega-man-2",
@@ -50,6 +57,7 @@ export const megaMan2: GameDefinition = {
       ...brokenLinks(index, { exits: EXITS, terminals: ["stage-select"] }),
       ...bossMismatches(index),
       ...unknownWeapons(index),
+      ...missingTips(index),
     ],
   },
 };

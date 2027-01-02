@@ -29,6 +29,9 @@ function vocabulario(slug: string, title: string): string[] {
     slug,
     title,
     ...Object.keys(index.extras),
+    ...index.levels
+      .flatMap((level) => level.exits.map((exit) => exit.kind))
+      .filter((kind) => kind !== "normal"),
     ...paginas.flatMap((pagina) => [pagina.id, pagina.name]),
   ];
 }

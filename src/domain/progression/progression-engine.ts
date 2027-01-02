@@ -15,6 +15,8 @@ export type AdvisorSource = "progression-advisor";
 export interface PlayerWorldState {
   profile: PlayerProfile;
   currentArea: string;
+  /** A última fase iniciada desde que o jogador entrou na área. */
+  currentLevel?: string;
   completedLevels: readonly string[];
   /** Fases concluídas ao menos uma vez por uma saída que não é a normal. */
   alternateExits: readonly string[];
@@ -48,14 +50,38 @@ function including(list: readonly string[], value: string): readonly string[] {
   return list.includes(value) ? list : [...list, value];
 }
 
+const LEAVES_BOSS: ReadonlySet<string> = new Set([
+  GAME_TOPIC.areaEntered,
+  GAME_TOPIC.levelStarted,
+  GAME_TOPIC.levelCompleted,
+]);
+
+/** Agrega o evento. Uma partida nova zera o progresso e mantém o perfil. */
+export function advance(
+  game: GameDefinition,
+  state: PlayerWorldState,
+  event: GameEvent,
+): PlayerWorldState {
+  const base = game.startsNewRun?.(state, event)
+    ? emptyWorldState(game, state.profile)
+    : state;
+  return observeWorld(base, event);
+}
+
 export function observeWorld(
   state: PlayerWorldState,
   event: GameEvent,
 ): PlayerWorldState {
   const next: PlayerWorldState = { ...state, lastEvent: event };
+  // Trocar de área, começar ou concluir uma fase tira o jogador do confronto.
+  if (LEAVES_BOSS.has(event.type)) delete next.bossEngaged;
   switch (event.type) {
     case GAME_TOPIC.areaEntered:
       next.currentArea = event.data.area;
+      delete next.currentLevel;
+      break;
+    case GAME_TOPIC.levelStarted:
+      next.currentLevel = event.data.level;
       break;
     case GAME_TOPIC.levelCompleted: {
       const { level, exit } = event.data;
@@ -63,8 +89,6 @@ export function observeWorld(
       if (exit !== "normal") {
         next.alternateExits = including(state.alternateExits, level);
       }
-      // Concluir a fase do chefe encerra o confronto.
-      if (state.bossEngaged?.level === level) delete next.bossEngaged;
       break;
     }
     case GAME_TOPIC.itemCollected: {
@@ -73,7 +97,10 @@ export function observeWorld(
       break;
     }
     case GAME_TOPIC.bossEngaged:
-      next.bossEngaged = { boss: event.data.boss, level: event.data.level };
+      // Aviso atrasado de uma fase já vencida não reabre o confronto.
+      if (!state.completedLevels.includes(event.data.level)) {
+        next.bossEngaged = { boss: event.data.boss, level: event.data.level };
+      }
       break;
   }
   return next;

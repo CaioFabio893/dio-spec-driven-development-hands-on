@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:373942fb2b065f59111373f101e5aba448863afa1b905fd542c2e9cfe55607e7",
+  "pageVersion": "sha256:c36c90fb38296e30e1025748d04e26f12e8a97b7b11d456afde0d2c722b82e6b",
   "claims": [
     {
       "id": "claim_5f335986f79d433287acb7e4eac0261c",
@@ -13,18 +13,18 @@
       ]
     },
     {
-      "id": "claim_c77040a67bf7443c949b7bf91a3a1e24",
-      "statement": "Estratégia contra Wood Man: carregue a Atomic Fire ao máximo e atire quando ele estiver sem o escudo de folhas.",
+      "id": "claim_9879238d02cb4b6ca0713967d131f3da",
+      "statement": "Estratégia contra Wood Man: o escudo de folhas protege dos tiros; ataque quando ele o lançar.",
       "evidence": [
         {
           "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L29-L29",
-          "version": "repo-lines-v1:sha256:e70823cc18d9157b1bd225b56d986859d5471952adfdd19653d9c892a4f906d8:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTcwODIzY2MxOGQ5MTU3YjFiZDIyNWI1NmQ5ODY4NTlkNTQ3MTk1MmFkZmRkMTk2NTNkOWM4OTJhNGY5MDZkOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTcwODIzY2MxOGQ5MTU3YjFiZDIyNWI1NmQ5ODY4NTlkNTQ3MTk1MmFkZmRkMTk2NTNkOWM4OTJhNGY5MDZkOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDcwMjA2MDI4NDQyODZlZjQ3MDJiM2FjMjYyNzI4ZWFmNTZlZTQ1NTk4ZGIxNGMwYjQ5NTUwZTE0NDU4Mzg3ZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+          "version": "repo-lines-v1:sha256:12f28c79a83fa0c597df16b6f0a00e2044e9432cdce21b337ee0af00176f461a:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTJmMjhjNzlhODNmYTBjNTk3ZGYxNmI2ZjBhMDBlMjA0NGU5NDMyY2RjZTIxYjMzN2VlMGFmMDAxNzZmNDYxYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTJmMjhjNzlhODNmYTBjNTk3ZGYxNmI2ZjBhMDBlMjA0NGU5NDMyY2RjZTIxYjMzN2VlMGFmMDAxNzZmNDYxYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTE3NjIwYzllY2E5OWYxMTg4ZTYwMWQwYTVmNzk5MjUwYzFmNjQxNThhNTU4ZDZjNTZiNmY2OGY0ZWUxMGZjZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
         }
       ]
     }
   ],
   "verification": {
     "by": "openwiki/0.11.0",
-    "at": "2027-01-02T00:06:50.152Z"
+    "at": "2027-01-02T00:16:21.194Z"
   }
 }

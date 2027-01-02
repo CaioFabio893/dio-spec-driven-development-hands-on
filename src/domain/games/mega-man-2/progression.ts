@@ -38,7 +38,7 @@ const boss: ProgressionRule = {
         ? "você ainda não tem a arma da fraqueza dele"
         : `use ${weaponName(index, weapon)}, a fraqueza dele`;
     return {
-      message: `Chefe ${page.name}: ${abertura}. Dica: ${String(page["strategy"])}.`,
+      message: `Chefe ${page.name}: ${abertura}. Dica: ${String(page[weapon === undefined ? "strategy" : "weaknessTip"])}.`,
       page: `bosses/${page.id}.md`,
     };
   },

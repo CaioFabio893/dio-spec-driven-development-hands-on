@@ -11,8 +11,8 @@ import {
   type KnowledgeCatalog,
 } from "../../domain/knowledge/knowledge-index.js";
 import {
+  advance,
   emptyWorldState,
-  observeWorld,
   recommend,
   type PlayerWorldState,
 } from "../../domain/progression/progression-engine.js";
@@ -34,7 +34,7 @@ export class ProgressionAdvisorService {
   ) {
     for (const topic of TELEMETRY_TOPICS) {
       this.bus.subscribe(topic, (e) =>
-        this.update(e, (state) => observeWorld(state, e)),
+        this.update(e, (state, game) => advance(game, state, e)),
       );
     }
     this.bus.subscribe(GAME_TOPIC.profileChanged, (e) =>
@@ -44,12 +44,18 @@ export class ProgressionAdvisorService {
 
   private update(
     event: GameEvent,
-    change: (state: PlayerWorldState) => PlayerWorldState,
+    change: (
+      state: PlayerWorldState,
+      game: GameDefinition,
+    ) => PlayerWorldState,
   ): void {
     const game = gameOf(event);
     if (game === undefined) return;
     const key = sessionKey(game, event.sessionId);
-    const state = change(this.states.get(key) ?? emptyWorldState(game));
+    const state = change(
+      this.states.get(key) ?? emptyWorldState(game),
+      game,
+    );
     this.states.set(key, state);
     this.publishIfNew(game, key, state, event);
   }

@@ -3,7 +3,7 @@ title: "Bubble Lead"
 type: "Referência"
 verified:
   - by: openwiki/0.11.0
-    at: 2027-01-02T00:06:50.152Z
+    at: 2027-01-02T00:16:21.194Z
 sources:
   - id: openwiki-source-a28465510ea2af966ba69213
     resource: repo://knowledge/sources/mega-man-wiki-mm2-recorte.md

@@ -18,7 +18,7 @@ function counted(n: number, singular: string, plural: string): string {
 
 /**
  * Os atos que ainda estão pela frente. O jogo não volta: o que ficou antes do
- * ponto mais avançado (ato concluído ou zona atual) não conta mais.
+ * ponto mais avançado (ato concluído, zona atual ou ato iniciado) não conta mais.
  */
 function actsAhead(
   index: KnowledgeIndex,
@@ -29,7 +29,8 @@ function actsAhead(
     state.completedLevels.includes(act.id),
   );
   const zoneStart = acts.findIndex((act) => act.area === state.currentArea);
-  return acts.slice(Math.max(lastDone + 1, zoneStart, 0));
+  const started = acts.findIndex((act) => act.id === state.currentLevel);
+  return acts.slice(Math.max(lastDone + 1, zoneStart, started, 0));
 }
 
 /** No confronto, a estratégia daquele chefe — igual para os três perfis. */
@@ -63,13 +64,15 @@ const emeralds: ProgressionRule = {
     // Sonic acabou de entrar na fase especial: o resultado ainda não chegou.
     if (completed?.exit === "giant-ring") return undefined;
 
-    const chances = actsAhead(index, state).filter(hasGiantRing);
+    const ahead = actsAhead(index, state);
+    if (ahead[0] === undefined) return undefined;
+    const chances = ahead.filter(hasGiantRing);
     const faltam = `${missing === 1 ? "Falta" : "Faltam"} ${counted(missing, "esmeralda", "esmeraldas")}`;
     const restam = `${chances.length === 1 ? "resta" : "restam"} ${counted(chances.length, "chance", "chances")}`;
     const next = chances[0];
     if (next === undefined || missing > chances.length) {
       return {
-        message: `O final bom saiu do alcance nesta partida. ${faltam} e ${restam}.`,
+        message: `O final bom saiu do alcance nesta partida. ${faltam} e ${restam}. Próximo ato: ${ahead[0].name}.`,
         page: `collectibles/${EMERALD}.md`,
       };
     }
@@ -87,10 +90,13 @@ const emeralds: ProgressionRule = {
   },
 };
 
-/** O perigo da zona ao entrar, ou o do ato quando ele tem um próprio. */
+/**
+ * O perigo da zona ao entrar, ou o do ato quando ele tem um próprio. Um ato
+ * iniciado sem aviso de entrada na zona também mostra o perigo dela.
+ */
 const hazard: ProgressionRule = {
   id: "hazard",
-  evaluate(index, { profile, lastEvent }) {
+  evaluate(index, { profile, currentArea, lastEvent }) {
     if (profile !== "casual") return undefined;
     let place: KnowledgeEntity | undefined;
     let dir = "";
@@ -99,8 +105,12 @@ const hazard: ProgressionRule = {
       place = areasInOrder(index).find((a) => a.id === area);
       dir = "areas";
     } else if (lastEvent?.type === GAME_TOPIC.levelStarted) {
-      place = levelById(index, lastEvent.data.level);
-      dir = "levels";
+      const act = levelById(index, lastEvent.data.level);
+      const mudou = act !== undefined && act.area !== currentArea;
+      const proprio = act?.["hazard"] !== undefined;
+      place =
+        proprio || !mudou ? act : index.areas.find((a) => a.id === act.area);
+      dir = proprio || !mudou ? "levels" : "areas";
     }
     if (place?.["hazard"] === undefined) return undefined;
     return {
