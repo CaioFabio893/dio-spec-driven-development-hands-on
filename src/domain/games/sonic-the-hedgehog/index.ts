@@ -7,11 +7,14 @@ import { sonicWikiProblems } from "./wiki.js";
 /** As saídas de um ato. O anel gigante leva à fase especial. */
 export const SONIC_EXITS = ["normal", "giant-ring"] as const;
 
+const START_AREA = "green-hill";
+const FIRST_ACT = "green-hill-1";
+
 /** Sonic the Hedgehog (1991), versão de Mega Drive. */
 export const sonicTheHedgehog: GameDefinition = {
   slug: "sonic-the-hedgehog",
   title: "Sonic the Hedgehog",
-  startArea: "green-hill",
+  startArea: START_AREA,
   // Sem `inventory_opened`: o Sonic não tem inventário.
   telemetry: {
     [GAME_TOPIC.areaEntered]: texts("area"),
@@ -29,6 +32,15 @@ export const sonicTheHedgehog: GameDefinition = {
       event.type === GAME_TOPIC.itemCollected &&
       event.data.item === "chaos-emerald",
   },
+  // O jogo não volta: reaparecer na primeira zona, ou recomeçar o primeiro ato
+  // já vencido, é outra partida.
+  startsNewRun: (state, event) =>
+    (event.type === GAME_TOPIC.areaEntered &&
+      event.data.area === START_AREA &&
+      state.currentArea !== START_AREA) ||
+    (event.type === GAME_TOPIC.levelStarted &&
+      event.data.level === FIRST_ACT &&
+      state.completedLevels.includes(FIRST_ACT)),
   progression: sonicRules,
   wiki: {
     entities: {

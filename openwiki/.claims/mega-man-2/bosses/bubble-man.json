@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:205db5cb52b0134e2e216e85cba88a1ea97b4e81432576915c506456bef31929",
+  "pageVersion": "sha256:c5319f0e5a1f5f41663365d839efe23db6675b4efe3a68c8a1b43f256f6e161e",
   "claims": [
     {
       "id": "claim_d9a5f288bd4240868b84ccf8b0962725",
@@ -21,10 +21,20 @@
           "version": "repo-lines-v1:sha256:2dedbb63c13132e2e0054dcb56d09325f568311ad3a290257812f32784cfea53:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmRlZGJiNjNjMTMxMzJlMmUwMDU0ZGNiNTZkMDkzMjVmNTY4MzExYWQzYTI5MDI1NzgxMmYzMjc4NGNmZWE1MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmRlZGJiNjNjMTMxMzJlMmUwMDU0ZGNiNTZkMDkzMjVmNTY4MzExYWQzYTI5MDI1NzgxMmYzMjc4NGNmZWE1MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTIxMjc1MmNlNzYyN2Y5ZjUwNWJkZWViN2M1NDM1ZTkyNDlmZDljOTRkMDhhNjZkN2ViN2YxZDM2ZjM0MzY0NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2NhZmJkMmNjNzM4MmU0OTI0ZDUwMTRhMjlmYzhhYzE4YjFlYzZmZjEzZmUzYTE4YzRhYjE2OTU4MmFkYTBmMCJ9"
         }
       ]
+    },
+    {
+      "id": "claim_56da4f3849714d51a6cb762c3942bee2",
+      "statement": "Estratégia contra Bubble Man: há espinhos no teto, então evite pulos altos.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L27-L27",
+          "version": "repo-lines-v1:sha256:2dedbb63c13132e2e0054dcb56d09325f568311ad3a290257812f32784cfea53:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmRlZGJiNjNjMTMxMzJlMmUwMDU0ZGNiNTZkMDkzMjVmNTY4MzExYWQzYTI5MDI1NzgxMmYzMjc4NGNmZWE1MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmRlZGJiNjNjMTMxMzJlMmUwMDU0ZGNiNTZkMDkzMjVmNTY4MzExYWQzYTI5MDI1NzgxMmYzMjc4NGNmZWE1MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTIxMjc1MmNlNzYyN2Y5ZjUwNWJkZWViN2M1NDM1ZTkyNDlmZDljOTRkMDhhNjZkN2ViN2YxZDM2ZjM0MzY0NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODIyNjE1M2ZhMjhjYWRmNTk4YWI3ZDYwODJmMTNlMDExYjE0MTMwODhmNTZlMDAwNDJkYmI3ODU1Njc3ZTU2OSJ9"
+        }
+      ]
     }
   ],
   "verification": {
     "by": "openwiki/0.11.0",
-    "at": "2027-01-02T00:06:50.152Z"
+    "at": "2027-01-02T00:16:21.194Z"
   }
 }

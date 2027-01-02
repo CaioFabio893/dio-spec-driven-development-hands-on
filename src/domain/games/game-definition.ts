@@ -58,6 +58,11 @@ export interface GameDefinition {
   /** Só os tópicos que o jogo produz; os demais são recusados. */
   telemetry: Readonly<Partial<Record<TelemetryTopic, PayloadCheck>>>;
   profiling: ProfilingPolicy;
+  /**
+   * Em jogos sem volta, diz quando o evento só pode ser de uma partida nova
+   * na mesma sessão. Sem esta função, o progresso nunca é zerado.
+   */
+  startsNewRun?(state: PlayerWorldState, event: GameEvent): boolean;
   /** A ordem é a prioridade: vence a primeira que responder. */
   progression: readonly ProgressionRule[];
   wiki: WikiContract;
