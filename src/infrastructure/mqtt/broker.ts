@@ -1,13 +1,39 @@
 import { spawn, spawnSync, type ChildProcess } from "node:child_process";
 import { once } from "node:events";
-import { connect } from "node:net";
+import { connectAsync } from "mqtt";
 
 const BROKER_HOST = "127.0.0.1";
 const BROKER_PORT = 1883;
 
-/** Sobe o EMQX com podman compose — o único jeito de iniciar o broker. */
+export type Runtime = "podman" | "docker";
+
+const RUNTIMES: readonly Runtime[] = ["podman", "docker"];
+
+function temCompose(runtime: Runtime): boolean {
+  const { status } = spawnSync(runtime, ["compose", "version"], {
+    stdio: "ignore",
+  });
+  return status === 0;
+}
+
+/** Podman primeiro; Docker só quando o `podman compose` não existe. */
+export function escolherRuntime(
+  disponivel: (runtime: Runtime) => boolean = temCompose,
+): Runtime {
+  const runtime = RUNTIMES.find((candidato) => disponivel(candidato));
+  if (runtime === undefined) {
+    throw new Error(
+      "nem `podman compose` nem `docker compose` foram encontrados. " +
+        `Instale um deles ou use broker=externo com um broker em ${BROKER_HOST}:${BROKER_PORT}`,
+    );
+  }
+  return runtime;
+}
+
+/** Sobe o EMQX do `compose.yaml` com o runtime disponível. */
 export function startBroker(): void {
-  const result = spawnSync("podman", ["compose", "up", "-d"], {
+  const runtime = escolherRuntime();
+  const result = spawnSync(runtime, ["compose", "up", "-d"], {
     stdio: "inherit",
   });
   if (result.error) {
@@ -15,30 +41,33 @@ export function startBroker(): void {
   }
   if (result.status !== 0) {
     throw new Error(
-      `podman compose up falhou com o código ${String(result.status)}`,
+      `${runtime} compose up falhou com o código ${String(result.status)}`,
     );
   }
 }
 
-/** Espera a porta MQTT aceitar conexões antes de publicar. */
-export async function waitForBroker(timeoutMs = 15_000): Promise<void> {
+/**
+ * Espera o broker aceitar uma conexão MQTT. A porta aberta não basta: o proxy
+ * do Docker a abre antes de o EMQX estar pronto.
+ */
+export async function waitForBroker(timeoutMs = 60_000): Promise<void> {
   const limite = Date.now() + timeoutMs;
   while (Date.now() < limite) {
-    const pronta = await new Promise<boolean>((resolve) => {
-      const socket = connect({ host: BROKER_HOST, port: BROKER_PORT });
-      socket.once("connect", () => {
-        socket.destroy();
-        resolve(true);
-      });
-      socket.once("error", () => {
-        socket.destroy();
-        resolve(false);
-      });
-    });
-    if (pronta) return;
-    await new Promise((resolve) => setTimeout(resolve, 200));
+    try {
+      const client = await connectAsync(
+        `mqtt://${BROKER_HOST}:${BROKER_PORT}`,
+        { reconnectPeriod: 0, connectTimeout: 2_000 },
+        false,
+      );
+      await client.endAsync();
+      return;
+    } catch {
+      await new Promise((resolve) => setTimeout(resolve, 200));
+    }
   }
-  throw new Error(`broker MQTT não ficou pronto em ${timeoutMs}ms`);
+  throw new Error(
+    `nenhum broker MQTT respondeu em ${BROKER_HOST}:${BROKER_PORT} após ${timeoutMs}ms`,
+  );
 }
 
 /**

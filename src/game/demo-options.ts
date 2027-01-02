@@ -11,6 +11,8 @@ export interface DemoOptions {
   fita: string;
   fitaPath: string;
   speed: number;
+  /** `broker=externo`: usa o broker que já está no ar, sem subir container. */
+  brokerExterno: boolean;
 }
 
 /** As fitas gravadas de um jogo, pelo nome do arquivo. */
@@ -24,15 +26,17 @@ export function fitasDe(slug: string): string[] {
 }
 
 /**
- * Lê `jogo=`, `fita=` e `speed=` (com ou sem `--`). O jogo aceita o slug ou o
+ * Lê `jogo=`, `fita=`, `speed=` e `broker=` (com ou sem `--`). O jogo aceita o slug ou o
  * começo dele, se só um jogo combinar. Opção errada lista as que existem.
  */
 export function parseDemoOptions(args: readonly string[]): DemoOptions {
   const values = new Map<string, string>();
   for (const arg of args) {
     const [, key, value] = /^(?:--)?([a-z]+)=(.*)$/.exec(arg) ?? [];
-    if (key === undefined || !["jogo", "fita", "speed"].includes(key)) {
-      throw new Error(`opção "${arg}" desconhecida. Use jogo=, fita= e speed=`);
+    if (key === undefined || !["jogo", "fita", "speed", "broker"].includes(key)) {
+      throw new Error(
+        `opção "${arg}" desconhecida. Use jogo=, fita=, speed= e broker=`,
+      );
     }
     values.set(key, value ?? "");
   }
@@ -60,10 +64,16 @@ export function parseDemoOptions(args: readonly string[]): DemoOptions {
   if (!Number.isFinite(speed) || speed < 0 || values.get("speed") === "") {
     throw new Error(`speed "${values.get("speed")}" deve ser um número, a partir de 0`);
   }
+
+  const broker = values.get("broker");
+  if (broker !== undefined && broker !== "externo") {
+    throw new Error(`broker "${broker}" não existe. A única opção é externo`);
+  }
   return {
     game,
     fita,
     fitaPath: join(FITAS_DIR, game.slug, `${fita}.json`),
     speed,
+    brokerExterno: broker === "externo",
   };
 }
