@@ -55,7 +55,7 @@ def build(
         tool_caller = McpToolCaller(root)
 
     bus = MqttEventBus(client, settings.mqtt_url)
-    retriever = McpWikiRetriever(root, tool_caller, limit=settings.world_advisor_max_pages)
+    retriever = McpWikiRetriever(root, tool_caller)
     model = OpenRouterAdviceModel(
         chat=chat,
         api_key=settings.openrouter_api_key,

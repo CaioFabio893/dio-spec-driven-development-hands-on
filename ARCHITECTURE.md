@@ -171,8 +171,9 @@ Atrás do bloco "!" há uma keyhole escondida...
 
 - **`compose.yaml`**: `emqx/emqx:5`, somente a porta `1883:1883`, healthcheck via `emqx_ctl status`. Sem usuário, senha ou dashboard exposto; conexões anônimas.
 - **`npm run broker:up` / `broker:down`**: sobem e derrubam o broker à parte. `npm run demo` sobe o broker sozinha, com Podman ou, se ele não existir, com Docker. Com `broker=externo`, usa um broker que já esteja em `127.0.0.1:1883`.
+- **CI**: o job `demo` toca todas as fitas contra o EMQX real, com Podman e com Docker, e `scripts/conferir-demo.ts` compara o console com os snapshots das fitas.
 - **`src/infrastructure/mqtt/mqtt-config.ts`**: `MQTT_URL` (padrão `mqtt://127.0.0.1:1883`, sobreponível por env), opções do microserviço (`subscribeOptions.qos = 1`, graceful shutdown).
-- **`src/infrastructure/mqtt/broker.ts`**: espera a porta abrir, inicia o observador `mqttx sub -t 'game/#'` (devDependency `mqttx-cli`) e **só libera a publicação depois do `Subscribed to game/#`**; o CLI é lento para iniciar e sem essa sincronização a fita passaria antes da subscrição.
+- **`src/infrastructure/mqtt/broker.ts`**: espera o broker aceitar uma conexão MQTT, inicia o observador `mqttx sub -t 'game/#'` (devDependency `mqttx-cli`) e **só libera a publicação depois do `Subscribed to game/#`**; o CLI é lento para iniciar e sem essa sincronização a fita passaria antes da subscrição.
 - **`npm start`**: microserviço MQTT puro (`NestFactory.createMicroservice`), sem adapter HTTP; exige broker já rodando.
 - **Payload no broker**: envelope Nest `{ pattern, data: { type, game, sessionId, ts, data } }` — o consumidor vê apenas o envelope interno.
 

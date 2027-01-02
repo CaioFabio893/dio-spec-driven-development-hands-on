@@ -16,13 +16,16 @@ import { parseDemoOptions } from "./demo-options.js";
 import { parseFita, runPlaythrough } from "./playthrough-runner.js";
 
 async function demo(): Promise<void> {
-  const { game, fita: nome, fitaPath, speed } = parseDemoOptions(
-    process.argv.slice(2),
-  );
+  const { game, fita: nome, fitaPath, speed, brokerExterno } =
+    parseDemoOptions(process.argv.slice(2));
   const fita = parseFita(readFileSync(fitaPath, "utf8"));
 
-  startBroker();
-  await waitForBroker();
+  if (brokerExterno) {
+    await waitForBroker(5_000);
+  } else {
+    startBroker();
+    await waitForBroker();
+  }
 
   const app = await NestFactory.createMicroservice(AppModule, {
     ...MQTT_SERVER_OPTIONS,

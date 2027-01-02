@@ -31,7 +31,7 @@ class WorldAdvisor:
         self._model = model
         self._bus = bus
         self._max_pages = max_pages
-        self._seen: set[tuple[str, str]] = set()
+        self._seen: set[tuple[str, str, str]] = set()
         bus.subscribe(PROFILE_CHANGED_TOPIC, self.advise)
 
     @staticmethod
@@ -49,13 +49,14 @@ class WorldAdvisor:
             return
 
         profile = event.data["profile"]
-        key = (event.sessionId, profile)
+        key = (event.game, event.sessionId, profile)
         if key in self._seen:
             return
 
-        query = f"perfil {profile} super mario world"
-        pages = self._attempt(lambda: self._retriever.search(query))
-        if pages is None:
+        query = f"perfil {profile} {event.game.replace('-', ' ')}"
+        pages = self._attempt(lambda: self._retriever.search(event.game, query))
+        if not pages:
+            logger.warning("world-advisor: nenhuma página para o jogo %s", event.game)
             return
 
         contents: dict[str, str] = {}
@@ -65,7 +66,7 @@ class WorldAdvisor:
                 return
             contents[page] = text
 
-        draft = self._attempt(lambda: self._model.generate(profile, contents))
+        draft = self._attempt(lambda: self._model.generate(event.game, profile, contents))
         if draft is None or draft.wikiPage not in contents:
             return
 

@@ -58,11 +58,17 @@ describe("opções da demo", () => {
     ]);
   });
 
+  it("só dispensa o container com broker=externo", () => {
+    expect(parseDemoOptions([]).brokerExterno).toBe(false);
+    expect(parseDemoOptions(["broker=externo"]).brokerExterno).toBe(true);
+  });
+
   it.each([
     [["jogo=pong"], "sonic-the-hedgehog"],
     [["jogo=s"], "super-mario-world"],
     [["jogo=sonic", "fita=nada"], "casual, completionist, speedrunner"],
     [["speed=rápido"], "speed"],
+    [["broker=docker"], "externo"],
     [["jogos=sonic"], "jogo="],
   ])("%j falha dizendo o que é aceito", (args, trecho) => {
     expect(() => parseDemoOptions(args)).toThrow(trecho);

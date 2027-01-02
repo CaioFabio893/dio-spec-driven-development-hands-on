@@ -33,3 +33,7 @@ A etapa 05 entregou a demo com `EventBusService` sobre `@nestjs/event-emitter` (
 - **Positivas**: o diff da etapa mostra o contrato sobrevivendo e só o transporte trocando; os eventos ficam visíveis em tempo real no MQTTX; consumidores determinísticos intactos.
 - **Negativas**: `npm start` e `npm run demo` passam a exigir Podman com `podman compose` e a porta 1883 livre; a demo espera alguns segundos pelo CLI do MQTTX antes de publicar.
 - **Não cobertas**: persistência/replay, TLS, autenticação, dashboard, tracing ponta a ponta, agente LLM — permanecem fora de escopo.
+
+## Atualização (jan/2027, issue #8)
+
+A demo aceita Docker quando não há Podman, e `broker=externo` dispensa o container. A CI passou a ter um job com EMQX real, além da suíte sem broker.
