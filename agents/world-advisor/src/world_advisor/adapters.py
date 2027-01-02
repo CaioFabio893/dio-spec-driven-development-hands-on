@@ -20,7 +20,10 @@ from pydantic import BaseModel
 
 from .models import GameEvent
 
-GAME_WIKI_PREFIX = "openwiki/super-mario-world/"
+# A busca do OpenWiki cobre todos os jogos e recusa limites maiores que este.
+SEARCH_LIMIT = 20
+# Páginas sobre a wiki, não sobre o jogo: não servem de evidência para uma dica.
+META_PAGES = ("index.md", "schema.md")
 DEFAULT_MODEL = "google/gemma-4-31b-it"
 OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
 
@@ -52,13 +55,14 @@ class OpenRouterAdviceModel:
             )
         self._chat = chat.with_structured_output(AdviceSchema)
 
-    def generate(self, profile: str, pages: dict[str, str]) -> Any:
+    def generate(self, game: str, profile: str, pages: dict[str, str]) -> Any:
         page_list = "\n".join(f"- {page}" for page in pages)
         system = (
             "Você é o WorldAdvisor do Game Copilot. Escreva a dica em português do Brasil, "
-            "curta e acionável. Perfil do jogador: {profile}. "
+            "curta e acionável. Jogo: {game}; não use conhecimento de outro jogo. "
+            "Perfil do jogador: {profile}. "
             "Cite em wikiPage exatamente uma destas páginas, sem inventar caminhos:\n{pages}"
-        ).format(profile=profile, pages=page_list)
+        ).format(game=game, profile=profile, pages=page_list)
         context = "\n\n".join(f"### {page}\n{content}" for page, content in pages.items())
         return self._chat.invoke(
             [
@@ -147,26 +151,25 @@ class McpToolCaller:
 
 
 class McpWikiRetriever:
-    def __init__(self, root: str, tool_caller: ToolCaller, limit: int = 3) -> None:
+    def __init__(self, root: str, tool_caller: ToolCaller) -> None:
         self._root = root
         self._caller = tool_caller
-        self._limit = limit
         self._sections: dict[str, list[str]] = {}
 
-    def search(self, query: str) -> list[str]:
+    def search(self, game: str, query: str) -> list[str]:
         result = self._caller.call(
             "openwiki_search",
-            {"root": self._root, "query": query, "limit": self._limit},
+            {"root": self._root, "query": query, "limit": SEARCH_LIMIT},
         )
-        pages: list[str] = []
+        prefix = f"openwiki/{game}/"
+        sections: dict[str, list[str]] = {}
         for item in result.get("results", []):
             page, _, anchor = item["ref"][0].partition("#")
-            if not page.startswith(GAME_WIKI_PREFIX):
+            if not page.startswith(prefix) or page.removeprefix(prefix) in META_PAGES:
                 continue
-            if page not in pages:
-                pages.append(page)
-            self._sections.setdefault(page, []).append(anchor)
-        return pages
+            sections.setdefault(page, []).append(anchor)
+        self._sections = sections
+        return list(sections)
 
     def read(self, page: str) -> str:
         result = self._caller.call(

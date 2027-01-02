@@ -6,6 +6,8 @@ from dataclasses import asdict, dataclass, field
 from typing import Any
 
 RECOMMENDATIONS_TOPIC = "game/recommendations"
+# Envelope sem `game` vale como este jogo, igual ao registro em TypeScript.
+DEFAULT_GAME = "super-mario-world"
 
 
 @dataclass(frozen=True)
@@ -14,6 +16,7 @@ class GameEvent:
     sessionId: str
     ts: int
     data: dict[str, Any]
+    game: str = DEFAULT_GAME
 
 
 @dataclass(frozen=True)
@@ -42,4 +45,5 @@ def recommendation_event(event: GameEvent, data: RecommendationData) -> GameEven
         sessionId=event.sessionId,
         ts=event.ts,
         data=asdict(data),
+        game=event.game,
     )

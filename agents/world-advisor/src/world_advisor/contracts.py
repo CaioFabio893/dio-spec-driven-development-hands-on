@@ -9,13 +9,15 @@ from .models import GameEvent, RecommendationDraft
 
 
 class WikiRetriever(Protocol):
-    def search(self, query: str) -> list[str]: ...
+    def search(self, game: str, query: str) -> list[str]: ...
 
     def read(self, page: str) -> str: ...
 
 
 class AdviceModel(Protocol):
-    def generate(self, profile: str, pages: dict[str, str]) -> RecommendationDraft: ...
+    def generate(
+        self, game: str, profile: str, pages: dict[str, str]
+    ) -> RecommendationDraft: ...
 
 
 class EventBus(Protocol):

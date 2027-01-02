@@ -8,6 +8,10 @@ Consumidor inteligente do Game Copilot: processo Python separado que assina `gam
 - `tests/`: doubles de MCP, LLM e barramento — nenhuma chamada de rede na suíte.
 - `__main__.py`: entrypoint `uv run --project agents/world-advisor agents/world-advisor`.
 
+## Um agente, vários jogos
+
+O jogo vem do campo `game` do evento (sem ele, `super-mario-world`). A busca do OpenWiki cobre a wiki inteira; o agente pede 20 trechos, o máximo aceito, fica só com as páginas de `openwiki/<game>/` e lê até `WORLD_ADVISOR_MAX_PAGES`. Jogo sem página não chama o modelo.
+
 ## Testes
 
 ```bash
@@ -44,10 +48,10 @@ uv run --project agents/world-advisor agents/world-advisor
 ./node_modules/.bin/mqttx sub -t 'game/#' -h 127.0.0.1 -p 1883
 
 # terminal 3 — demo (o próprio Demo já abre um observador)
-npm run demo -- fita=completionist
+npm run demo -- jogo=sonic fita=completionist
 ```
 
-O console e o observador mostram `game/recommendations` de `progression-advisor` e de `world-advisor`. O agente publica no máximo uma dica por `(sessionId, perfil)`; se o modelo citar página fora do retrieval, se o MCP/LLM falhar ou se a chave estiver ausente, nenhuma recomendação é publicada. O retry é único (falha fechada).
+O console e o observador mostram `game/recommendations` de `progression-advisor` e de `world-advisor`. O agente publica no máximo uma dica por `(game, sessionId, perfil)`; se o modelo citar página fora do retrieval, se o MCP/LLM falhar ou se a chave estiver ausente, nenhuma recomendação é publicada. O retry é único (falha fechada).
 
 A fita dura ~1,85 s em `speed=1`, enquanto uma chamada ao modelo pode levar alguns segundos. Para ver a dica do agente no próprio console da demo, rode `npm run demo -- fita=completionist speed=0.1` (ou mantenha o observador `mqttx sub` aberto depois que a demo terminar).
 
@@ -60,6 +64,7 @@ O payload segue o envelope do `@nestjs/microservices` usado pelo restante de `ga
   "pattern": "game/recommendations",
   "data": {
     "type": "game/recommendations",
+    "game": "super-mario-world",
     "sessionId": "completionist-demo",
     "ts": 500,
     "data": {
