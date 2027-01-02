@@ -1,13 +1,13 @@
 import { describe, expect, it } from "vitest";
 import {
+  actsInOrder,
   emeraldTotal,
-  giantRingLevels,
+  hasGiantRing,
   sonicWikiProblems,
 } from "../src/domain/games/sonic-the-hedgehog/wiki.js";
 import { SONIC_EXITS } from "../src/domain/games/sonic-the-hedgehog/index.js";
 import {
   areasInOrder,
-  levelById,
   type KnowledgeIndex,
 } from "../src/domain/knowledge/knowledge-index.js";
 import { loadKnowledge } from "../src/infrastructure/knowledge/knowledge-loader.js";
@@ -30,7 +30,9 @@ describe("wiki de Sonic the Hedgehog (páginas reais)", () => {
   });
 
   it("dá dez chances para seis esmeraldas, nenhuma na Scrap Brain", () => {
-    const chances = giantRingLevels(index);
+    const chances = actsInOrder(index)
+      .filter(hasGiantRing)
+      .map((act) => act.id);
     expect(emeraldTotal(index)).toBe(6);
     expect(chances).toHaveLength(10);
     expect(chances[0]).toBe("green-hill-1");
@@ -39,14 +41,7 @@ describe("wiki de Sonic the Hedgehog (páginas reais)", () => {
   });
 
   it("vai do primeiro ato ao final do jogo pela saída normal, sem pular fase", () => {
-    const caminho: string[] = [];
-    let atual = "green-hill-1";
-    while (atual !== "ending" && caminho.length <= index.levels.length) {
-      caminho.push(atual);
-      atual =
-        levelById(index, atual)?.exits.find((e) => e.kind === "normal")
-          ?.goesTo ?? "ending";
-    }
+    const caminho = actsInOrder(index).map((act) => act.id);
     expect(caminho).toHaveLength(19);
     expect(caminho.at(-1)).toBe("final-zone");
   });

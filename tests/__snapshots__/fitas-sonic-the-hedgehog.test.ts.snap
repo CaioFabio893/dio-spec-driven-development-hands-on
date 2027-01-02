@@ -1,0 +1,51 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`fitas de Sonic the Hedgehog (app Nest completa) > casual 1`] = `
+[
+  "0 casual: Próximo ato: Green Hill Zone Ato 1. <openwiki/sonic-the-hedgehog/levels/green-hill-1.md>",
+  "700 casual: Próximo ato: Green Hill Zone Ato 2. <openwiki/sonic-the-hedgehog/levels/green-hill-2.md>",
+  "1300 perfil casual",
+  "1300 casual: Próximo ato: Green Hill Zone Ato 3. <openwiki/sonic-the-hedgehog/levels/green-hill-3.md>",
+  "1800 casual: Chefe Egg Wrecker: fique nas plataformas laterais e acerte a cabine quando a bola de demolição estiver do outro lado. <openwiki/sonic-the-hedgehog/bosses/egg-wrecker.md>",
+  "2200 casual: Próximo ato: Marble Zone Ato 1. <openwiki/sonic-the-hedgehog/levels/marble-1.md>",
+  "2400 casual: Cuidado em Marble Zone: lava e blocos que esmagam nas masmorras. Dica: espere a prensa subir antes de passar e não pule às cegas sobre a lava. <openwiki/sonic-the-hedgehog/areas/marble.md>",
+  "2700 casual: Próximo ato: Marble Zone Ato 1. <openwiki/sonic-the-hedgehog/levels/marble-1.md>",
+  "3100 casual: Próximo ato: Marble Zone Ato 2. <openwiki/sonic-the-hedgehog/levels/marble-2.md>",
+  "3400 casual: Cuidado em Labyrinth Zone: afogamento: debaixo d'água Sonic fica lento e sem ar. Dica: pare nos pontos do chão que soltam bolhas e respire uma antes de seguir, ou volte à superfície. <openwiki/sonic-the-hedgehog/areas/labyrinth.md>",
+  "3700 casual: Próximo ato: Labyrinth Zone Ato 1. <openwiki/sonic-the-hedgehog/levels/labyrinth-1.md>",
+  "4180 casual: Próximo ato: Labyrinth Zone Ato 2. <openwiki/sonic-the-hedgehog/levels/labyrinth-2.md>",
+  "4480 casual: Cuidado em Scrap Brain Zone Ato 3: afogamento, como na Labyrinth Zone. Dica: respire uma bolha de ar antes de cada trecho debaixo d'água. <openwiki/sonic-the-hedgehog/levels/scrap-brain-3.md>",
+]
+`;
+
+exports[`fitas de Sonic the Hedgehog (app Nest completa) > completionist 1`] = `
+[
+  "0 casual: Próximo ato: Green Hill Zone Ato 1. <openwiki/sonic-the-hedgehog/levels/green-hill-1.md>",
+  "300 casual: Próximo ato: Green Hill Zone Ato 2. <openwiki/sonic-the-hedgehog/levels/green-hill-2.md>",
+  "550 perfil casual",
+  "750 perfil completionist",
+  "750 casual: Próximo ato: Green Hill Zone Ato 3. <openwiki/sonic-the-hedgehog/levels/green-hill-3.md>",
+  "750 completionist: Próximo ato: Green Hill Zone Ato 3. <openwiki/sonic-the-hedgehog/levels/green-hill-3.md>",
+  "900 completionist: Faltam 4 esmeraldas e restam 8 chances. Termine Marble Zone Ato 1 com 50 anéis ou mais e entre no anel gigante. <openwiki/sonic-the-hedgehog/levels/marble-1.md>",
+  "1450 completionist: Marble Zone Ato 1 ficou sem o anel gigante. Faltam 4 esmeraldas e restam 7 chances. Termine Marble Zone Ato 2 com 50 anéis ou mais e entre no anel gigante. <openwiki/sonic-the-hedgehog/levels/marble-2.md>",
+  "1650 completionist: Próximo ato: Marble Zone Ato 3. <openwiki/sonic-the-hedgehog/levels/marble-3.md>",
+  "1850 completionist: Faltam 4 esmeraldas e restam 6 chances. Termine Spring Yard Zone Ato 1 com 50 anéis ou mais e entre no anel gigante. <openwiki/sonic-the-hedgehog/levels/spring-yard-1.md>",
+  "2200 completionist: Spring Yard Zone Ato 1 ficou sem o anel gigante. Faltam 4 esmeraldas e restam 5 chances. Termine Spring Yard Zone Ato 2 com 50 anéis ou mais e entre no anel gigante. <openwiki/sonic-the-hedgehog/levels/spring-yard-2.md>",
+  "2400 completionist: Spring Yard Zone Ato 2 ficou sem o anel gigante. Faltam 4 esmeraldas e restam 4 chances. Termine Labyrinth Zone Ato 1 com 50 anéis ou mais e entre no anel gigante. Nenhuma chance pode falhar. <openwiki/sonic-the-hedgehog/levels/labyrinth-1.md>",
+  "2600 completionist: Faltam 4 esmeraldas e restam 4 chances. Termine Labyrinth Zone Ato 1 com 50 anéis ou mais e entre no anel gigante. Nenhuma chance pode falhar. <openwiki/sonic-the-hedgehog/levels/labyrinth-1.md>",
+  "2950 completionist: O final bom saiu do alcance nesta partida. Faltam 4 esmeraldas e restam 3 chances. <openwiki/sonic-the-hedgehog/collectibles/chaos-emerald.md>",
+]
+`;
+
+exports[`fitas de Sonic the Hedgehog (app Nest completa) > speedrunner 1`] = `
+[
+  "0 casual: Próximo ato: Green Hill Zone Ato 1. <openwiki/sonic-the-hedgehog/levels/green-hill-1.md>",
+  "140 casual: Próximo ato: Green Hill Zone Ato 2. <openwiki/sonic-the-hedgehog/levels/green-hill-2.md>",
+  "280 perfil speedrunner",
+  "280 casual: Próximo ato: Green Hill Zone Ato 3. <openwiki/sonic-the-hedgehog/levels/green-hill-3.md>",
+  "280 speedrunner: Próximo ato: Green Hill Zone Ato 3. <openwiki/sonic-the-hedgehog/levels/green-hill-3.md>",
+  "420 speedrunner: Chefe Egg Wrecker: fique nas plataformas laterais e acerte a cabine quando a bola de demolição estiver do outro lado. <openwiki/sonic-the-hedgehog/bosses/egg-wrecker.md>",
+  "480 speedrunner: Próximo ato: Marble Zone Ato 1. Passe direto pelo anel gigante no fim: a fase especial é opcional. <openwiki/sonic-the-hedgehog/world-map.md>",
+  "690 speedrunner: Próximo ato: Marble Zone Ato 2. Passe direto pelo anel gigante no fim: a fase especial é opcional. <openwiki/sonic-the-hedgehog/world-map.md>",
+]
+`;

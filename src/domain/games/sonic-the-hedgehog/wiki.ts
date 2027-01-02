@@ -1,4 +1,8 @@
-import { type KnowledgeIndex } from "../../knowledge/knowledge-index.js";
+import {
+  levelById,
+  type KnowledgeIndex,
+  type KnowledgeLevel,
+} from "../../knowledge/knowledge-index.js";
 import { bossMismatches, brokenLinks } from "../wiki-integrity.js";
 
 export function emeraldTotal(index: KnowledgeIndex): number {
@@ -8,17 +12,20 @@ export function emeraldTotal(index: KnowledgeIndex): number {
   return Number(emerald?.["total"] ?? 0);
 }
 
-/** Os atos que oferecem o anel gigante, na ordem do jogo. */
-export function giantRingLevels(index: KnowledgeIndex): string[] {
-  const ordem = new Map(index.areas.map((area) => [area.id, area.order]));
-  return index.levels
-    .filter((level) => level.exits.some((exit) => exit.kind === "giant-ring"))
-    .sort(
-      (a, b) =>
-        (ordem.get(a.area) ?? 0) - (ordem.get(b.area) ?? 0) ||
-        a.id.localeCompare(b.id),
-    )
-    .map((level) => level.id);
+/** Os atos na ordem do jogo, seguindo a saída normal desde o primeiro. */
+export function actsInOrder(index: KnowledgeIndex): KnowledgeLevel[] {
+  const acts: KnowledgeLevel[] = [];
+  let act = index.levels.find((level) => level.prerequisites.length === 0);
+  while (act !== undefined && !acts.includes(act)) {
+    acts.push(act);
+    const next = act.exits.find((exit) => exit.kind === "normal")?.goesTo;
+    act = next === undefined ? undefined : levelById(index, next);
+  }
+  return acts;
+}
+
+export function hasGiantRing(act: KnowledgeLevel): boolean {
+  return act.exits.some((exit) => exit.kind === "giant-ring");
 }
 
 export function sonicWikiProblems(
@@ -29,11 +36,14 @@ export function sonicWikiProblems(
     ...brokenLinks(index, { exits, terminals: ["ending"] }),
     ...bossMismatches(index),
   ];
+  if (actsInOrder(index).length !== index.levels.length) {
+    problemas.push("a saída normal não passa por todos os atos");
+  }
   const total = emeraldTotal(index);
   if (!Number.isInteger(total) || total < 1) {
     problemas.push("chaos-emerald: `total` deve ser um número inteiro positivo");
   }
-  if (giantRingLevels(index).length < total) {
+  if (index.levels.filter(hasGiantRing).length < total) {
     problemas.push("há menos anéis gigantes do que esmeraldas");
   }
   return problemas;
