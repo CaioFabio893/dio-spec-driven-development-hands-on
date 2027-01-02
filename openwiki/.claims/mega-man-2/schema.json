@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:96529dfeb77b18dc3451a64786de0b13ed643f964c658ca292dece21cdbf9928",
+  "claims": [
+    {
+      "id": "claim_bf989d97752e4f8f81cc7366b73ae94c",
+      "statement": "O jogador escolhe a ordem das fases.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L11-L11",
+          "version": "repo-lines-v1:sha256:a58a71b8434d444b614e0b1ba1a42603567f08c0f7cc3bdfdc4f8250594e90e2:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTU4YTcxYjg0MzRkNDQ0YjYxNGUwYjFiYTFhNDI2MDM1NjdmMDhjMGY3Y2MzYmRmZGM0ZjgyNTA1OTRlOTBlMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTU4YTcxYjg0MzRkNDQ0YjYxNGUwYjFiYTFhNDI2MDM1NjdmMDhjMGY3Y2MzYmRmZGM0ZjgyNTA1OTRlOTBlMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzNlYzY1NWIwZGM4YmYxODM2YTJmZmZlMDE1Yzg5OGYzM2ZkMGM0YzE1ZjgyOWY3MjRmOWM0YzdlNDRlNWQ2NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzA1YWZkMzViZmUyZDAyNTRhNGQ0ODRlZTMxYzJhNmNmNjhmM2Q0MGE2YzFmZjZlNTk5MDFjZDdiYjY3NzI4ZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_944c7ab5fb5e4525a183cb3a63083665",
+      "statement": "Vencer um Robot Master dá a arma especial dele.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L12-L12",
+          "version": "repo-lines-v1:sha256:91bc83dc7dcba3d88595b5bdac3a7b74f4b81cb0172cb26f3c0f219a368ca4d9:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTFiYzgzZGM3ZGNiYTNkODg1OTViNWJkYWMzYTdiNzRmNGI4MWNiMDE3MmNiMjZmM2MwZjIxOWEzNjhjYTRkOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTFiYzgzZGM3ZGNiYTNkODg1OTViNWJkYWMzYTdiNzRmNGI4MWNiMDE3MmNiMjZmM2MwZjIxOWEzNjhjYTRkOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzVkOTY5YjZkOTc0NDZiZGNkYTI0OWY5ZDgwZjJkYjU1MWVlODhhNDYwYTdjMjQ1NTY4MmE4NmU4YWExN2RmNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGU4MTY5MDQ3Y2U3NDIzMmNmY2Q0MDc1NGI2OTJmZTBkOTliZTdkMDA3MDE5MjY2ZmU0M2UwZDQzYjFhYTg2OSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:06:50.152Z"
+  }
+}

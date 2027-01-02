@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:8a860be87761e4a6a9523bd86382efa7361a3ab8db744f372b8fa24298ce7816",
+  "claims": [
+    {
+      "id": "claim_dd34811c09ed44178c5123607055b236",
+      "statement": "Atomic Fire é a arma do Heat Man.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L21-L21",
+          "version": "repo-lines-v1:sha256:2f412635e8c76e7eda13a97e5e738a7fe41ac5b1646bb493060431fec1a5ace6:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmY0MTI2MzVlOGM3NmU3ZWRhMTNhOTdlNWU3MzhhN2ZlNDFhYzViMTY0NmJiNDkzMDYwNDMxZmVjMWE1YWNlNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmY0MTI2MzVlOGM3NmU3ZWRhMTNhOTdlNWU3MzhhN2ZlNDFhYzViMTY0NmJiNDkzMDYwNDMxZmVjMWE1YWNlNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGQ3NTQzM2EzNzMyMGYxYTM1ODc3Yzc3MDQzNjM3MDM4MjI2ZmJhYzM0OTkxYjdmMWNmYjBiZmU4Y2U2MGRlMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjg2NGZlYzZlMTBjMTA4OTExNDFjOWIwM2U3OWU3MWU1ZTQzNGNkMDQyNzhhZTc5NTQ2Njc4ZDU5YTY4Y2RkYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_9407b71d4bf34a20b7b08af194c30d2a",
+      "statement": "Atomic Fire é a fraqueza do Wood Man.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L22-L22",
+          "version": "repo-lines-v1:sha256:d9e0e3328d2ab9bf7bfef9adb9e125da0327b16a2ba1dfb426bf1e91b0d62e8f:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDllMGUzMzI4ZDJhYjliZjdiZmVmOWFkYjllMTI1ZGEwMzI3YjE2YTJiYTFkZmI0MjZiZjFlOTFiMGQ2MmU4ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDllMGUzMzI4ZDJhYjliZjdiZmVmOWFkYjllMTI1ZGEwMzI3YjE2YTJiYTFkZmI0MjZiZjFlOTFiMGQ2MmU4ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2RlNzI5OGZhNjlmMzFkMjc5NTFmMjY2ZTJjMzNiODMwNGVkNDI5NTJkOTE4MjhjMTg5NmExNjc1OWQ3ZmViNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTkxYWY2Nzc3MmI1NDRmNWY3ZDk5YWMxM2RkNmY4NjE3MTQ3MThmNmNhNmFmMjJhZGUzM2IwODk2OWM4MWIxNSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:06:50.152Z"
+  }
+}

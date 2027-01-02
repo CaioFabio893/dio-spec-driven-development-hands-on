@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:1e3c23a04a32dd54aaf09159614cfda5b770442628f29e4e35061df6787e69e0",
+  "claims": [
+    {
+      "id": "claim_ebd9426401a349bc81c0bc3b227abc67",
+      "statement": "O jogador escolhe a ordem das fases.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L11-L11",
+          "version": "repo-lines-v1:sha256:a58a71b8434d444b614e0b1ba1a42603567f08c0f7cc3bdfdc4f8250594e90e2:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTU4YTcxYjg0MzRkNDQ0YjYxNGUwYjFiYTFhNDI2MDM1NjdmMDhjMGY3Y2MzYmRmZGM0ZjgyNTA1OTRlOTBlMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTU4YTcxYjg0MzRkNDQ0YjYxNGUwYjFiYTFhNDI2MDM1NjdmMDhjMGY3Y2MzYmRmZGM0ZjgyNTA1OTRlOTBlMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzNlYzY1NWIwZGM4YmYxODM2YTJmZmZlMDE1Yzg5OGYzM2ZkMGM0YzE1ZjgyOWY3MjRmOWM0YzdlNDRlNWQ2NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzA1YWZkMzViZmUyZDAyNTRhNGQ0ODRlZTMxYzJhNmNmNjhmM2Q0MGE2YzFmZjZlNTk5MDFjZDdiYjY3NzI4ZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c46ee3f96953432dac210770a871d782",
+      "statement": "Uma fase vencida não pode ser jogada de novo.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L13-L13",
+          "version": "repo-lines-v1:sha256:57e744127dbaf89e83a68b59c876ccee1a4a20436bd2397ff4fc196540eda6ea:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTdlNzQ0MTI3ZGJhZjg5ZTgzYTY4YjU5Yzg3NmNjZWUxYTRhMjA0MzZiZDIzOTdmZjRmYzE5NjU0MGVkYTZlYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTdlNzQ0MTI3ZGJhZjg5ZTgzYTY4YjU5Yzg3NmNjZWUxYTRhMjA0MzZiZDIzOTdmZjRmYzE5NjU0MGVkYTZlYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzZkYjIxMzQ3Y2Q4NTUwNGJlN2Y4MDdkMjZiMjE0MDJhZDQ4ZmEwYWFiOThlMWE0ZmM2NjdkMTc5OTM0ZmY0YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTk4N2VkYmE5MjlhMjliYjdhOWNkYzdjMjBhOGQ1MzI2Y2U4NzBiMThlMDIxZjgzM2ZjMGZlZTYzODRhM2ZkNSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:06:50.152Z"
+  }
+}

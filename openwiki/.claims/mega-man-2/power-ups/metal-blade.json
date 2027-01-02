@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:2d67a1e0c98ee4b1dd2c4f3faf05890c5c0d270e53474f4a134a3a9da505499d",
+  "claims": [
+    {
+      "id": "claim_4b392da64c5f4fd6a6a333a8dc24817e",
+      "statement": "Metal Blade é a arma do Metal Man.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L19-L19",
+          "version": "repo-lines-v1:sha256:228273e09ef2b9030b56f9de58b96b4c62f6905a14b5f29e90235bdc5afb3792:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjI4MjczZTA5ZWYyYjkwMzBiNTZmOWRlNThiOTZiNGM2MmY2OTA1YTE0YjVmMjllOTAyMzViZGM1YWZiMzc5MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjI4MjczZTA5ZWYyYjkwMzBiNTZmOWRlNThiOTZiNGM2MmY2OTA1YTE0YjVmMjllOTAyMzViZGM1YWZiMzc5MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTYxMDM2ZDdhYzI0ODhlNWY4N2RkNTI2ZDI2ODJiOWY4MTNhMmQyNmIyMjRkNmY0ZjM5MWQ1NTIzNWI3NDczZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmQwMDA3ZWVjZGQzNzc0MDdhNjFkOGU3Y2E5NTEyMTc5NmViMmJhMjVlYTI1NGNjNzU1NGQ2M2I0NDUzMGUzMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_7343f1a86ab84668b5b46e0d250c2836",
+      "statement": "Metal Blade é a fraqueza do Bubble Man.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L20-L20",
+          "version": "repo-lines-v1:sha256:bb299f1c35674dd7f396d2c610184b3b4896945cedd86888c33e2e0ebe5f0d31:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmIyOTlmMWMzNTY3NGRkN2YzOTZkMmM2MTAxODRiM2I0ODk2OTQ1Y2VkZDg2ODg4YzMzZTJlMGViZTVmMGQzMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmIyOTlmMWMzNTY3NGRkN2YzOTZkMmM2MTAxODRiM2I0ODk2OTQ1Y2VkZDg2ODg4YzMzZTJlMGViZTVmMGQzMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmU1NzNlNGZiZDlhNmE2MzcwNjNjY2FjOWY3OTVlMTNkYzEyYjdlYzYzNzkxNzMxYjcxZjQ0ZmY4NTAxNDczMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWQ4YmU4YzRjMTI2YTQwOTg1YjljY2Y1YTIzMzZkMzg3YTM2ODg1ODY2YTRhMWFkNDc0MjBmNzRlMDEyMDY4YiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:06:50.152Z"
+  }
+}

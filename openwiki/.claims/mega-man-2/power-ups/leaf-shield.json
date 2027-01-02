@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:1d61bcafb620b3d0cb0109ed672b5bc2abb9f6091acfb566f587098714bdcd0d",
+  "claims": [
+    {
+      "id": "claim_1639f62cf3cf487592209d3f006f1b64",
+      "statement": "Leaf Shield é a arma do Wood Man.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L22-L22",
+          "version": "repo-lines-v1:sha256:d9e0e3328d2ab9bf7bfef9adb9e125da0327b16a2ba1dfb426bf1e91b0d62e8f:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDllMGUzMzI4ZDJhYjliZjdiZmVmOWFkYjllMTI1ZGEwMzI3YjE2YTJiYTFkZmI0MjZiZjFlOTFiMGQ2MmU4ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDllMGUzMzI4ZDJhYjliZjdiZmVmOWFkYjllMTI1ZGEwMzI3YjE2YTJiYTFkZmI0MjZiZjFlOTFiMGQ2MmU4ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2RlNzI5OGZhNjlmMzFkMjc5NTFmMjY2ZTJjMzNiODMwNGVkNDI5NTJkOTE4MjhjMTg5NmExNjc1OWQ3ZmViNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTkxYWY2Nzc3MmI1NDRmNWY3ZDk5YWMxM2RkNmY4NjE3MTQ3MThmNmNhNmFmMjJhZGUzM2IwODk2OWM4MWIxNSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:06:50.152Z"
+  }
+}

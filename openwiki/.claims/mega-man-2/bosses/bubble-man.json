@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:205db5cb52b0134e2e216e85cba88a1ea97b4e81432576915c506456bef31929",
+  "claims": [
+    {
+      "id": "claim_d9a5f288bd4240868b84ccf8b0962725",
+      "statement": "A fraqueza do Bubble Man: Metal Blade.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L20-L20",
+          "version": "repo-lines-v1:sha256:bb299f1c35674dd7f396d2c610184b3b4896945cedd86888c33e2e0ebe5f0d31:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmIyOTlmMWMzNTY3NGRkN2YzOTZkMmM2MTAxODRiM2I0ODk2OTQ1Y2VkZDg2ODg4YzMzZTJlMGViZTVmMGQzMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmIyOTlmMWMzNTY3NGRkN2YzOTZkMmM2MTAxODRiM2I0ODk2OTQ1Y2VkZDg2ODg4YzMzZTJlMGViZTVmMGQzMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmU1NzNlNGZiZDlhNmE2MzcwNjNjY2FjOWY3OTVlMTNkYzEyYjdlYzYzNzkxNzMxYjcxZjQ0ZmY4NTAxNDczMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWQ4YmU4YzRjMTI2YTQwOTg1YjljY2Y1YTIzMzZkMzg3YTM2ODg1ODY2YTRhMWFkNDc0MjBmNzRlMDEyMDY4YiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_bbebe8288362441daf1afed2439b0dea",
+      "statement": "Estratégia contra Bubble Man: há espinhos no teto, então evite pulos altos; a Metal Blade pode ser mirada para cima.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L27-L27",
+          "version": "repo-lines-v1:sha256:2dedbb63c13132e2e0054dcb56d09325f568311ad3a290257812f32784cfea53:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmRlZGJiNjNjMTMxMzJlMmUwMDU0ZGNiNTZkMDkzMjVmNTY4MzExYWQzYTI5MDI1NzgxMmYzMjc4NGNmZWE1MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmRlZGJiNjNjMTMxMzJlMmUwMDU0ZGNiNTZkMDkzMjVmNTY4MzExYWQzYTI5MDI1NzgxMmYzMjc4NGNmZWE1MyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTIxMjc1MmNlNzYyN2Y5ZjUwNWJkZWViN2M1NDM1ZTkyNDlmZDljOTRkMDhhNjZkN2ViN2YxZDM2ZjM0MzY0NyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2NhZmJkMmNjNzM4MmU0OTI0ZDUwMTRhMjlmYzhhYzE4YjFlYzZmZjEzZmUzYTE4YzRhYjE2OTU4MmFkYTBmMCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:06:50.152Z"
+  }
+}

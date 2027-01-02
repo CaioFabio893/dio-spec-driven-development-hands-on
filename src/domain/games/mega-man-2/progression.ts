@@ -76,8 +76,13 @@ const stageSelect: ProgressionRule = {
     if (opening === undefined) return undefined;
     const reward = index.levels.find((level) => level.id === opening["level"])
       ?.rewards[0];
+    const target = pending.find((b) => weaknessOf(b).includes(reward ?? ""));
+    const motivo =
+      target === undefined
+        ? "nenhuma arma do caminho é a fraqueza dele, então não adianta esperar"
+        : `a arma que ele dá, ${weaponName(index, reward ?? "")}, é a fraqueza de ${target.name}`;
     return {
-      message: `Comece por ${opening.name}: a arma que ele dá, ${weaponName(index, reward ?? "")}, abre vantagem nas outras fases.`,
+      message: `Escolha ${opening.name}: ${motivo}.`,
       page: `bosses/${opening.id}.md`,
     };
   },
