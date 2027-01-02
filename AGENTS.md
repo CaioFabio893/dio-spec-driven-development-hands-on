@@ -6,10 +6,10 @@ Assistente de gameplay: a telemetria do jogo atravessa um barramento de eventos,
 
 | Documento | O que define |
 |---|---|
-| [SCOPE.md](./SCOPE.md) | Escopo, tese, as 13 decisões registradas, non-goals, estágios e checklist |
+| [SCOPE.md](./SCOPE.md) | Escopo, tese, as decisões registradas (do original e do fork), non-goals, estágios e checklist |
 | [ARCHITECTURE.md](./ARCHITECTURE.md) | Componentes, contratos (eventos, perfis), base de conhecimento, fitas de demo, testes |
 
-Em conflito entre código e documentos, **os documentos vencem** — e devem ser atualizados se uma decisão mudar (decisões são do Thiago; registre na tabela do SCOPE.md §4).
+Em conflito entre código e documentos, **os documentos vencem** — e devem ser atualizados se uma decisão mudar (decisões são do Thiago; registre na tabela do SCOPE.md §4). Este repositório é um fork: as decisões próprias dele estão na [issue 1](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/1) e no SCOPE.md §4 (F1 a F9).
 
 ## Estado atual (atualize esta seção a cada etapa concluída)
 
@@ -23,6 +23,20 @@ Em conflito entre código e documentos, **os documentos vencem** — e devem ser
 - [x] **Etapa 07 — concluída** (`v0.7`): transporte MQTT real (Issue #35, ticket #36) — EMQX 5 via podman compose, `MqttEventBus` sobre `@nestjs/microservices` (QoS 1 + `drain`), `npm run demo` com observador MQTTX; `@nestjs/event-emitter` removido do runtime, testes com double do contrato — ver [ADR-0001](./docs/adr/0001-mqtt-emqx.md)
 - [x] **Etapa 08 — concluída** (`v0.8`): `WorldAdvisor` em Python (Issue #38, tickets #39/#40) — agente separado assinando só `game/profile_changed`, retrieval MCP da prosa da wiki, LangChain/OpenRouter (Gemma 4 31B pago) com structured output, publicação em `game/recommendations` com `evidence.wikiPage` real e falha fechada; fakes de MCP/LLM/barramento na suíte — ver [ADR-0002](./docs/adr/0002-world-advisor-python-mcp.md) e [README do agente](./agents/world-advisor/README.md)
 
+Os números de issue e PR acima são do repositório original. No fork:
+
+- [x] Issue 2 (PR 10): três bugs do motor
+- [x] Issue 3 (PR 11): `GameDefinition`, registro e campo `game` no envelope, ver [ADR-0003](./docs/adr/0003-definicao-de-jogo.md)
+- [x] Issue 4 (PR 12): wiki de Sonic the Hedgehog
+- [x] Issue 5 (PR 13): regras e fitas do Sonic, `jogo=` na demo
+- [x] Issue 6 (PR 14): recorte de Mega Man 2
+- [x] Issue 7 (PR 15): `WorldAdvisor` com a wiki do jogo do evento
+- [x] Issue 8 (PR 16): demo com Podman ou Docker e demo de cada jogo no CI
+- [x] Issue 17 (PR 18): correções da revisão final
+- [x] Issue 9 (PR 19): documentação
+
+Demo: `npm run demo -- jogo=sonic fita=completionist speed=5`.
+
 ## Fluxo de trabalho por etapa
 
 1. **Um ticket por vez, na ordem da fronteira** (issues com blockers fechados, ver §6). Cada **ticket** = uma branch `ticket/<issue>-<slug>` + um **PR próprio** para a `main` com `Closes #N` no corpo — o merge no fechamento do ticket (verde: TDD/review) mantém a `main` sempre com código funcional. A branch é **removida após o merge**; o PR merged continua acessível e, em ordem, conta a evolução do projeto.
@@ -31,11 +45,12 @@ Em conflito entre código e documentos, **os documentos vencem** — e devem ser
 
 ## Decisões vinculantes (não reabrir sem o Thiago)
 
-- **Jogo**: Super Mario World. Vocabulário Mario em código, wiki e glossário — *Avoid*: "quest", "batalha" (são `level`, `boss_engaged`, power-ups).
+- **Jogos**: Super Mario World, Sonic the Hedgehog (1991, Mega Drive) e um recorte de Mega Man 2. O vocabulário de cada um está no `GLOSSARY.md` — *Avoid*: "quest", "batalha" (são `level`, `boss_engaged`, power-ups).
+- **O motor não conhece jogo nenhum**: cada jogo é uma `GameDefinition` em `src/domain/games/<jogo>/`, e só `src/domain/games/registry.ts` cita jogos. O evento diz o jogo no campo `game`; sem ele, vale `super-mario-world`; desconhecido, é recusado. O estado é separado por `(game, sessionId)`. Jogo novo = pasta em `src/domain/games/`, pasta em `openwiki/`, uma linha no registro e fitas em `src/game/fitas/<jogo>/<perfil>.json`.
 - **Camada de conhecimento única**: `openwiki/` no formato OKF v0.2, commitada, **organizada por jogo** (`openwiki/<game-slug>/` — jogo novo = pasta nova). O motor de regras consome o **frontmatter** (via knowledge-loader); o agente consome a **prosa**. Não criar `graph.ts` paralelo. **A wiki contém apenas conhecimento de jogo** — nada de documentação de projeto.
-- **LLM só no WorldAdvisor**: `PlayerProfiler` e `ProgressionAdvisor` são regras puras, determinísticos e testáveis. Non-goal: agente reagir a cada evento. O `WorldAdvisor` é um processo Python separado (`agents/world-advisor/`): assina só `game/profile_changed`, consulta a prosa da wiki via MCP e publica dica em pt-BR com `evidence.wikiPage` efetivamente lida — nunca inventa página, nunca publica em falha. Modelo default `google/gemma-4-31b-it` (pago) via OpenRouter; ver [ADR-0002](./docs/adr/0002-world-advisor-python-mcp.md).
+- **LLM só no WorldAdvisor**: `PlayerProfiler` e `ProgressionAdvisor` são regras puras, determinísticos e testáveis. Non-goal: agente reagir a cada evento. O `WorldAdvisor` é um processo Python separado (`agents/world-advisor/`): assina só `game/profile_changed`, consulta a prosa da wiki do jogo do evento via MCP e publica uma dica em pt-BR com `evidence.wikiPage` efetivamente lida — nunca inventa página, nunca publica em falha. Modelo default `google/gemma-4-31b-it` (pago) via OpenRouter; ver [ADR-0002](./docs/adr/0002-world-advisor-python-mcp.md).
 - **Perfis**: `casual`, `completionist`, `speedrunner` — inferidos por agregação de eventos (com timestamps), publicados como `game/profile_changed`.
-- **Transporte**: MQTT real via `@nestjs/microservices` com EMQX 5 sem credenciais; `EventBusService` é contrato abstrato e `MqttEventBus` a única implementação de runtime — **sem barramento in-memory**. Os 7 tópicos `game/#` usam QoS 1 e `drain()` antes de fechar. Ver [ADR-0001](./docs/adr/0001-mqtt-emqx.md).
+- **Transporte**: MQTT real via `@nestjs/microservices` com EMQX 5 sem credenciais; `EventBusService` é contrato abstrato e `MqttEventBus` a única implementação de runtime — **sem barramento in-memory**. Os 8 tópicos `game/#` usam QoS 1 e `drain()` antes de fechar. Ver [ADR-0001](./docs/adr/0001-mqtt-emqx.md).
 
 ## Contratos e detalhes
 
@@ -45,7 +60,7 @@ Em conflito entre código e documentos, **os documentos vencem** — e devem ser
 
 ### Issue tracker
 
-Issues and specs live as **GitHub Issues** on this repository (público; `gh` CLI). Spec = issue-pai do estágio; tickets = sub-issues com dependências nativas. Cada ticket tem um PR próprio, merged em ordem com `Closes #N`; a branch é removida após o merge. See `docs/agents/issue-tracker.md`.
+Issues and specs live as **GitHub Issues** on `CaioFabio893/dio-spec-driven-development-hands-on` (o fork; público; `gh` CLI com `--repo`). Spec = issue-pai do estágio; tickets = sub-issues com dependências nativas. Cada ticket tem um PR próprio, merged em ordem com `Closes #N`; a branch é removida após o merge. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
@@ -57,7 +72,7 @@ Single-context: one `GLOSSARY.md` + `docs/adr/` at the project root. See `docs/a
 
 ### Naming
 
-The `Avoid:` lists in `GLOSSARY.md` bind identifiers too — reviewers treat them as the naming standard. Vocabulário do domínio é o do jogo (Super Mario World): *Avoid* "quest" e "batalha" — see `GLOSSARY.md` e `SCOPE.md` §4.
+The `Avoid:` lists in `GLOSSARY.md` bind identifiers too — reviewers treat them as the naming standard. Vocabulário do domínio é o de cada jogo; o motor usa só os termos comuns: *Avoid* "quest" e "batalha" — see `GLOSSARY.md` e `SCOPE.md` §4.
 
 <!-- OPENWIKI:START -->
 

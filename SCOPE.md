@@ -1,6 +1,7 @@
 # SCOPE · Game Copilot
 
 > Documento de escopo do projeto. Decisões registradas em sessão de planejamento (nov/2026).
+> Este repositório é um fork. As §§1 a 6 descrevem o projeto original, com os trechos que o fork mudou já atualizados; o que o fork acrescentou está na §4 (decisões F1 a F9) e na §6.1.
 > Detalhes de arquitetura em [ARCHITECTURE.md](./ARCHITECTURE.md).
 
 ## 1. Contexto e tese
@@ -24,7 +25,7 @@ O projeto segue **Spec-Driven Development** com as Skills do Matt Pocock: o mesm
 
 Um assistente de jogador que consome a **telemetria de gameplay** (eventos publicados num broker), infere o **perfil do jogador**, cruza com uma **base de conhecimento do mundo do jogo** (wiki) e publica **recomendações human-readable** — por um motor de regras determinístico.
 
-O jogo é **Super Mario World** (reconhecimento imediato da plateia, pré-requisitos reais e legíveis). A captura/análise de screenshot fica fora do escopo: o sistema **começa nos eventos**, que são mockados por "playthroughs" (fitas de eventos que simulam sessões reais de jogo). A mensagem explícita do projeto: *"amanhã você pluga o jogo que quiser na mesma interface"*.
+O primeiro jogo é **Super Mario World** (reconhecimento imediato da plateia, pré-requisitos reais e legíveis). Este fork acrescenta **Sonic the Hedgehog** (1991, Mega Drive) e um recorte de **Mega Man 2** com quatro fases. A captura/análise de screenshot fica fora do escopo: o sistema **começa nos eventos**, que são mockados por "playthroughs" (fitas de eventos que simulam sessões reais de jogo). A mensagem explícita do projeto: *"amanhã você pluga o jogo que quiser na mesma interface"*.
 
 ## 4. Decisões registradas
 
@@ -32,7 +33,7 @@ O jogo é **Super Mario World** (reconhecimento imediato da plateia, pré-requis
 |---|---|---|---|
 | 1 | Tese | O contrato primeiro, as decisões com o dono | A spec orienta a implementação |
 | 2 | Divisão offline vs. evolução | Core pronto offline; a evolução = features via ciclo SDD completo | A evolução ensina o ciclo, não a digitação |
-| 3 | Jogo da base de conhecimento | Super Mario World | Plateia conhece; gating por Switch Palaces/saídas secretas é didático; Sonic tem pré-requisito fraco |
+| 3 | Jogo da base de conhecimento | Super Mario World | Plateia conhece; gating por Switch Palaces/saídas secretas é didático; Sonic tem pré-requisito fraco (revista no fork: ver F1) |
 | 4 | Camada de conhecimento | **Uma só**: wiki em formato OKF v0.2 (langchain-ai/openwiki), commitada no repo | Sem `graph.ts` paralelo: frontmatter = dado estruturado do motor; prosa = leitura rica; sem drift entre camadas |
 | 5 | Autoria da wiki | OpenWiki + OpenCode (integração nativa) a partir de um detonado | Mesmo agente do curso; OKF portável; visualizador de grafo para slide |
 | 7 | Perfis de jogador | `completionist`, `speedrunner`, `casual` | Vocabulário Mario; inferíveis a partir dos eventos (com timestamps) |
@@ -42,9 +43,25 @@ O jogo é **Super Mario World** (reconhecimento imediato da plateia, pré-requis
 | 12 | Branches | Removidas após o merge; os PRs merged preservam o histórico; `main` sempre final | GitHub navegável; os PRs contam a evolução |
 | 13 | Transporte de eventos | **MQTT real (EMQX 5)** via `@nestjs/microservices`; `EventBusService` abstrato, `MqttEventBus` única implementação de runtime; sem in-memory | A tese começa num broker; a seam é exercitada na gravação; ver [ADR-0001](./docs/adr/0001-mqtt-emqx.md) |
 | 14 | Consumidor inteligente | Agente Python separado em `agents/world-advisor/` (uv), LangChain + OpenRouter, modelo default `google/gemma-4-31b-it` (pago), dica em pt-BR | LLM fora do caminho determinístico; não existe Gemini gratuito no OpenRouter em 29/11/2026; a variante `:free` deu 429 no pool upstream e os modelos free testados não honraram o structured output; ver [ADR-0002](./docs/adr/0002-world-advisor-python-mcp.md) |
-| 15 | Gatilho do agente | Assina **somente** `game/profile_changed`; dedupe em memória por `(sessionId, profile)` | Non-goal: reagir a telemetria/cada evento; uma dica por perfil distinto por sessão |
-| 16 | Evidência do agente | `openwiki_search`/`openwiki_read` via MCP stdio no escopo `super-mario-world` (até `WORLD_ADVISOR_MAX_PAGES` páginas); `wikiPage` deve ser página lida, senão descarta; falha fechada com no máximo um retry | Nunca inventar segredo; sem publicação sem evidência real |
+| 15 | Gatilho do agente | Assina **somente** `game/profile_changed`; dedupe em memória por `(game, sessionId, profile)` | Non-goal: reagir a telemetria/cada evento; uma dica por perfil distinto por sessão de cada jogo |
+| 16 | Evidência do agente | `openwiki_search`/`openwiki_read` via MCP stdio, só com páginas da pasta do jogo do evento (até `WORLD_ADVISOR_MAX_PAGES` páginas); `wikiPage` deve ser página lida, senão descarta; falha fechada com no máximo um retry | Nunca inventar segredo; sem publicação sem evidência real |
 | 17 | Contrato de recomendação | `game/recommendations` aceita `source: "progression-advisor"` e `"world-advisor"`; `evidence.wikiPage` obrigatório e `events: string[]` opcional | Uma saída só para as duas origens, contrastáveis na mesma fita |
+
+### Decisões do fork
+
+A entrevista completa, com 14 perguntas, está na [issue 1](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/1). Aqui ficam as decisões que valem para o código.
+
+| # | Decisão | Escolha | Motivo |
+|---|---|---|---|
+| F1 | Segundo jogo | Sonic the Hedgehog, 1991, Mega Drive | O pré-requisito fraco é o teste: o que se perde é a oportunidade (10 anéis gigantes para 6 esmeraldas), não o caminho |
+| F2 | Jogo no evento | Campo `game` no envelope; ausente = `super-mario-world` | Os produtores antigos continuam válidos |
+| F3 | Jogo desconhecido | Aviso no log e nenhum evento derivado | Não recomendar sobre o jogo errado |
+| F4 | Chave da sessão | `(game, sessionId)` | O estado de um jogo não contamina o outro |
+| F5 | Coleta | Evento novo `item_collected { item }` | O Sonic não tem inventário; `inventory_opened` é recusado nele |
+| F6 | Anel gigante | `level_completed` com `exit: "giant-ring"` | É uma saída alternativa da fase, como a keyhole |
+| F7 | Limiares do Sonic | `speedrunner`: mediana abaixo de 45 s e nenhum anel gigante; `completionist`: 2 anéis gigantes ou 2 esmeraldas; `casual`: o resto | Decisão de produto, não fato do jogo |
+| F8 | Separação do motor | Cada jogo é uma `GameDefinition`; só o registro cita jogos | Ver [ADR-0003](./docs/adr/0003-definicao-de-jogo.md) |
+| F9 | Terceiro jogo | Recorte de Mega Man 2 (Metal, Bubble, Heat e Wood Man) | Prova que um jogo entra sem mudar o motor: nele a ordem das fases é livre |
 
 ## 5. Non-goals (explícitos nas specs)
 
@@ -53,8 +70,13 @@ O jogo é **Super Mario World** (reconhecimento imediato da plateia, pré-requis
 - ❌ UI/overlay — o sistema termina nas recomendações textuais no console.
 - ❌ Kafka/RabbitMQ, persistência/replay de mensagens, TLS/autenticação MQTT e dashboard do EMQX.
 - ❌ Agente reagindo a cada evento e tracing ponta a ponta.
+- ❌ (fork) Sonic 8-bit, Sonic 2 em diante e diferenças entre relançamentos.
+- ❌ (fork) Contagem de anéis em tempo real, rotas dentro do ato, glitches e estratégias de recorde.
+- ❌ (fork) Mega Man 2 completo.
 
 ## 6. Estágios, tickets e PRs
+
+> Os números de issue desta seção são do repositório original. Os do fork estão na §6.1.
 
 O desenvolvimento acontece em **10 estágios** (que organizam as issues) e em **tickets** (a unidade de trabalho). O projeto é **NestJS** com camadas **DDD** (`domain/` puro sem Nest · `application/` serviços · `infrastructure/` adapters · `presentation/` console). Cada **ticket** tem uma branch própria (`ticket/<issue>-<slug>`) e um **PR próprio** para a `main`, com `Closes #N` no corpo — o merge fecha o sub-issue correspondente. O merge acontece no fechamento do ticket (TDD/review verdes); a branch é **removida após o merge** (o PR merged preserva o histórico); a `main` recebe a evolução ticket a ticket — sempre verde.
 
@@ -72,12 +94,28 @@ O desenvolvimento acontece em **10 estágios** (que organizam as issues) e em **
 - O estágio 07 substitui o barramento in-memory das etapas 02–05 por MQTT real; o estágio 08 acrescenta o agente Python como processo separado, sem tocar nas regras determinísticas; os estágios seguintes são definidos em sessão de trabalho.
 - `@setup-matt-pocock-skills` na raiz ✅ (tracker **GitHub Issues**, labels de triagem, single-context).
 
+### 6.1 Tickets do fork
+
+| Issue | Entregável | PR |
+|---|---|---|
+| 1 | Spec (issue-pai) | |
+| 2 | Três bugs do motor: evento contado duas vezes no perfil, objetivo que não avançava, avisos que não sumiam | 10 |
+| 3 | `GameDefinition`, registro e campo `game` | 11 |
+| 4 | Wiki do Sonic | 12 |
+| 5 | Regras e fitas do Sonic; `jogo=` na demo | 13 |
+| 6 | Recorte de Mega Man 2 | 14 |
+| 7 | `WorldAdvisor` com a wiki do jogo do evento | 15 |
+| 8 | Demo com Podman ou Docker, `broker=externo` e demo de cada jogo no CI com EMQX real | 16 |
+| 9 | Documentação | 19 |
+| 17 | Correções da revisão final | 18 |
+
 ## 7. Checklist de execução
 
 O checklist vivo (o que está feito, o que falta) mora em **uma fonte só**: [`AGENTS.md`](./AGENTS.md) §Estado atual — consulte lá. Esta seção guardava a cópia e foi podada para não duplicar.
 
 ## 8. Referências
 
+- **Fontes de Sonic e Mega Man 2**: digests com os links em [`knowledge/sources/`](./knowledge/sources/)
 - **Fontes do jogo (etapa 01)**: [Detonado PC do Paulo](https://www.pcdopaulo.com/2024/09/detonado-super-nintendo-super-mario.html) · [Super Mario Wiki — Secret exit](https://www.mariowiki.com/Secret_exit) · [SM Wiki — Super Mario World](https://www.mariowiki.com/Super_Mario_World) · [YouTube — Saídas Secretas](https://www.youtube.com/watch?v=KjhSUdv5Lwo)
 
 - [Matt Pocock Skills](https://github.com/mattpocock/skills) · [OpenCode](https://opencode.ai/docs)
