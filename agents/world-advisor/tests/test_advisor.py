@@ -120,3 +120,45 @@ def test_model_failure_does_not_publish() -> None:
     WorldAdvisor(retriever, model, bus).advise(profile_changed())
 
     assert bus.published == []
+
+
+def test_advice_follows_the_game_of_the_event() -> None:
+    page = "openwiki/sonic-the-hedgehog/world-map.md"
+    retriever = FakeWikiRetriever({page: "Seis esmeraldas."})
+    model = FakeAdviceModel(RecommendationDraft(message="Junte 50 anéis.", wikiPage=page))
+    bus = FakeEventBus()
+
+    WorldAdvisor(retriever, model, bus).advise(profile_changed(game="sonic-the-hedgehog"))
+
+    assert retriever.queries == [
+        ("sonic-the-hedgehog", "perfil completionist sonic the hedgehog")
+    ]
+    assert model.calls[0][0] == "sonic-the-hedgehog"
+    assert bus.published[0].game == "sonic-the-hedgehog"
+
+
+def test_same_session_in_two_games_gets_two_tips() -> None:
+    bus = FakeEventBus()
+    advisor = WorldAdvisor(
+        FakeWikiRetriever({PAGE: "texto"}),
+        FakeAdviceModel(RecommendationDraft(message="dica", wikiPage=PAGE)),
+        bus,
+    )
+
+    advisor.advise(profile_changed())
+    advisor.advise(profile_changed(game="sonic-the-hedgehog"))
+
+    assert [event.game for event in bus.published] == [
+        "super-mario-world",
+        "sonic-the-hedgehog",
+    ]
+
+
+def test_game_without_pages_does_not_call_the_model() -> None:
+    model = FakeAdviceModel(RecommendationDraft(message="dica", wikiPage=PAGE))
+    bus = FakeEventBus()
+
+    WorldAdvisor(FakeWikiRetriever(), model, bus).advise(profile_changed(game="pong"))
+
+    assert model.calls == []
+    assert bus.published == []

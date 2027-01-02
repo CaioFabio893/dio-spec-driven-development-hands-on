@@ -5,6 +5,7 @@ from world_advisor.adapters import McpWikiRetriever, MqttEventBus, OpenRouterAdv
 from world_advisor.models import GameEvent, RecommendationDraft
 
 REPO_ROOT = "/repo"
+GAME = "super-mario-world"
 PAGE = "openwiki/super-mario-world/world-map.md"
 
 
@@ -20,7 +21,7 @@ def test_mcp_retriever_search_returns_pages_from_refs() -> None:
         }
     )
 
-    pages = McpWikiRetriever(REPO_ROOT, tool_caller=caller).search("perfil completionist")
+    pages = McpWikiRetriever(REPO_ROOT, tool_caller=caller).search(GAME, "perfil completionist")
 
     assert pages == [PAGE, "openwiki/super-mario-world/levels/valley-of-bowser-4.md"]
     assert caller.calls[0][0] == "openwiki_search"
@@ -40,7 +41,7 @@ def test_mcp_retriever_deduplicates_pages_from_multiple_sections() -> None:
         }
     )
 
-    assert McpWikiRetriever(REPO_ROOT, tool_caller=caller).search("completionist") == [PAGE]
+    assert McpWikiRetriever(REPO_ROOT, tool_caller=caller).search(GAME, "completionist") == [PAGE]
 
 
 def test_mcp_retriever_read_uses_sections_from_search() -> None:
@@ -54,7 +55,7 @@ def test_mcp_retriever_read_uses_sections_from_search() -> None:
         }
     )
     retriever = McpWikiRetriever(REPO_ROOT, tool_caller=caller)
-    retriever.search("perfil completionist")
+    retriever.search(GAME, "perfil completionist")
 
     text = retriever.read(PAGE)
 
@@ -70,12 +71,13 @@ def test_openrouter_model_generates_ptbr_advice_from_pages() -> None:
     chat = StubStructuredChat(draft)
 
     result = OpenRouterAdviceModel(chat=chat).generate(
-        "completionist", {PAGE: "## Saídas\n24 secretas."}
+        GAME, "completionist", {PAGE: "## Saídas\n24 secretas."}
     )
 
     prompt = chat.messages[0][0].content
     assert "português do Brasil" in prompt
     assert "completionist" in prompt
+    assert GAME in prompt
     assert PAGE in prompt
     assert result is draft
 
@@ -167,3 +169,37 @@ def test_mqtt_bus_drain_waits_for_pending_publishes() -> None:
     bus.drain()
 
     assert [ack.waited for ack in client.acked] == [1]
+
+
+def test_mcp_retriever_keeps_only_pages_of_the_event_game() -> None:
+    sonic = "openwiki/sonic-the-hedgehog"
+    caller = StubToolCaller(
+        {
+            "openwiki_search": {
+                "results": [
+                    *({"ref": [f"openwiki/super-mario-world/levels/{i}.md#dados"]} for i in range(5)),
+                    {"ref": [f"{sonic}/schema.md#convenções"]},
+                    {"ref": [f"{sonic}/world-map.md#por-perfil"]},
+                ]
+            }
+        }
+    )
+
+    pages = McpWikiRetriever(REPO_ROOT, tool_caller=caller).search(
+        "sonic-the-hedgehog", "perfil casual"
+    )
+
+    assert pages == [f"{sonic}/world-map.md"]
+    assert caller.calls[0][1]["limit"] == 20
+
+
+def test_mqtt_bus_reads_game_and_defaults_to_mario() -> None:
+    client = StubMqttClient()
+    received: list[GameEvent] = []
+    MqttEventBus(client).subscribe("game/profile_changed", received.append)
+    event = {"type": "game/profile_changed", "sessionId": "s1", "ts": 1, "data": {}}
+
+    client.emit_message("game/profile_changed", {**event, "game": "sonic-the-hedgehog"})
+    client.emit_message("game/profile_changed", event)
+
+    assert [e.game for e in received] == ["sonic-the-hedgehog", "super-mario-world"]

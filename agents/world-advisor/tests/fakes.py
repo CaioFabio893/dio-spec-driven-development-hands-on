@@ -8,17 +8,17 @@ from typing import Any, Callable
 
 from langchain_core.messages import BaseMessage
 
-from world_advisor.models import GameEvent, RecommendationDraft
+from world_advisor.models import DEFAULT_GAME, GameEvent, RecommendationDraft
 
 
 class FakeWikiRetriever:
     def __init__(self, pages: dict[str, str] | None = None) -> None:
         self.pages = pages or {}
-        self.queries: list[str] = []
+        self.queries: list[tuple[str, str]] = []
         self.fail_times = 0
 
-    def search(self, query: str) -> list[str]:
-        self.queries.append(query)
+    def search(self, game: str, query: str) -> list[str]:
+        self.queries.append((game, query))
         if self.fail_times > 0:
             self.fail_times -= 1
             raise RuntimeError("MCP indisponível")
@@ -31,11 +31,13 @@ class FakeWikiRetriever:
 class FakeAdviceModel:
     def __init__(self, draft: RecommendationDraft | None = None) -> None:
         self.draft = draft
-        self.calls: list[tuple[str, dict[str, str]]] = []
+        self.calls: list[tuple[str, str, dict[str, str]]] = []
         self.fail_times = 0
 
-    def generate(self, profile: str, pages: dict[str, str]) -> RecommendationDraft:
-        self.calls.append((profile, pages))
+    def generate(
+        self, game: str, profile: str, pages: dict[str, str]
+    ) -> RecommendationDraft:
+        self.calls.append((game, profile, pages))
         if self.fail_times > 0:
             self.fail_times -= 1
             raise RuntimeError("LLM indisponível")
@@ -132,6 +134,7 @@ def profile_changed(
     profile: str = "completionist",
     session_id: str = "sessao-1",
     ts: int = 123,
+    game: str = DEFAULT_GAME,
     **extra: Any,
 ) -> GameEvent:
     return GameEvent(
@@ -139,4 +142,5 @@ def profile_changed(
         sessionId=session_id,
         ts=ts,
         data={"profile": profile, "confidence": 0.9, "signals": [], **extra},
+        game=game,
     )
