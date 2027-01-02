@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:0d093804aa67940db23a3cb6b411c6748c4c8edad93f5bb7fd9e8abe7ef29197",
+  "claims": [
+    {
+      "id": "claim_eb0c9bbd86424c239c793eda392bb929",
+      "statement": "Marble Zone é a zona de ordem 2 do jogo.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L20-L20",
+          "version": "repo-lines-v1:sha256:41ea6a26ea8aef987855343bbd2ec1ec42d0011a88b2900636fc6843bb00ea6b:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDFlYTZhMjZlYThhZWY5ODc4NTUzNDNiYmQyZWMxZWM0MmQwMDExYTg4YjI5MDA2MzZmYzY4NDNiYjAwZWE2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDFlYTZhMjZlYThhZWY5ODc4NTUzNDNiYmQyZWMxZWM0MmQwMDExYTg4YjI5MDA2MzZmYzY4NDNiYjAwZWE2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDlhOWRkM2YyMDUwNjQwMWE2ZjlmZWFkNGI5NzhkNGVlZGNlZTA5MzM1NWQ3MTZhMDgzOWVjMjU3ZWY1NmE2MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzI2NDk0NmQwMGI0ODIzYzJlNzg0ZDQ1YzVlNGExNjQxYmJkYTI4ZjgyZDRjZTU3Yzk1MjFhMjBmN2ZhOWVmYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_33bf5636e33b454a822e5db1bc1c6773",
+      "statement": "O perigo principal da Marble Zone: lava e blocos que esmagam nas masmorras.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-itens-e-perigos.md#L24-L24",
+          "version": "repo-lines-v1:sha256:43633c6316392e8ef699584a0169af8787526cc3ef7227125948669c69d00c45:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDM2MzNjNjMxNjM5MmU4ZWY2OTk1ODRhMDE2OWFmODc4NzUyNmNjM2VmNzIyNzEyNTk0ODY2OWM2OWQwMGM0NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDM2MzNjNjMxNjM5MmU4ZWY2OTk1ODRhMDE2OWFmODc4NzUyNmNjM2VmNzIyNzEyNTk0ODY2OWM2OWQwMGM0NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2ZlYzU2OTMxYWU1NmMwOWExZmE5NWRmYzMwOGE0MDA4Y2M0YWU3NGM2MzBmYjkxZTYxZjIyNzlkN2Y4ZmFhOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2Q1ZWRlOWFjYjIzNjA4ZDFjMDk0YWQxMWQwMDVlNzA5MzBiOGQ3MDdmMWIyOWI5MjdkZTg5NWUxMGUxNDQxMiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

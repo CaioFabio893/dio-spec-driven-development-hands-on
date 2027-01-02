@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:9792892f6f4864a3e71427a7ab663633c5ed0339c43c76e0daa7c3ba8df3adcb",
+  "claims": [
+    {
+      "id": "claim_66f296620f3f4aa2a34eb0183266ff57",
+      "statement": "Spring Yard Zone é a zona de ordem 3 do jogo.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L21-L21",
+          "version": "repo-lines-v1:sha256:09b9c59117eb101209f50dd78bd926f0cb30e39a49aacca5266925036d702a33:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDliOWM1OTExN2ViMTAxMjA5ZjUwZGQ3OGJkOTI2ZjBjYjMwZTM5YTQ5YWFjY2E1MjY2OTI1MDM2ZDcwMmEzMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDliOWM1OTExN2ViMTAxMjA5ZjUwZGQ3OGJkOTI2ZjBjYjMwZTM5YTQ5YWFjY2E1MjY2OTI1MDM2ZDcwMmEzMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2EzYWI5ZjUzZDQxNjQ4ZDFiNTA5NjE1YzY1NzljYmM3ZTliODUzZGJkZjY3Y2UzMjcxYzQwMTQ0MWIxMTBkNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDdmNWY1NWM1N2NiM2MxODJmZWJkMzdiZmQ3NDg4ZTQ1ZjIyNTkwMjhhNjBkYjQxNmVmYzAzOWYwZmI5M2Q5MiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_89ece7d0828a49499e18fd3059a20691",
+      "statement": "O perigo principal da Spring Yard Zone: bolas de ferro em órbita no fundo das depressões.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-itens-e-perigos.md#L25-L25",
+          "version": "repo-lines-v1:sha256:42669cf0b2c084e5a88c616a85ed2ddaac96c249dfc70ee3c1f9505280e5d981:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDI2NjljZjBiMmMwODRlNWE4OGM2MTZhODVlZDJkZGFhYzk2YzI0OWRmYzcwZWUzYzFmOTUwNTI4MGU1ZDk4MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDI2NjljZjBiMmMwODRlNWE4OGM2MTZhODVlZDJkZGFhYzk2YzI0OWRmYzcwZWUzYzFmOTUwNTI4MGU1ZDk4MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmI4NmUxMTI0ZmI3OWQ2M2JiNGIzNjQ0YjYzYWM4ODYyOGQ0MTY4M2VjYTgyNDJhNmI3N2M5ZDFkYTMyMzQ0YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjg2ZTY1ZTYxMTMyNzMwMjM5ZDUyODgzYTFlNjRmODNhMGY1YWFhZTI2OTI3OTZjYWU4ZmRkOTQ1OTc3YzNjYiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

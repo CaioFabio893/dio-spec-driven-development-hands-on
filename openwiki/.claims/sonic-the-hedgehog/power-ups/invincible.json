@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:67fc0f67d66dae41ee270a8d6e0dc6202d86f07f69337fee825ec0f63f603435",
+  "claims": [
+    {
+      "id": "claim_7e979ca0261e43838eb58584b61687c8",
+      "statement": "Invincible: dá invencibilidade temporária.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-itens-e-perigos.md#L19-L19",
+          "version": "repo-lines-v1:sha256:2310dee928cbbdd9c6e11b61c360f2e989e0073b413e1e5a036e38accc1ead79:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjMxMGRlZTkyOGNiYmRkOWM2ZTExYjYxYzM2MGYyZTk4OWUwMDczYjQxM2UxZTVhMDM2ZTM4YWNjYzFlYWQ3OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjMxMGRlZTkyOGNiYmRkOWM2ZTExYjYxYzM2MGYyZTk4OWUwMDczYjQxM2UxZTVhMDM2ZTM4YWNjYzFlYWQ3OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTU0ZDRmNzY2Y2E5Mjc0MDE5MTMyOWI0ZDY1ODIwNzg3ZTg1NTAwZGZlYzdlNWU1ZmE3NWM5ZmIwYTFjY2NhMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmIyOWUxNzFjYjFmNTE4YjExZjNhMDAyODdhYmMwMzVmZjVlYzVhMzcxYjU1NDFiNmJhY2I1NTgxZjFiMWVjNCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

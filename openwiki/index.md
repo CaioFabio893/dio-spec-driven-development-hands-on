@@ -1,5 +1,5 @@
 ---
-okf_version: "0.2"
+okf_version: "0.3"
 ---
 
 # Arquivos
@@ -8,4 +8,5 @@ okf_version: "0.2"
 
 # Diretórios
 
+- [sonic-the-hedgehog](sonic-the-hedgehog/)
 - [super-mario-world](super-mario-world/)

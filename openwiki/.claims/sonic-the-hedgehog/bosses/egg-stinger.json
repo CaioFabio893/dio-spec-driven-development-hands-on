@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:75ae07739443d245ff8ab1a9f779dee22904f38375b6daf0d6ee4abd0fadf6ca",
+  "claims": [
+    {
+      "id": "claim_c6c570bd932f4860a41d6ff584bcfbc5",
+      "statement": "Estratégia contra Egg Stinger: ataque rápido: ele arranca os blocos da ponte, e a luta acaba quando falta chão.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L52-L52",
+          "version": "repo-lines-v1:sha256:8d4e79ec954d937a4d82472c47feb95e6a9a76f1566f74c1f86c588c19152ec2:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOGQ0ZTc5ZWM5NTRkOTM3YTRkODI0NzJjNDdmZWI5NWU2YTlhNzZmMTU2NmY3NGMxZjg2YzU4OGMxOTE1MmVjMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGQ0ZTc5ZWM5NTRkOTM3YTRkODI0NzJjNDdmZWI5NWU2YTlhNzZmMTU2NmY3NGMxZjg2YzU4OGMxOTE1MmVjMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWNjNTAzNTlkODI0N2RhNDA0YjFiMzI5YTRhNGIwZGMwNTRhNGRiMjIwYmFkOTAwNmQ0YTg3NGFiY2JjYzVhMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTBmY2ZiYTdlNDg3ZmNiNjMyODZiOGIxZWU2NThiMmFmMDA4YmRiOWQzN2Q3MDM5Y2YyNTUwMWU2Y2Q0NzAxMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_243422b814b544ab9c1ebf9f3d650613",
+      "statement": "Os chefes caem com oito acertos, menos o da Labyrinth Zone.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L13-L13",
+          "version": "repo-lines-v1:sha256:cdf47504bebffcc33d4b25a0da1bc137bc009c680ed12c0446fdd09761c27fe0:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2RmNDc1MDRiZWJmZmNjMzNkNGIyNWEwZGExYmMxMzdiYzAwOWM2ODBlZDEyYzA0NDZmZGQwOTc2MWMyN2ZlMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2RmNDc1MDRiZWJmZmNjMzNkNGIyNWEwZGExYmMxMzdiYzAwOWM2ODBlZDEyYzA0NDZmZGQwOTc2MWMyN2ZlMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjcwMzI4ZmM0NjQwMzVhM2UyM2M3NjAwMzhlZDliMGY5YzJkYjExZDM3ODNiZDYwNzE4MTFlY2NkNjU1Y2Y0MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjA2YzYzODljMjVjNGZjNzVjNzMzYjA0MzI3YjRlYmY1MTk5OTNmOTllYTczZDIwZGRkMjNkYzdmNzhjZWI3MiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

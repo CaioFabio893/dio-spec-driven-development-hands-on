@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:d4133da0a27a7618ed3262ece862b777ba3867988cbea6febc98f633af9dd1ab",
+  "claims": [
+    {
+      "id": "claim_0a8273a3d2a04363a77841e5e4367b53",
+      "statement": "Os atos são jogados em ordem.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L11-L11",
+          "version": "repo-lines-v1:sha256:4e2e4f96b12b27cf2b0f10ca811ed118fe8b7c7c556ddcef59041254910e0ebc:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGUyZTRmOTZiMTJiMjdjZjJiMGYxMGNhODExZWQxMThmZThiN2M3YzU1NmRkY2VmNTkwNDEyNTQ5MTBlMGViYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGUyZTRmOTZiMTJiMjdjZjJiMGYxMGNhODExZWQxMThmZThiN2M3YzU1NmRkY2VmNTkwNDEyNTQ5MTBlMGViYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTQ1ZDk4ZmNlNjA2MmQzMmJkMWQ5Mjc3MTcxYzViNDQ3ODVlNTFjYWQ0Yzc5ZjljNjUwYmRkYWIxN2QxMTJkMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOThhMzA0ZDkzMWFkN2EzZDVmNWYxNjM5NjI3MmQyZmIzZjc3YjVkZWY3YzNhZjZhMTUyMjNkZTg4ZTM1ZGJjMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_552b08e8fc744c1a9840c6a2ebe69373",
+      "statement": "Parece a Labyrinth Zone e também tem trechos debaixo d'água: volte a procurar as bolhas de ar.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L46-L46",
+          "version": "repo-lines-v1:sha256:0de714e097a85b06b9e26c775bc495ac74b5ede5802c08321de8f3511da252c3:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGRlNzE0ZTA5N2E4NWIwNmI5ZTI2Yzc3NWJjNDk1YWM3NGI1ZWRlNTgwMmMwODMyMWRlOGYzNTExZGEyNTJjMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMGRlNzE0ZTA5N2E4NWIwNmI5ZTI2Yzc3NWJjNDk1YWM3NGI1ZWRlNTgwMmMwODMyMWRlOGYzNTExZGEyNTJjMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2U0Njc5YjcyYzhhZmUzOGUyMzQ3NGQ3Y2VkYjZkN2RmOTRjZmMxOTBmYjNmYjE1MDAzNTYxOWJkMDUzN2Q5MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTMzZGQ0ODg0YjhlMDhlYWU0YmIwODU1ZjVkNzI1ZWFmMjA0Y2Q0YjYyYzljYjZkOTYxN2UzN2JlYzU5ZjZlZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_798b5e1945534eb09aff4fa39bd6d008",
+      "statement": "A Scrap Brain Zone não dá acesso à fase especial.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L31-L31",
+          "version": "repo-lines-v1:sha256:5557f9e6bfde93327ae36ba7ed29a586c83b44dc7565f31508fd397f5e8ead80:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTU1N2Y5ZTZiZmRlOTMzMjdhZTM2YmE3ZWQyOWE1ODZjODNiNDRkYzc1NjVmMzE1MDhmZDM5N2Y1ZThlYWQ4MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTU1N2Y5ZTZiZmRlOTMzMjdhZTM2YmE3ZWQyOWE1ODZjODNiNDRkYzc1NjVmMzE1MDhmZDM5N2Y1ZThlYWQ4MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2M4Y2M4Y2UzZTc1ZDI4OTEwODI0OTIyMmNkMjkwMTYwOTUxMTNiMmVhNTQ3YWVhYzA2ODE4YjdiNzllYzViZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTVmM2RlZjRkMDRjNWEzMDc2NTBiN2VjMTg3MWM4NWFjZGYxNWRkODQ0N2Q3ZmQyMTIxODUzNmYzN2IxM2UzZCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:75a05358e4dd72d194bd4da9e66b7c005f7ed9e5e363c82e961d2917b3074e21",
+  "claims": [
+    {
+      "id": "claim_87c54c0e1e5a4b2bba5f0ab480b43b2c",
+      "statement": "Estratégia contra Egg Crusher: acerte a prensa em que Eggman aparece e passe pelo espaço maior entre as esferas de energia.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L55-L55",
+          "version": "repo-lines-v1:sha256:3ed57d3921796111d90a99e8ac663ba229f8e6990c03a5d70da98a6838301ff4:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2VkNTdkMzkyMTc5NjExMWQ5MGE5OWU4YWM2NjNiYTIyOWY4ZTY5OTBjMDNhNWQ3MGRhOThhNjgzODMwMWZmNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2VkNTdkMzkyMTc5NjExMWQ5MGE5OWU4YWM2NjNiYTIyOWY4ZTY5OTBjMDNhNWQ3MGRhOThhNjgzODMwMWZmNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNmJiYjU4MTYxNTA3MDBmZjc1MzRmYjBiNGQ1ZDJmNjU3ZTA4ZWUyYTg1Yzg2ZmU0ZGUxYWY5MmZjNTFjMTEwOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_2f5c96112b204262903152960d63c7fe",
+      "statement": "Os chefes caem com oito acertos, menos o da Labyrinth Zone.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L13-L13",
+          "version": "repo-lines-v1:sha256:cdf47504bebffcc33d4b25a0da1bc137bc009c680ed12c0446fdd09761c27fe0:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2RmNDc1MDRiZWJmZmNjMzNkNGIyNWEwZGExYmMxMzdiYzAwOWM2ODBlZDEyYzA0NDZmZGQwOTc2MWMyN2ZlMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2RmNDc1MDRiZWJmZmNjMzNkNGIyNWEwZGExYmMxMzdiYzAwOWM2ODBlZDEyYzA0NDZmZGQwOTc2MWMyN2ZlMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjcwMzI4ZmM0NjQwMzVhM2UyM2M3NjAwMzhlZDliMGY5YzJkYjExZDM3ODNiZDYwNzE4MTFlY2NkNjU1Y2Y0MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjA2YzYzODljMjVjNGZjNzVjNzMzYjA0MzI3YjRlYmY1MTk5OTNmOTllYTczZDIwZGRkMjNkYzdmNzhjZWI3MiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

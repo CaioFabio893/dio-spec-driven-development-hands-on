@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:65d6c6b50313eeb0415ba6c0516d9bdcc759f75edf3d7a4a0cc971ea2ef0979d",
+  "claims": [
+    {
+      "id": "claim_c2c22d9f897d41cfaca6614add817ac9",
+      "statement": "Final Zone é a zona de ordem 7 do jogo.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L25-L25",
+          "version": "repo-lines-v1:sha256:c8c2b4cac1728d3e16c2f7fe11a851ea2f639bbacc4300d6b0b2d2441c24fcce:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzhjMmI0Y2FjMTcyOGQzZTE2YzJmN2ZlMTFhODUxZWEyZjYzOWJiYWNjNDMwMGQ2YjBiMmQyNDQxYzI0ZmNjZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzhjMmI0Y2FjMTcyOGQzZTE2YzJmN2ZlMTFhODUxZWEyZjYzOWJiYWNjNDMwMGQ2YjBiMmQyNDQxYzI0ZmNjZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDdmNWY1NWM1N2NiM2MxODJmZWJkMzdiZmQ3NDg4ZTQ1ZjIyNTkwMjhhNjBkYjQxNmVmYzAzOWYwZmI5M2Q5MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTU5OGRiYTMyZDA1ODViNDMwNDljOWMxYzE0NDE0NTJlNWEyNmIwOTUwZmQyODEwMTA4OWE3MTc1NjFhNTU3OSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_49dc0e00c9ad48ed89162654dccf82d8",
+      "statement": "O perigo principal da Final Zone: não há anéis, então um golpe custa uma vida.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-itens-e-perigos.md#L29-L29",
+          "version": "repo-lines-v1:sha256:03c964923e210750f132c2dce4b05c97f080b55d7728271c6dbd4328d96f35d8:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDNjOTY0OTIzZTIxMDc1MGYxMzJjMmRjZTRiMDVjOTdmMDgwYjU1ZDc3MjgyNzFjNmRiZDQzMjhkOTZmMzVkOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDNjOTY0OTIzZTIxMDc1MGYxMzJjMmRjZTRiMDVjOTdmMDgwYjU1ZDc3MjgyNzFjNmRiZDQzMjhkOTZmMzVkOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjg2ZTY1ZTYxMTMyNzMwMjM5ZDUyODgzYTFlNjRmODNhMGY1YWFhZTI2OTI3OTZjYWU4ZmRkOTQ1OTc3YzNjYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

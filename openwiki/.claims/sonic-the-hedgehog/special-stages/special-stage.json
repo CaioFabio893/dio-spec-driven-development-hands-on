@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:211b765e1ea92369047ab2b4505fecb94f9db8631e7bc1fca65f7a95264a91de",
+  "claims": [
+    {
+      "id": "claim_28338dd452e6482aa71dee29dfdd57ab",
+      "statement": "São seis Esmeraldas do Caos, uma por fase especial, e as seis juntas dão o final bom.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L33-L33",
+          "version": "repo-lines-v1:sha256:73296f3b5c29c33cc1f0e8b0c5e7b60965c11f717b3398c8fd2e10600143a7a6:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzMyOTZmM2I1YzI5YzMzY2MxZjBlOGIwYzVlN2I2MDk2NWMxMWY3MTdiMzM5OGM4ZmQyZTEwNjAwMTQzYTdhNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzMyOTZmM2I1YzI5YzMzY2MxZjBlOGIwYzVlN2I2MDk2NWMxMWY3MTdiMzM5OGM4ZmQyZTEwNjAwMTQzYTdhNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzY4NzNmOTU1OTg4MjAyNDZhOTU4YTAyZjMwNTA1ZDBlZjExNDM3MTQ3ZWY3MzYzNDkyNDlmYzE3Y2E1NWFlYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2E4ZjViZmRjOTBlNmU2NmUwMzQxOTdlMzI2YWU3YzYyY2FhMjllNmEzMzE1YzM0NTBhMzJlYmQ0ZWQxNjNiZCJ9"
+        },
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L37-L37",
+          "version": "repo-lines-v1:sha256:1c1b84aa763d2dbf548343bbc6ef12e3f85c461889a8476e2ae7480836166a54:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWMxYjg0YWE3NjNkMmRiZjU0ODM0M2JiYzZlZjEyZTNmODVjNDYxODg5YTg0NzZlMmFlNzQ4MDgzNjE2NmE1NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWMxYjg0YWE3NjNkMmRiZjU0ODM0M2JiYzZlZjEyZTNmODVjNDYxODg5YTg0NzZlMmFlNzQ4MDgzNjE2NmE1NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2E4ZjViZmRjOTBlNmU2NmUwMzQxOTdlMzI2YWU3YzYyY2FhMjllNmEzMzE1YzM0NTBhMzJlYmQ0ZWQxNjNiZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDYwODA0ZWNhZDhiZTEyNmRmZDJhMmQwYjVhOGQ1ZTE1YzU3MDYwMzdmMzYxMWE5OTMyYzBhNWU2M2ZkZGIzMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_89e9673531fd4f5f8a4f561170279c49",
+      "statement": "O anel gigante aparece no fim dos atos 1 e 2 das cinco primeiras zonas, com 50 anéis ou mais.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L29-L29",
+          "version": "repo-lines-v1:sha256:957cde31656ad991e1a9f1fac791364ab7c89393b7d4af7e1b822d3e3d5222bd:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU3Y2RlMzE2NTZhZDk5MWUxYTlmMWZhYzc5MTM2NGFiN2M4OTM5M2I3ZDRhZjdlMWI4MjJkM2UzZDUyMjJiZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU3Y2RlMzE2NTZhZDk5MWUxYTlmMWZhYzc5MTM2NGFiN2M4OTM5M2I3ZDRhZjdlMWI4MjJkM2UzZDUyMjJiZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTU5OGRiYTMyZDA1ODViNDMwNDljOWMxYzE0NDE0NTJlNWEyNmIwOTUwZmQyODEwMTA4OWE3MTc1NjFhNTU3OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzY4NzNmOTU1OTg4MjAyNDZhOTU4YTAyZjMwNTA1ZDBlZjExNDM3MTQ3ZWY3MzYzNDkyNDlmYzE3Y2E1NWFlYiJ9"
+        },
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L30-L30",
+          "version": "repo-lines-v1:sha256:b929b72069b072be66e02b5fd29c10e19233e5b416fd51b8997714ad745a2875:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjkyOWI3MjA2OWIwNzJiZTY2ZTAyYjVmZDI5YzEwZTE5MjMzZTViNDE2ZmQ1MWI4OTk3NzE0YWQ3NDVhMjg3NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjkyOWI3MjA2OWIwNzJiZTY2ZTAyYjVmZDI5YzEwZTE5MjMzZTViNDE2ZmQ1MWI4OTk3NzE0YWQ3NDVhMjg3NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTY1ZWI2Y2Y2YjBlYzc3YWRmM2RjZjhlMDNhZjllZTc2Mjc3ZjJmY2NhMjdkYzllZWQzOThiMjllYmU2MjUyZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTA1Mzc2ZTQwOWMyY2EzMmZjNzQ2MGE5NjZhMjUwZjhhOTU5MTA4ZDE5YTNkYzAwODhjZmNmM2NkZDg2N2MxZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_69b02c7dccd44627960bb14c8502bce9",
+      "statement": "Tocar em um bloco GOAL encerra a fase especial sem a esmeralda.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L34-L34",
+          "version": "repo-lines-v1:sha256:de25cebc19e5700bf202d8beed312acaff2b771e8407695d91effb91b192668a:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGUyNWNlYmMxOWU1NzAwYmYyMDJkOGJlZWQzMTJhY2FmZjJiNzcxZTg0MDc2OTVkOTFlZmZiOTFiMTkyNjY4YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGUyNWNlYmMxOWU1NzAwYmYyMDJkOGJlZWQzMTJhY2FmZjJiNzcxZTg0MDc2OTVkOTFlZmZiOTFiMTkyNjY4YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTA1Mzc2ZTQwOWMyY2EzMmZjNzQ2MGE5NjZhMjUwZjhhOTU5MTA4ZDE5YTNkYzAwODhjZmNmM2NkZDg2N2MxZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWYzY2NmMzRmZDgxM2E0MDE1N2U3ZGVkODZjYTg2ZTg4NzJlMTZiNDcwMDRiNTNlNzgzM2QxNGRjZjAxYWFhNSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

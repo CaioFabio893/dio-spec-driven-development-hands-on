@@ -2,249 +2,529 @@
   "schemaVersion": 1,
   "pages": {
     "/openwiki/quickstart.md": {
+      "gitHead": "ec4ff419c2978d7075a7922e5792524cc6e4c0a8",
+      "sourceFingerprint": "sha256:de87b25cf05db8cf93aa93add7102c4d7bc8ef1677e209b0bdfbc6f97b0ecfac",
       "pageVersion": "sha256:0a89662eca83ede9d53bab70a405cd77b5a0170a61b46adc4a4c19dc0be79461",
       "completedBy": "opencode",
-      "completedRunId": "883683bc-0033-461a-b9e7-f6a8ae5dce9f",
-      "gitHead": "ec4ff419c2978d7075a7922e5792524cc6e4c0a8",
-      "sourceFingerprint": "sha256:de87b25cf05db8cf93aa93add7102c4d7bc8ef1677e209b0bdfbc6f97b0ecfac"
+      "completedRunId": "883683bc-0033-461a-b9e7-f6a8ae5dce9f"
+    },
+    "/openwiki/sonic-the-hedgehog/areas/final.md": {
+      "pageVersion": "sha256:65d6c6b50313eeb0415ba6c0516d9bdcc759f75edf3d7a4a0cc971ea2ef0979d",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/areas/green-hill.md": {
+      "pageVersion": "sha256:d8687d216dd75f229a68a5e2cd13e8da76d9874f01620c0d4ebfd71464708035",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/areas/labyrinth.md": {
+      "pageVersion": "sha256:27e21563819cb525311fda2fbff1243e409e1bab4faf8b0aa8f2f5a68a55734c",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/areas/marble.md": {
+      "pageVersion": "sha256:0d093804aa67940db23a3cb6b411c6748c4c8edad93f5bb7fd9e8abe7ef29197",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/areas/scrap-brain.md": {
+      "pageVersion": "sha256:d5f6bde8b6e8bb11a7736d2d0a468a0e01d2693c2a8dcfe0ef0ea5b4b797b90a",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/areas/spring-yard.md": {
+      "pageVersion": "sha256:9792892f6f4864a3e71427a7ab663633c5ed0339c43c76e0daa7c3ba8df3adcb",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/areas/star-light.md": {
+      "pageVersion": "sha256:3fc3a3b6e16bb523a30696600b0870ba228c2c04b0fad4430cb1717025782294",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/bosses/egg-crusher.md": {
+      "pageVersion": "sha256:75a05358e4dd72d194bd4da9e66b7c005f7ed9e5e363c82e961d2917b3074e21",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/bosses/egg-scorcher.md": {
+      "pageVersion": "sha256:cc9ce56684a38c82323892f7f8c7a45e8fa21c6ea973bd9fe8df5730628c7362",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/bosses/egg-spiker.md": {
+      "pageVersion": "sha256:1ef3f1ae12c34de97ceff92bdfe0b86dccc66dd9f15160f0b0e52d1dcba494d2",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/bosses/egg-stinger.md": {
+      "pageVersion": "sha256:75ae07739443d245ff8ab1a9f779dee22904f38375b6daf0d6ee4abd0fadf6ca",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/bosses/egg-wrecker.md": {
+      "pageVersion": "sha256:75bab8edf64304be1a27aea2922b24ae529cc49b601c13b0900a314507fb2f75",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/bosses/labyrinth-eggman.md": {
+      "pageVersion": "sha256:9d92d20b82967954baeae9339df988846a9acaa8fe0f30d8962353d213d4a3c0",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/collectibles/chaos-emerald.md": {
+      "pageVersion": "sha256:349a19686fe62dc6cfc61cc69fddedec2456d104c68519959936a2e13613c350",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/levels/final-zone.md": {
+      "pageVersion": "sha256:27d3f1cb7fa9eeff26c7f58ab3f4245bbcf48424b809da9f4ed09721d700c637",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/levels/green-hill-1.md": {
+      "pageVersion": "sha256:42992e19f414326b97e569a32d30e4b4f4f973aaadf1b21ad262f8d8071c8335",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/levels/green-hill-2.md": {
+      "pageVersion": "sha256:892f922359fa7dbebd6de48a32447310f0c16157e9b142d07538d18d1da4feec",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/levels/green-hill-3.md": {
+      "pageVersion": "sha256:9c0ea312439c74d8fc7925452ff8ed42b86135fba55869b385a58faee8292b21",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/levels/labyrinth-1.md": {
+      "pageVersion": "sha256:13779732d8acc1c0e21c80d8cf6fd324046de54a950db5843f09c4b8aec9e7db",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/levels/labyrinth-2.md": {
+      "pageVersion": "sha256:d6faf94b10f47a9e8051394a381ce824d6bd71f69b257266e18f506785e61009",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/levels/labyrinth-3.md": {
+      "pageVersion": "sha256:40c6a4d9917aa1f1448cb1513ac7e8c8f548ead17c63c32dc201f12ed924f49c",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/levels/marble-1.md": {
+      "pageVersion": "sha256:a8f935888c18bb329e2ac9ab19eda3898cf9fced33757ae46d70a062bd00d7e8",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/levels/marble-2.md": {
+      "pageVersion": "sha256:a36a1d90cea822b1e8b133ebf778828b8630fe0b30a7212f5b719d6f774a9467",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/levels/marble-3.md": {
+      "pageVersion": "sha256:63140b9736344c3d37dc9592da28d04729f8803045f3f1038781fa50fbcaa0f9",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/levels/scrap-brain-1.md": {
+      "pageVersion": "sha256:fe3cc06d8c3ba30ca1b2e611e843fe7fedbb33bd83a3188c992ecae58d971fc1",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/levels/scrap-brain-2.md": {
+      "pageVersion": "sha256:23601be27d7c279ad411506d012a1fe1ec412c98822a64b88372aded9c34259a",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/levels/scrap-brain-3.md": {
+      "pageVersion": "sha256:d4133da0a27a7618ed3262ece862b777ba3867988cbea6febc98f633af9dd1ab",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/levels/spring-yard-1.md": {
+      "pageVersion": "sha256:84addeea612dbc302d9e5cfbab1c755c1d826ae31db641c3c9e049a545701d0a",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/levels/spring-yard-2.md": {
+      "pageVersion": "sha256:a8d5b45e857737cf2eb2725811507ab775172d47b39e847c2faea54052b2ed74",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/levels/spring-yard-3.md": {
+      "pageVersion": "sha256:69e9b5088b9aa5d494922310e5463abdc807b6ffc4c8ac43347a9dd6061069ff",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/levels/star-light-1.md": {
+      "pageVersion": "sha256:77824da46265360b21e2d206941c99b6b40ef011ea45059d4d9921d1102552ee",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/levels/star-light-2.md": {
+      "pageVersion": "sha256:532cc0f1d6f94ae80d01a0db84eaa12130c7fc0583832ade50eb83acf4fa16c7",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/levels/star-light-3.md": {
+      "pageVersion": "sha256:282220499b65ef91788a63a580c1d99e03c3f0f4e4fdb0400835b3ef505ba448",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/power-ups/invincible.md": {
+      "pageVersion": "sha256:67fc0f67d66dae41ee270a8d6e0dc6202d86f07f69337fee825ec0f63f603435",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/power-ups/power-sneakers.md": {
+      "pageVersion": "sha256:8b3e6a2e39658d55ccaeaa99478b3cab290ed506e5cb0773a64156ea8b9ff6c0",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/power-ups/shield.md": {
+      "pageVersion": "sha256:ccb2fd46ed8f2f0ccf5becee01c4b7874c2c048a3cd0c7c9d5de817e48da53ab",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/power-ups/super-ring.md": {
+      "pageVersion": "sha256:96281d05e8648d7c9cc247a6fa38ef8bf2c7e045b9caa30767b7ab120720300a",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/schema.md": {
+      "pageVersion": "sha256:11236a28e868363d710d70e860ef2818b9d6ad7af3532cc5a1ea33debf3f0d67",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/special-stages/special-stage.md": {
+      "pageVersion": "sha256:211b765e1ea92369047ab2b4505fecb94f9db8631e7bc1fca65f7a95264a91de",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
+    },
+    "/openwiki/sonic-the-hedgehog/world-map.md": {
+      "pageVersion": "sha256:55a3b48b5056dd9c66a251cab8b3d908536a4ac8e2f5b3d1fc9d1d224c798b1d",
+      "completedBy": "opencode",
+      "completedRunId": "eb0d6f66-f5de-48b9-a4bf-36ab5f11cac1",
+      "gitHead": "e040c9f4d71b67f08962f14e18e1e7d5f3131e85",
+      "sourceFingerprint": "sha256:de44a67ef0f4768c183a5113fcfcebd9696b6b1f208f30aedc23afb2b1837bfe"
     },
     "/openwiki/super-mario-world/areas/chocolate-island.md": {
-      "pageVersion": "sha256:7f4c7568c3bdd360a3300bc03cf3416e3cc37db56132cafc6df96489cd2b59d8",
+      "pageVersion": "sha256:937ac7d5f9bdb40f827d9f35fbf5ace06eba085fdf8f389d446ced008b78e0f9",
       "completedBy": "opencode",
       "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
       "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
       "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/areas/donut-plains.md": {
-      "pageVersion": "sha256:3b6f2b1639099a61560f2961752cfc651e2516a43aed39a48b56d9701b82fbdb",
+      "pageVersion": "sha256:9a4a88322139fb029946785d4da0949b7edb95e85bdd25909215f1dd530c09d2",
       "completedBy": "opencode",
       "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
       "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
       "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/areas/forest-of-illusion.md": {
-      "pageVersion": "sha256:cfbe9775be750ba67d1f8ccd083f72585da1ae48fa1e2bad12e5fde609e47406",
+      "pageVersion": "sha256:153ef92947a95fb412795f822e9f5540826ccb5811b95f328806f5a5414320a0",
       "completedBy": "opencode",
       "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
       "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
       "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/areas/star-road.md": {
-      "pageVersion": "sha256:72af278a1a8ccf16fc5611c91349721bbf14ea3d2a8eade0326a1879ef933cc9",
+      "pageVersion": "sha256:c4df06accd20bca94acdfbfa9af6168c35756712dc93efb280fb622fdc1853e8",
       "completedBy": "opencode",
       "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
       "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
       "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/areas/valley-of-bowser.md": {
-      "pageVersion": "sha256:4987633f594b01cbe69f3e8d27905ec22800643121b4e7cfdea33ff53e082887",
+      "pageVersion": "sha256:695f70e9da3f9b50fb39d461303b05edc86b818d0a9134764bc31f2ba128b17f",
       "completedBy": "opencode",
       "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
       "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
       "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/areas/yoshis-island.md": {
-      "pageVersion": "sha256:ff54c620af63d7f2c42986e106990620091cadc5c856be8dc15decbb2b949b95",
+      "pageVersion": "sha256:50bbfa627f9e7c57f6d6541ea2ac90738b46839bd2e5abd453492d1a8b04b0ca",
       "completedBy": "opencode",
       "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
       "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
       "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/bosses/iggy.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:ed212b82e8420c074c29ce98c2ea491e63434fa8e81d4f8388e2b812419f22fc",
+      "pageVersion": "sha256:34a96efb10e92ca356cdb605a6e8ef8a69db9927dbb2cb7cd8eab3b65168b7d3",
       "completedBy": "opencode",
-      "completedRunId": "cb432e66-93b3-445b-a7eb-f5e469ec9965"
+      "completedRunId": "cb432e66-93b3-445b-a7eb-f5e469ec9965",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/bosses/larry.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:705a6ca097d713340d8ad0958d494da9e493df37636e71d1ec1a828e40943085",
+      "pageVersion": "sha256:da588dd607c4e8d9a96bb43342da891c706584e611c48d1b54a486c9abae0a0a",
       "completedBy": "opencode",
-      "completedRunId": "cb432e66-93b3-445b-a7eb-f5e469ec9965"
+      "completedRunId": "cb432e66-93b3-445b-a7eb-f5e469ec9965",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/bosses/ludwig.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:e4564556cf52fea30547a6e6aee8e0583e88d9257adaee31cc1c9acc7ec67cf6",
+      "pageVersion": "sha256:8e45b7a6d82f18d6ef399b478e2b4d8f518b7cac27fa80d77a6b509384272877",
       "completedBy": "opencode",
-      "completedRunId": "cb432e66-93b3-445b-a7eb-f5e469ec9965"
+      "completedRunId": "cb432e66-93b3-445b-a7eb-f5e469ec9965",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/bosses/roy.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:95f490988fa2b276ed627e163c950d12e5b43bebb7756bc9ac4e89386a48b60c",
+      "pageVersion": "sha256:8adf86f0a31e50491e17b8d2101836f55ac6cdb34677afb6251a3d5fa5f6e928",
       "completedBy": "opencode",
-      "completedRunId": "cb432e66-93b3-445b-a7eb-f5e469ec9965"
+      "completedRunId": "cb432e66-93b3-445b-a7eb-f5e469ec9965",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/bosses/wendy.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:f9140640824a19f1fc54d874035b1ee7be04b7521d9afb4e757206e5983feb16",
+      "pageVersion": "sha256:31b5264398cf4c81be67a819597a652a5897203e6da59f095aed33b09b237d32",
       "completedBy": "opencode",
-      "completedRunId": "cb432e66-93b3-445b-a7eb-f5e469ec9965"
+      "completedRunId": "cb432e66-93b3-445b-a7eb-f5e469ec9965",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/levels/chocolate-island-1.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:7b18eff8d808f10010d7dd1845ff141c52d00d4796a71840aa13cbaac8224e6c",
+      "pageVersion": "sha256:057e9e78706ecb308e5e84458861e70e70632355509c12adeda1e7f1e9104e08",
       "completedBy": "opencode",
-      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7"
+      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/levels/donut-plains-1.md": {
-      "pageVersion": "sha256:fefab6b81d8f3399ca0ab0e586e3ddef3a10f2740e56bbf31f9a484ec0bb6c30",
+      "pageVersion": "sha256:191d6bdb9e9fe8cb7f1dd724191d8f18df21b2850aee2e1ecb5c44cfe4447039",
       "completedBy": "opencode",
       "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
       "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
       "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/levels/donut-plains-2.md": {
-      "pageVersion": "sha256:23a722b9d007a6a2459edf0ee399864dc59bb84320c11b71f2bd18601c56d3ee",
+      "pageVersion": "sha256:35d71174c44424632dad5e3fedc5b90a00394802da027fe5f0d081e97c8af53f",
       "completedBy": "opencode",
       "completedRunId": "391d1fec-f3a8-46ac-874e-88b39aa517d3",
       "gitHead": "94aee49a8808f83042e3362771fdbf602a51bab5",
       "sourceFingerprint": "sha256:a4053ae97a883ff31b15218a922151ffd6b16fdff5b553f9b074d6d558d2955e"
     },
     "/openwiki/super-mario-world/levels/donut-plains-3.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:ada283bb75a7da0e73d93d6ebea5da37c9b403d7df606b5f6711050a84c05faf",
+      "pageVersion": "sha256:7b908a95d73b8fbb54ae281d45aae888ae80c7e2db1df1a0f24ca24c49d7964e",
       "completedBy": "opencode",
-      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7"
+      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/levels/donut-plains-4.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:d054067e11cd43177ca8262eb93c094be33abccd22b4394c7fd41dc3af287909",
+      "pageVersion": "sha256:902a58a964820fa397511028e8510f9b877adc60d34a1137120a91fb40b864af",
       "completedBy": "opencode",
-      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7"
+      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/levels/donut-secret-house.md": {
-      "pageVersion": "sha256:8cff3256dd0ef856d603b605b504f6834ea1b681aa1635e1131eed294ad83d39",
+      "pageVersion": "sha256:918af64237ee62617503ba4dd122b827e3f603ac7954dc7dcfa11949c453334a",
       "completedBy": "opencode",
       "completedRunId": "391d1fec-f3a8-46ac-874e-88b39aa517d3",
       "gitHead": "94aee49a8808f83042e3362771fdbf602a51bab5",
       "sourceFingerprint": "sha256:a4053ae97a883ff31b15218a922151ffd6b16fdff5b553f9b074d6d558d2955e"
     },
     "/openwiki/super-mario-world/levels/forest-of-illusion-1.md": {
-      "pageVersion": "sha256:7fff49706c98077413054601db2fcf56b7b90ec79ba058a770cebddca5818a52",
+      "pageVersion": "sha256:b99611afce38757827cd56c5863156557c92b807f22c6bd274eec0c95c41dce7",
       "completedBy": "opencode",
       "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
       "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
       "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/levels/forest-of-illusion-2.md": {
-      "pageVersion": "sha256:03257c54f015cfbb746f3421869ee32e501a9cd38c410ea5bd7f2dd338b793e1",
+      "pageVersion": "sha256:5e53e6425abf049e1ba717c7b5da5753b70271fe69b0351050b07bc244725792",
       "completedBy": "opencode",
       "completedRunId": "391d1fec-f3a8-46ac-874e-88b39aa517d3",
       "gitHead": "94aee49a8808f83042e3362771fdbf602a51bab5",
       "sourceFingerprint": "sha256:a4053ae97a883ff31b15218a922151ffd6b16fdff5b553f9b074d6d558d2955e"
     },
     "/openwiki/super-mario-world/levels/forest-of-illusion-3.md": {
-      "pageVersion": "sha256:d5227a20a660518ce32db4d242e132c5f756fc60416d50cb41a14f7715eea0cf",
+      "pageVersion": "sha256:f1586257404b86b722fff71cb6160b87e9aa80a2f44055fc4cfbdb88931ceadd",
       "completedBy": "opencode",
       "completedRunId": "391d1fec-f3a8-46ac-874e-88b39aa517d3",
       "gitHead": "94aee49a8808f83042e3362771fdbf602a51bab5",
       "sourceFingerprint": "sha256:a4053ae97a883ff31b15218a922151ffd6b16fdff5b553f9b074d6d558d2955e"
     },
     "/openwiki/super-mario-world/levels/forest-of-illusion-4.md": {
-      "pageVersion": "sha256:99bee4630f45c56ac0530ddb9b4e0b0f34ae1d2bb220213d2fccb196b073294f",
+      "pageVersion": "sha256:dcd7a0c7aa9def4c5e71a4756991111ddf103c41a120d832c1b028615c287cf4",
       "completedBy": "opencode",
       "completedRunId": "391d1fec-f3a8-46ac-874e-88b39aa517d3",
       "gitHead": "94aee49a8808f83042e3362771fdbf602a51bab5",
       "sourceFingerprint": "sha256:a4053ae97a883ff31b15218a922151ffd6b16fdff5b553f9b074d6d558d2955e"
     },
     "/openwiki/super-mario-world/levels/iggys-castle.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:5aef6d6a2c92dce7b18e7886d99c39f4190c84e2daf5622c1e7659d4b043c9d5",
+      "pageVersion": "sha256:db9450bb43ee671dcc3d737715ddb905db6e25c0a9d9c175289283dea6d0d664",
       "completedBy": "opencode",
-      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7"
+      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/levels/larrys-castle.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:555ffca3ca089ab0decba06f51d916af79fb331a5021e5683b4961960365bf8d",
+      "pageVersion": "sha256:056eb16bf71f14f5ecc477a7a821a4101868c457ec00b00e2cc642d6554db342",
       "completedBy": "opencode",
-      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7"
+      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/levels/ludwigs-castle.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:d551103a280af18dc5276c089c6ffbe93fcaa55b40b84adc4ca89a916a4e0084",
+      "pageVersion": "sha256:90b0d0c478f5e3065fa73add3f8b7122e3903cc268f733862fad2cb18f90d1fe",
       "completedBy": "opencode",
-      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7"
+      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/levels/valley-ghost-house.md": {
-      "pageVersion": "sha256:959bdd5adde7014fa22ecb731790005741abdf44647ba4ae9d80c9028f908150",
+      "pageVersion": "sha256:da9c0b6eb618b36925b79e8917687002a58bbcfcbbe4608a400cb67b93f2ec04",
       "completedBy": "opencode",
       "completedRunId": "391d1fec-f3a8-46ac-874e-88b39aa517d3",
       "gitHead": "94aee49a8808f83042e3362771fdbf602a51bab5",
       "sourceFingerprint": "sha256:a4053ae97a883ff31b15218a922151ffd6b16fdff5b553f9b074d6d558d2955e"
     },
     "/openwiki/super-mario-world/levels/valley-of-bowser-1.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:1bff563b0eda33de4c74fbbd095fe6ee03483631520efee907ca654319d3ca0f",
+      "pageVersion": "sha256:6ab3b507b42382624cb5a3ef51e3fcdf1089c6747504c2fec38f6cc60cee7a4c",
       "completedBy": "opencode",
-      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7"
+      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/levels/valley-of-bowser-3.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:28df49690952d8895d9c3da3e7123989e42a6ea7bef847c8dc77edafaea6f57e",
+      "pageVersion": "sha256:706d3fdd4f3ff170bdc7581b2164229d75da1d43ff41afcfbfbea86c140f0fed",
       "completedBy": "opencode",
-      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7"
+      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/levels/valley-of-bowser-4.md": {
-      "pageVersion": "sha256:4d68b87e56147bbe3ebde6ae2871c00190662bb405a6dc1be4ed3f8d3ffce68c",
+      "pageVersion": "sha256:7cc421c1252226dcad7958812b663cd01d2f5bd7c252a8b86fa20befa839ca0c",
       "completedBy": "opencode",
       "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
       "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
       "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/levels/wendys-castle.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:01386145f98b4a8f62e233517d59a277ba8e39ec5bd63a6f6efac80b48099c11",
+      "pageVersion": "sha256:a4eb23c8b1b0149fc4f4f6021c3ef5396fce756089cddc6f9c30ca2d70e2a4ba",
       "completedBy": "opencode",
-      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7"
+      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/levels/yoshis-island-1.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:22be151b0341d0ff7aff95a59de58577d90a17a99c3a9b410a352935508fb312",
+      "pageVersion": "sha256:0c28fc39fc8d1db69204cba87b2e6cc2690e6990f49878b0873f03659839ae2c",
       "completedBy": "opencode",
-      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7"
+      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/levels/yoshis-island-2.md": {
-      "pageVersion": "sha256:f9edb2a51347237bed6345778c275be7930416c7db6a3c6001c294de0431c1e6",
+      "pageVersion": "sha256:cbdcc4c7c9f9705b2fecbb51c1e4f8f7bd32bc2b2e84ad8fb4c8b6d8b05fb8c5",
       "completedBy": "opencode",
       "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
       "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
       "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/levels/yoshis-island-3.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:31842aa135c67b349216d34132b466b4623e5fbb5503c16d49913875e3ac137b",
+      "pageVersion": "sha256:704bf03e71d9981429b904dff18b0837c3b9ee32c972a3ae7a62e4afd7601c7e",
       "completedBy": "opencode",
-      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7"
+      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/levels/yoshis-island-4.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:4abbc6a3a1920b920ec58d864de870116f9dafc49c9061af2e039f828f9128f9",
+      "pageVersion": "sha256:e41f2e2ddd87d83b76f0681a17d98d5e9d1f2ab83b91c5b8b8fe0158b302fc8e",
       "completedBy": "opencode",
-      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7"
+      "completedRunId": "00e42214-9384-432d-85c7-d456defe51d7",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/power-ups/cape-feather.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:80ab347a519b4205491a1e06d6581b9c87088dfcb50cd490950986bc7b3ae76f",
+      "pageVersion": "sha256:d179d3145960d65e4468381ac6a7c34423d49d5bd8ba2b1820eb01fd95ef9ed4",
       "completedBy": "opencode",
-      "completedRunId": "cb432e66-93b3-445b-a7eb-f5e469ec9965"
+      "completedRunId": "cb432e66-93b3-445b-a7eb-f5e469ec9965",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/power-ups/fire-flower.md": {
       "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
@@ -261,39 +541,39 @@
       "completedRunId": "cb432e66-93b3-445b-a7eb-f5e469ec9965"
     },
     "/openwiki/super-mario-world/schema.md": {
+      "gitHead": "ec4ff419c2978d7075a7922e5792524cc6e4c0a8",
+      "sourceFingerprint": "sha256:de87b25cf05db8cf93aa93add7102c4d7bc8ef1677e209b0bdfbc6f97b0ecfac",
       "pageVersion": "sha256:6c6013fbbad4118f95f619e30fb1ffc090e77ddb547885ddaad47aaaff756d91",
       "completedBy": "opencode",
-      "completedRunId": "883683bc-0033-461a-b9e7-f6a8ae5dce9f",
-      "gitHead": "ec4ff419c2978d7075a7922e5792524cc6e4c0a8",
-      "sourceFingerprint": "sha256:de87b25cf05db8cf93aa93add7102c4d7bc8ef1677e209b0bdfbc6f97b0ecfac"
+      "completedRunId": "883683bc-0033-461a-b9e7-f6a8ae5dce9f"
     },
     "/openwiki/super-mario-world/switch-palaces/blue-switch-palace.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:18bfec0bbb3886b7cf27e1bee8b0fe44d3c27e4c1470eb73e33b26ba01a60724",
+      "pageVersion": "sha256:a7869fa88febef393602d692dfda4fa7fd09c04e70fa556f038cfcabff6b4a40",
       "completedBy": "opencode",
-      "completedRunId": "6fb3f576-05c8-47f5-a7fe-483d0b27bf37"
+      "completedRunId": "6fb3f576-05c8-47f5-a7fe-483d0b27bf37",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/switch-palaces/green-switch-palace.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:35cfd8e921b24e0bf2f7c614a8e264b5894ba1a4b52c834b10eafd051553eea8",
+      "pageVersion": "sha256:5ff979301d9d7b800ce83b53393be714853519395d138acf218f42b001fe0a41",
       "completedBy": "opencode",
-      "completedRunId": "6fb3f576-05c8-47f5-a7fe-483d0b27bf37"
+      "completedRunId": "6fb3f576-05c8-47f5-a7fe-483d0b27bf37",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/switch-palaces/yellow-switch-palace.md": {
-      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
-      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413",
-      "pageVersion": "sha256:7043a05a1b4eec08eef52425a7687243652a7e7c1e36eec44d6f18c9b33ade10",
+      "pageVersion": "sha256:76e6873716bd78dbc64db1c48b1a06044710c155924f42e9fd7f9cff46ef2602",
       "completedBy": "opencode",
-      "completedRunId": "6fb3f576-05c8-47f5-a7fe-483d0b27bf37"
+      "completedRunId": "6fb3f576-05c8-47f5-a7fe-483d0b27bf37",
+      "gitHead": "434ad3567099f81fa0b17d83168b9a7553316f8e",
+      "sourceFingerprint": "sha256:993e631c84ec9e3992531286482fe483b38c939a810cb18e40ca08e6e8999413"
     },
     "/openwiki/super-mario-world/world-map.md": {
+      "gitHead": "ec4ff419c2978d7075a7922e5792524cc6e4c0a8",
+      "sourceFingerprint": "sha256:de87b25cf05db8cf93aa93add7102c4d7bc8ef1677e209b0bdfbc6f97b0ecfac",
       "pageVersion": "sha256:5d310879fcdeab8774d7ad703f381a5bd8b19dc4583d34a08545f93440ccae6c",
       "completedBy": "opencode",
-      "completedRunId": "883683bc-0033-461a-b9e7-f6a8ae5dce9f",
-      "gitHead": "ec4ff419c2978d7075a7922e5792524cc6e4c0a8",
-      "sourceFingerprint": "sha256:de87b25cf05db8cf93aa93add7102c4d7bc8ef1677e209b0bdfbc6f97b0ecfac"
+      "completedRunId": "883683bc-0033-461a-b9e7-f6a8ae5dce9f"
     }
   }
 }
