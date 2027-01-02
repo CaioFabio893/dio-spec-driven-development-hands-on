@@ -4,10 +4,14 @@ import {
   type TelemetryTopic,
 } from "../events/game-events.js";
 import { type GameDefinition } from "./game-definition.js";
+import { sonicTheHedgehog } from "./sonic-the-hedgehog/index.js";
 import { superMarioWorld } from "./super-mario-world/index.js";
 
 /** Os jogos que o copiloto atende. Jogo novo = uma linha aqui. */
-export const GAMES: readonly GameDefinition[] = [superMarioWorld];
+export const GAMES: readonly GameDefinition[] = [
+  superMarioWorld,
+  sonicTheHedgehog,
+];
 
 /** O jogo dos eventos sem o campo `game`, anteriores ao suporte a vários. */
 export const DEFAULT_GAME: GameDefinition = superMarioWorld;
