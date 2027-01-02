@@ -32,6 +32,8 @@ O agente executa o ciclo: `begin` (planejamento) → plano de páginas canônica
 
 ## 4. O que foi gerado neste projeto
 
+> Esta é a estrutura da primeira geração, na etapa 01. Hoje a wiki tem uma pasta por jogo; veja [`openwiki/INSTRUCTIONS.md`](../openwiki/INSTRUCTIONS.md).
+
 ```text
 openwiki/
 ├── INSTRUCTIONS.md        # o brief (nossa spec da base): idioma, vocabulário, prioridades

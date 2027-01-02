@@ -105,8 +105,9 @@ O desenvolvimento acontece em **10 estágios** (que organizam as issues) e em **
 | 5 | Regras e fitas do Sonic; `jogo=` na demo | 13 |
 | 6 | Recorte de Mega Man 2 | 14 |
 | 7 | `WorldAdvisor` com a wiki do jogo do evento | 15 |
-| 8 | Demo com Podman ou Docker, `broker=externo` e demo de cada jogo no CI com EMQX real | |
-| 9 | Documentação | |
+| 8 | Demo com Podman ou Docker, `broker=externo` e demo de cada jogo no CI com EMQX real | 16 |
+| 9 | Documentação | 19 |
+| 17 | Correções da revisão final | 18 |
 
 ## 7. Checklist de execução
 

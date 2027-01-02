@@ -31,8 +31,9 @@ Os números de issue e PR acima são do repositório original. No fork:
 - [x] Issue 5 (PR 13): regras e fitas do Sonic, `jogo=` na demo
 - [x] Issue 6 (PR 14): recorte de Mega Man 2
 - [x] Issue 7 (PR 15): `WorldAdvisor` com a wiki do jogo do evento
-- [ ] Issue 8: demo com Podman ou Docker e demo de cada jogo no CI
-- [ ] Issue 9: documentação
+- [x] Issue 8 (PR 16): demo com Podman ou Docker e demo de cada jogo no CI
+- [x] Issue 17 (PR 18): correções da revisão final
+- [x] Issue 9 (PR 19): documentação
 
 Demo: `npm run demo -- jogo=sonic fita=completionist speed=5`.
 

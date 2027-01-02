@@ -30,7 +30,7 @@ If the concept you need isn't in the glossary yet, that's a signal: either you'r
 
 ## Domain vocabulary
 
-O domínio é o do jogo (Super Mario World) e do evento: perfis `casual`, `completionist`, `speedrunner`; eventos `area_entered`, `level_started`, `level_completed`, `inventory_opened`, `boss_engaged`; componentes `PlayerProfiler`, `ProgressionAdvisor`. **Avoid**: "quest", "batalha", "grafo tipado" — ver `SCOPE.md` §4 e `ARCHITECTURE.md` §4.3.
+O domínio é o dos jogos registrados (Super Mario World, Sonic the Hedgehog e um recorte de Mega Man 2) e do evento: perfis `casual`, `completionist`, `speedrunner`; eventos `area_entered`, `level_started`, `level_completed`, `inventory_opened`, `item_collected`, `boss_engaged`; componentes `PlayerProfiler`, `ProgressionAdvisor`. **Avoid**: "quest", "batalha", "grafo tipado" — ver `SCOPE.md` §4 e `ARCHITECTURE.md` §4.3.
 
 ## Flag ADR conflicts
 

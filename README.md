@@ -45,7 +45,48 @@ Um jogo ou uma fita que não existe gera um erro com a lista de opções.
 
 Demo do Sonic com a fita `completionist`:
 
-<!-- SAIDA-DEMO-SONIC -->
+```text
+▶ Game Copilot — Sonic the Hedgehog, fita "completionist" (speed 5x)
+
+[0ms] [progression-advisor] (perfil: casual)
+  Próximo ato: Green Hill Zone Ato 1.
+  evidência: openwiki/sonic-the-hedgehog/levels/green-hill-1.md
+[300ms] [progression-advisor] (perfil: casual)
+  Próximo ato: Green Hill Zone Ato 2.
+  evidência: openwiki/sonic-the-hedgehog/levels/green-hill-2.md
+[750ms] [progression-advisor] (perfil: casual)
+  Próximo ato: Green Hill Zone Ato 3.
+  evidência: openwiki/sonic-the-hedgehog/levels/green-hill-3.md
+[750ms] [progression-advisor] (perfil: completionist)
+  Próximo ato: Green Hill Zone Ato 3.
+  evidência: openwiki/sonic-the-hedgehog/levels/green-hill-3.md
+[900ms] [progression-advisor] (perfil: completionist)
+  Faltam 4 esmeraldas e restam 8 chances. Termine Marble Zone Ato 1 com 50 anéis ou mais e entre no anel gigante.
+  evidência: openwiki/sonic-the-hedgehog/levels/marble-1.md
+[1450ms] [progression-advisor] (perfil: completionist)
+  Marble Zone Ato 1 ficou sem o anel gigante. Faltam 4 esmeraldas e restam 7 chances. Termine Marble Zone Ato 2 com 50 anéis ou mais e entre no anel gigante.
+  evidência: openwiki/sonic-the-hedgehog/levels/marble-2.md
+[1650ms] [progression-advisor] (perfil: completionist)
+  Próximo ato: Marble Zone Ato 3.
+  evidência: openwiki/sonic-the-hedgehog/levels/marble-3.md
+[1850ms] [progression-advisor] (perfil: completionist)
+  Faltam 4 esmeraldas e restam 6 chances. Termine Spring Yard Zone Ato 1 com 50 anéis ou mais e entre no anel gigante.
+  evidência: openwiki/sonic-the-hedgehog/levels/spring-yard-1.md
+[2200ms] [progression-advisor] (perfil: completionist)
+  Spring Yard Zone Ato 1 ficou sem o anel gigante. Faltam 4 esmeraldas e restam 5 chances. Termine Spring Yard Zone Ato 2 com 50 anéis ou mais e entre no anel gigante.
+  evidência: openwiki/sonic-the-hedgehog/levels/spring-yard-2.md
+[2400ms] [progression-advisor] (perfil: completionist)
+  Spring Yard Zone Ato 2 ficou sem o anel gigante. Faltam 4 esmeraldas e restam 4 chances. Termine Labyrinth Zone Ato 1 com 50 anéis ou mais e entre no anel gigante. Nenhuma chance pode falhar.
+  evidência: openwiki/sonic-the-hedgehog/levels/labyrinth-1.md
+[2600ms] [progression-advisor] (perfil: completionist)
+  Faltam 4 esmeraldas e restam 4 chances. Termine Labyrinth Zone Ato 1 com 50 anéis ou mais e entre no anel gigante. Nenhuma chance pode falhar.
+  evidência: openwiki/sonic-the-hedgehog/levels/labyrinth-1.md
+[2950ms] [progression-advisor] (perfil: completionist)
+  O final bom saiu do alcance nesta partida. Faltam 4 esmeraldas e restam 3 chances. Próximo ato: Labyrinth Zone Ato 2.
+  evidência: openwiki/sonic-the-hedgehog/collectibles/chaos-emerald.md
+```
+
+Esta saída é da [execução no GitHub Actions](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/actions/runs/53221814421/job/164814017436), com o EMQX real. Só as linhas do observador MQTTX foram retiradas. O número entre colchetes é o tempo da fita.
 
 Nessa fita, o jogador pega duas esmeraldas e depois deixa passar várias chances. As recomendações que os testes esperam de cada fita do Sonic estão em [`tests/__snapshots__/fitas-sonic-the-hedgehog.test.ts.snap`](./tests/__snapshots__/fitas-sonic-the-hedgehog.test.ts.snap).
 
@@ -132,6 +173,7 @@ Ele precisa de uma chave do OpenRouter, um serviço que dá acesso a vários mod
 - Contagem de anéis em tempo real. O evento diz que o anel gigante foi usado, não quantos anéis o jogador tinha.
 - Rotas dentro do ato, glitches e estratégias de recorde.
 - As outras fases de Mega Man 2. Como o recorte não tem saída secreta nem item para coletar, ele nunca dá o perfil `completionist`.
+- Conferir, na entrada, se a fase ou o item do evento existe na wiki. Só o formato do evento é conferido, porque a wiki do Mario não cobre todas as fases.
 - Leitura da tela do jogo, interface gráfica e gravação em disco. O estado das sessões some quando o programa fecha.
 
 ## Issues e pull requests
@@ -147,10 +189,11 @@ Cada ticket é uma issue e tem seu próprio pull request (PR). O código foi esc
 | [5](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/5) | Regras e fitas do Sonic | [13](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/pull/13) |
 | [6](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/6) | Recorte de Mega Man 2 | [14](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/pull/14) |
 | [7](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/7) | `WorldAdvisor` com a wiki do jogo certo | [15](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/pull/15) |
-| [8](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/8) | Demo de cada jogo no CI, com EMQX real | |
-| [9](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/9) | Esta documentação | |
+| [8](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/8) | Demo de cada jogo no CI, com EMQX real | [16](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/pull/16) |
+| [9](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/9) | Esta documentação | [19](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/pull/19) |
+| [17](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/17) | Correções da revisão final | [18](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/pull/18) |
 
-O PR 10 veio antes dos jogos novos para eles não herdarem os bugs. Um deles contava cada evento duas vezes ao definir o perfil.
+O PR 10 veio antes dos jogos novos para eles não herdarem os bugs. Um deles contava cada evento duas vezes ao definir o perfil. O PR 18 corrige o que uma revisão do código pronto encontrou.
 
 ## Outros documentos
 

@@ -69,6 +69,7 @@ Princípios:
 - **`GameDefinition`** (`src/domain/games/game-definition.ts`) reúne o que muda de jogo para jogo: `slug`, `title`, `startArea`, `telemetry` (tópicos aceitos e checagem do payload), `profiling` (limiares), `progression` (regras em ordem) e `wiki` (schema das páginas e, se o jogo declarar, integridade entre elas).
 - **Registro** (`src/domain/games/registry.ts`): a lista `GAMES`. É o único arquivo fora das pastas dos jogos que cita algum. `gameOf` acha o jogo do evento (sem `game`, vale `super-mario-world`), `sessionKey` monta a chave `(game, sessionId)` e `rejectionReason` diz por que um evento é recusado.
 - **Entrada do sistema**: a ponte MQTT e a leitura da fita usam `rejectionReason`. São recusados: jogo desconhecido, tópico que o jogo não produz e payload fora do formato. Na ponte, a recusa vira aviso no log; na fita, erro. A checagem não compara os ids com a wiki; para as fitas gravadas, `tests/fitas.test.ts` faz isso.
+- **Entrega repetida**: o QoS 1 pode entregar a mesma mensagem duas vezes. A ponte descarta a repetição idêntica da última mensagem do tópico, na mesma sessão.
 - `tests/motor-sem-jogo.test.ts` falha se um arquivo do motor citar um termo de qualquer jogo.
 - A decisão e as alternativas descartadas estão na [ADR-0003](./docs/adr/0003-definicao-de-jogo.md).
 
@@ -104,6 +105,8 @@ Princípios:
 
 - Assina telemetria + `game/profile_changed`, consulta o `KnowledgeIndex` do jogo do evento e publica em `game/recommendations`.
 - O motor (`src/domain/progression/progression-engine.ts`) agrega o estado da sessão (área, fases concluídas, saídas alternativas, itens, chefe em confronto) e aplica as regras do jogo em ordem. Vale a primeira que responder. A mesma recomendação não é publicada duas vezes seguidas na sessão.
+- O confronto com o chefe termina quando o jogador troca de área ou começa ou conclui uma fase. Um `boss_engaged` de fase já vencida é ignorado.
+- Um jogo sem volta pode declarar `startsNewRun`, que diz quando o evento só pode ser de uma partida nova na mesma sessão. O Sonic usa isso para zerar as esmeraldas e as chances.
 - As regras de cada jogo, na ordem de prioridade:
 
 | Jogo | Regra | Quando responde |
