@@ -3,11 +3,11 @@ title: "Heat Man"
 type: "Referência"
 verified:
   - by: openwiki/0.11.0
-    at: 2027-01-02T00:06:50.152Z
+    at: 2027-01-02T00:16:21.194Z
 sources:
   - id: openwiki-source-a28465510ea2af966ba69213
     resource: repo://knowledge/sources/mega-man-wiki-mm2-recorte.md
-generated: { by: "opencode", at: "2027-01-02T00:06:50.152Z" }
+generated: { by: "opencode", at: "2027-01-02T00:16:21.194Z" }
 ---
 
 # Heat Man
@@ -16,7 +16,9 @@ generated: { by: "opencode", at: "2027-01-02T00:06:50.152Z" }
 
 ## Estratégia
 
-Espere as chamas apagarem, porque em fogo ele é imune à Bubble Lead.
+Cercado de chamas ele fica invulnerável; espere apagar antes de atirar.
+
+Com a Bubble Lead: guarde a Bubble Lead para quando as chamas apagarem, porque em fogo ele é imune a ela.
 
 ## Conexões
 
@@ -31,5 +33,6 @@ id: heat-man
 name: Heat Man
 level: heat-man-stage
 weakness: [bubble-lead]
-strategy: "espere as chamas apagarem, porque em fogo ele é imune à Bubble Lead"
+strategy: "cercado de chamas ele fica invulnerável; espere apagar antes de atirar"
+weakness-tip: "guarde a Bubble Lead para quando as chamas apagarem, porque em fogo ele é imune a ela"
 ```

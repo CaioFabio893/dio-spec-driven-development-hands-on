@@ -25,5 +25,5 @@
 
 - Metal Man: pula para o outro lado da sala quando o jogador chega perto e lança uma Metal Blade no alto do pulo.
 - Bubble Man: a luta é debaixo d'água, com espinhos no teto. A Metal Blade pode ser mirada para cima e evita pulos altos.
-- Heat Man: fica imune à Bubble Lead enquanto está em chamas ou no ataque de fogo. A Atomic Fire recupera a energia dele.
-- Wood Man: a Atomic Fire não atravessa o escudo de folhas; carregada ao máximo, vence em um ou dois acertos.
+- Heat Man: cercado de chamas, fica invulnerável por um instante antes de avançar. Fica imune à Bubble Lead enquanto está em chamas ou no ataque de fogo. A Atomic Fire recupera a energia dele.
+- Wood Man: o escudo de folhas o protege dos tiros. A Atomic Fire não atravessa o escudo de folhas; carregada ao máximo, vence em um ou dois acertos.

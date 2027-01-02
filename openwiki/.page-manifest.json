@@ -2,109 +2,109 @@
   "schemaVersion": 1,
   "pages": {
     "/openwiki/mega-man-2/areas/stage-select.md": {
-      "pageVersion": "sha256:1e3c23a04a32dd54aaf09159614cfda5b770442628f29e4e35061df6787e69e0",
+      "pageVersion": "sha256:fa3f3568d55f776514464188cc3db51ec7e99901114dae7567e67132d899a80d",
       "completedBy": "opencode",
-      "completedRunId": "75db7673-f4a1-4ec9-a884-8e061fde5dd0",
-      "gitHead": "8a1688437e26a034a3935a76ab80828dca870d42",
-      "sourceFingerprint": "sha256:f7800c0a4d0b6578c56e2479c0297284489aeb41f4f35b6cf7e1b9b43c6ce590"
+      "completedRunId": "6dea60e9-21a9-4e03-87d3-8de96c32de9e",
+      "gitHead": "013a051f981bd3d26e8fba918dfece292691fc6a",
+      "sourceFingerprint": "sha256:57411da306ef403f407bb2eead19ad8293de0484f12e836957ad75b7537ddfd7"
     },
     "/openwiki/mega-man-2/bosses/bubble-man.md": {
-      "pageVersion": "sha256:205db5cb52b0134e2e216e85cba88a1ea97b4e81432576915c506456bef31929",
+      "pageVersion": "sha256:c5319f0e5a1f5f41663365d839efe23db6675b4efe3a68c8a1b43f256f6e161e",
       "completedBy": "opencode",
-      "completedRunId": "75db7673-f4a1-4ec9-a884-8e061fde5dd0",
-      "gitHead": "8a1688437e26a034a3935a76ab80828dca870d42",
-      "sourceFingerprint": "sha256:f7800c0a4d0b6578c56e2479c0297284489aeb41f4f35b6cf7e1b9b43c6ce590"
+      "completedRunId": "6dea60e9-21a9-4e03-87d3-8de96c32de9e",
+      "gitHead": "013a051f981bd3d26e8fba918dfece292691fc6a",
+      "sourceFingerprint": "sha256:57411da306ef403f407bb2eead19ad8293de0484f12e836957ad75b7537ddfd7"
     },
     "/openwiki/mega-man-2/bosses/heat-man.md": {
-      "pageVersion": "sha256:358124ee8c08b901f5af8d6428a427c8d25062b2aeecb25587cc710911a4a2e8",
+      "pageVersion": "sha256:e280e62e5570b6642e8ceb1d0f9938ce559e5acdaa36e20660de5abf5d552b5f",
       "completedBy": "opencode",
-      "completedRunId": "75db7673-f4a1-4ec9-a884-8e061fde5dd0",
-      "gitHead": "8a1688437e26a034a3935a76ab80828dca870d42",
-      "sourceFingerprint": "sha256:f7800c0a4d0b6578c56e2479c0297284489aeb41f4f35b6cf7e1b9b43c6ce590"
+      "completedRunId": "6dea60e9-21a9-4e03-87d3-8de96c32de9e",
+      "gitHead": "013a051f981bd3d26e8fba918dfece292691fc6a",
+      "sourceFingerprint": "sha256:57411da306ef403f407bb2eead19ad8293de0484f12e836957ad75b7537ddfd7"
     },
     "/openwiki/mega-man-2/bosses/metal-man.md": {
-      "pageVersion": "sha256:fd887b01db4481257843885b61dcf74094649fe1f637fb6a3848ec9d51d4ce3f",
+      "pageVersion": "sha256:f2e64546677bfe5333e97331b1fde211743110b772ea08c74a3242c37acc886f",
       "completedBy": "opencode",
-      "completedRunId": "75db7673-f4a1-4ec9-a884-8e061fde5dd0",
-      "gitHead": "8a1688437e26a034a3935a76ab80828dca870d42",
-      "sourceFingerprint": "sha256:f7800c0a4d0b6578c56e2479c0297284489aeb41f4f35b6cf7e1b9b43c6ce590"
+      "completedRunId": "6dea60e9-21a9-4e03-87d3-8de96c32de9e",
+      "gitHead": "013a051f981bd3d26e8fba918dfece292691fc6a",
+      "sourceFingerprint": "sha256:57411da306ef403f407bb2eead19ad8293de0484f12e836957ad75b7537ddfd7"
     },
     "/openwiki/mega-man-2/bosses/wood-man.md": {
-      "pageVersion": "sha256:373942fb2b065f59111373f101e5aba448863afa1b905fd542c2e9cfe55607e7",
+      "pageVersion": "sha256:c36c90fb38296e30e1025748d04e26f12e8a97b7b11d456afde0d2c722b82e6b",
       "completedBy": "opencode",
-      "completedRunId": "75db7673-f4a1-4ec9-a884-8e061fde5dd0",
-      "gitHead": "8a1688437e26a034a3935a76ab80828dca870d42",
-      "sourceFingerprint": "sha256:f7800c0a4d0b6578c56e2479c0297284489aeb41f4f35b6cf7e1b9b43c6ce590"
+      "completedRunId": "6dea60e9-21a9-4e03-87d3-8de96c32de9e",
+      "gitHead": "013a051f981bd3d26e8fba918dfece292691fc6a",
+      "sourceFingerprint": "sha256:57411da306ef403f407bb2eead19ad8293de0484f12e836957ad75b7537ddfd7"
     },
     "/openwiki/mega-man-2/levels/bubble-man-stage.md": {
-      "pageVersion": "sha256:5a7df34184d11c7de31a9b8cecd31329ff49b41da31a847057f9cb5ae99dd693",
+      "pageVersion": "sha256:d458a165053676c04de211d3c9701c84674415aa635999811b556b6b1fab5c2c",
       "completedBy": "opencode",
-      "completedRunId": "75db7673-f4a1-4ec9-a884-8e061fde5dd0",
-      "gitHead": "8a1688437e26a034a3935a76ab80828dca870d42",
-      "sourceFingerprint": "sha256:f7800c0a4d0b6578c56e2479c0297284489aeb41f4f35b6cf7e1b9b43c6ce590"
+      "completedRunId": "6dea60e9-21a9-4e03-87d3-8de96c32de9e",
+      "gitHead": "013a051f981bd3d26e8fba918dfece292691fc6a",
+      "sourceFingerprint": "sha256:57411da306ef403f407bb2eead19ad8293de0484f12e836957ad75b7537ddfd7"
     },
     "/openwiki/mega-man-2/levels/heat-man-stage.md": {
-      "pageVersion": "sha256:09e1720aeda545d94a1c4e5c43b11a60817395cac6a069976bc126167c859e07",
+      "pageVersion": "sha256:10f23b5ff87da516ce7dda7be1581c6ed63f25df717ad5751d33444cc5077e69",
       "completedBy": "opencode",
-      "completedRunId": "75db7673-f4a1-4ec9-a884-8e061fde5dd0",
-      "gitHead": "8a1688437e26a034a3935a76ab80828dca870d42",
-      "sourceFingerprint": "sha256:f7800c0a4d0b6578c56e2479c0297284489aeb41f4f35b6cf7e1b9b43c6ce590"
+      "completedRunId": "6dea60e9-21a9-4e03-87d3-8de96c32de9e",
+      "gitHead": "013a051f981bd3d26e8fba918dfece292691fc6a",
+      "sourceFingerprint": "sha256:57411da306ef403f407bb2eead19ad8293de0484f12e836957ad75b7537ddfd7"
     },
     "/openwiki/mega-man-2/levels/metal-man-stage.md": {
-      "pageVersion": "sha256:326c8c9f7332690e968b405c6460174e98a4f23e860c64ee5f2b944d40036415",
+      "pageVersion": "sha256:1b025118ce377f53197c58b293464acc556466670542bc3f0f989b409080d3ec",
       "completedBy": "opencode",
-      "completedRunId": "75db7673-f4a1-4ec9-a884-8e061fde5dd0",
-      "gitHead": "8a1688437e26a034a3935a76ab80828dca870d42",
-      "sourceFingerprint": "sha256:f7800c0a4d0b6578c56e2479c0297284489aeb41f4f35b6cf7e1b9b43c6ce590"
+      "completedRunId": "6dea60e9-21a9-4e03-87d3-8de96c32de9e",
+      "gitHead": "013a051f981bd3d26e8fba918dfece292691fc6a",
+      "sourceFingerprint": "sha256:57411da306ef403f407bb2eead19ad8293de0484f12e836957ad75b7537ddfd7"
     },
     "/openwiki/mega-man-2/levels/wood-man-stage.md": {
-      "pageVersion": "sha256:72fe44ca5ad985d0add07648a59efeea0c3216e3159e980c925ca5123a8f1a73",
+      "pageVersion": "sha256:ba5697220aea270a54ba2f6dbec6026caf23f318176b50c9469e927c7cb3de30",
       "completedBy": "opencode",
-      "completedRunId": "75db7673-f4a1-4ec9-a884-8e061fde5dd0",
-      "gitHead": "8a1688437e26a034a3935a76ab80828dca870d42",
-      "sourceFingerprint": "sha256:f7800c0a4d0b6578c56e2479c0297284489aeb41f4f35b6cf7e1b9b43c6ce590"
+      "completedRunId": "6dea60e9-21a9-4e03-87d3-8de96c32de9e",
+      "gitHead": "013a051f981bd3d26e8fba918dfece292691fc6a",
+      "sourceFingerprint": "sha256:57411da306ef403f407bb2eead19ad8293de0484f12e836957ad75b7537ddfd7"
     },
     "/openwiki/mega-man-2/power-ups/atomic-fire.md": {
-      "pageVersion": "sha256:8a860be87761e4a6a9523bd86382efa7361a3ab8db744f372b8fa24298ce7816",
+      "pageVersion": "sha256:0a260afb124d09bf373c454dc5555c63661f482647f9c9fe3f4bc20a44dfc533",
       "completedBy": "opencode",
-      "completedRunId": "75db7673-f4a1-4ec9-a884-8e061fde5dd0",
-      "gitHead": "8a1688437e26a034a3935a76ab80828dca870d42",
-      "sourceFingerprint": "sha256:f7800c0a4d0b6578c56e2479c0297284489aeb41f4f35b6cf7e1b9b43c6ce590"
+      "completedRunId": "6dea60e9-21a9-4e03-87d3-8de96c32de9e",
+      "gitHead": "013a051f981bd3d26e8fba918dfece292691fc6a",
+      "sourceFingerprint": "sha256:57411da306ef403f407bb2eead19ad8293de0484f12e836957ad75b7537ddfd7"
     },
     "/openwiki/mega-man-2/power-ups/bubble-lead.md": {
-      "pageVersion": "sha256:af84030716bf5305b9b3981db7220a8b9bb1a54a720602fa0a4506314e454c7e",
+      "pageVersion": "sha256:d621ad8238c152eb8f78b9acc2ce8a3681f8d5fe8a11ae6eb0bd17c21869ee21",
       "completedBy": "opencode",
-      "completedRunId": "75db7673-f4a1-4ec9-a884-8e061fde5dd0",
-      "gitHead": "8a1688437e26a034a3935a76ab80828dca870d42",
-      "sourceFingerprint": "sha256:f7800c0a4d0b6578c56e2479c0297284489aeb41f4f35b6cf7e1b9b43c6ce590"
+      "completedRunId": "6dea60e9-21a9-4e03-87d3-8de96c32de9e",
+      "gitHead": "013a051f981bd3d26e8fba918dfece292691fc6a",
+      "sourceFingerprint": "sha256:57411da306ef403f407bb2eead19ad8293de0484f12e836957ad75b7537ddfd7"
     },
     "/openwiki/mega-man-2/power-ups/leaf-shield.md": {
-      "pageVersion": "sha256:1d61bcafb620b3d0cb0109ed672b5bc2abb9f6091acfb566f587098714bdcd0d",
+      "pageVersion": "sha256:1633061d6b3907249b35cbdbb5e54fb5ac3a867154d60f8af494aecf9e965819",
       "completedBy": "opencode",
-      "completedRunId": "75db7673-f4a1-4ec9-a884-8e061fde5dd0",
-      "gitHead": "8a1688437e26a034a3935a76ab80828dca870d42",
-      "sourceFingerprint": "sha256:f7800c0a4d0b6578c56e2479c0297284489aeb41f4f35b6cf7e1b9b43c6ce590"
+      "completedRunId": "6dea60e9-21a9-4e03-87d3-8de96c32de9e",
+      "gitHead": "013a051f981bd3d26e8fba918dfece292691fc6a",
+      "sourceFingerprint": "sha256:57411da306ef403f407bb2eead19ad8293de0484f12e836957ad75b7537ddfd7"
     },
     "/openwiki/mega-man-2/power-ups/metal-blade.md": {
-      "pageVersion": "sha256:2d67a1e0c98ee4b1dd2c4f3faf05890c5c0d270e53474f4a134a3a9da505499d",
+      "pageVersion": "sha256:00f902157676c527da965d92e9b3baf18fac7fe47f789c8b5771013dee49804f",
       "completedBy": "opencode",
-      "completedRunId": "75db7673-f4a1-4ec9-a884-8e061fde5dd0",
-      "gitHead": "8a1688437e26a034a3935a76ab80828dca870d42",
-      "sourceFingerprint": "sha256:f7800c0a4d0b6578c56e2479c0297284489aeb41f4f35b6cf7e1b9b43c6ce590"
+      "completedRunId": "6dea60e9-21a9-4e03-87d3-8de96c32de9e",
+      "gitHead": "013a051f981bd3d26e8fba918dfece292691fc6a",
+      "sourceFingerprint": "sha256:57411da306ef403f407bb2eead19ad8293de0484f12e836957ad75b7537ddfd7"
     },
     "/openwiki/mega-man-2/schema.md": {
-      "pageVersion": "sha256:96529dfeb77b18dc3451a64786de0b13ed643f964c658ca292dece21cdbf9928",
+      "pageVersion": "sha256:00e8ec25b7172777f586e4753806be49c20cb34cb5d4f3cd23e7314be33d6ab0",
       "completedBy": "opencode",
-      "completedRunId": "75db7673-f4a1-4ec9-a884-8e061fde5dd0",
-      "gitHead": "8a1688437e26a034a3935a76ab80828dca870d42",
-      "sourceFingerprint": "sha256:f7800c0a4d0b6578c56e2479c0297284489aeb41f4f35b6cf7e1b9b43c6ce590"
+      "completedRunId": "6dea60e9-21a9-4e03-87d3-8de96c32de9e",
+      "gitHead": "013a051f981bd3d26e8fba918dfece292691fc6a",
+      "sourceFingerprint": "sha256:57411da306ef403f407bb2eead19ad8293de0484f12e836957ad75b7537ddfd7"
     },
     "/openwiki/mega-man-2/world-map.md": {
-      "pageVersion": "sha256:571dfbebf3aec096f394e8cf91d466428265fc9e62b5099646d176c964c197af",
+      "pageVersion": "sha256:1531c18edae9d2e88499f38b48ded5fd2521e320bc70e5b47ed736be8d2bb7fc",
       "completedBy": "opencode",
-      "completedRunId": "75db7673-f4a1-4ec9-a884-8e061fde5dd0",
-      "gitHead": "8a1688437e26a034a3935a76ab80828dca870d42",
-      "sourceFingerprint": "sha256:f7800c0a4d0b6578c56e2479c0297284489aeb41f4f35b6cf7e1b9b43c6ce590"
+      "completedRunId": "6dea60e9-21a9-4e03-87d3-8de96c32de9e",
+      "gitHead": "013a051f981bd3d26e8fba918dfece292691fc6a",
+      "sourceFingerprint": "sha256:57411da306ef403f407bb2eead19ad8293de0484f12e836957ad75b7537ddfd7"
     },
     "/openwiki/quickstart.md": {
       "gitHead": "ec4ff419c2978d7075a7922e5792524cc6e4c0a8",

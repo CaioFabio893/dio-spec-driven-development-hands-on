@@ -3,11 +3,11 @@ title: "Wood Man"
 type: "Referência"
 verified:
   - by: openwiki/0.11.0
-    at: 2027-01-02T00:06:50.152Z
+    at: 2027-01-02T00:16:21.194Z
 sources:
   - id: openwiki-source-a28465510ea2af966ba69213
     resource: repo://knowledge/sources/mega-man-wiki-mm2-recorte.md
-generated: { by: "opencode", at: "2027-01-02T00:06:50.152Z" }
+generated: { by: "opencode", at: "2027-01-02T00:16:21.194Z" }
 ---
 
 # Wood Man
@@ -16,7 +16,9 @@ generated: { by: "opencode", at: "2027-01-02T00:06:50.152Z" }
 
 ## Estratégia
 
-Carregue a Atomic Fire ao máximo e atire quando ele estiver sem o escudo de folhas.
+O escudo de folhas protege dos tiros; ataque quando ele o lançar.
+
+Com a Atomic Fire: carregue a Atomic Fire ao máximo e atire quando ele estiver sem o escudo de folhas.
 
 ## Conexões
 
@@ -31,5 +33,6 @@ id: wood-man
 name: Wood Man
 level: wood-man-stage
 weakness: [atomic-fire]
-strategy: "carregue a Atomic Fire ao máximo e atire quando ele estiver sem o escudo de folhas"
+strategy: "o escudo de folhas protege dos tiros; ataque quando ele o lançar"
+weakness-tip: "carregue a Atomic Fire ao máximo e atire quando ele estiver sem o escudo de folhas"
 ```
