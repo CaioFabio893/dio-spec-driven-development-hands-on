@@ -1,114 +1,169 @@
-# Game Copilot
+# Game Copilot: Super Mario World, Sonic e Mega Man 2
 
-Assistente de gameplay: **telemetria de gameplay → barramento de eventos → motor de regras determinístico → recomendações no console**. Desenvolvido em estágios, um por ticket, cada um passando pelo ciclo das Skills do Matt Pocock (`@grill-with-docs` → `@to-spec` → `@to-tickets` → `@implement`/`@tdd`/`@code-review` → `@retro`).
+O Game Copilot é um assistente para quem está jogando. Ele recebe os eventos da partida, descobre o perfil do jogador e recomenda o próximo passo. Cada recomendação mostra a página da wiki em que se baseia.
 
-> Curso: [Spec-Driven Development (DIO)](https://github.com/thpoiani/dio-spec-driven-development) · Slides desta aula: [Spec-Driven Development: da spec ao produto](https://thpoiani.github.io/dio-spec-driven-development-hands-on/).
+Este repositório é um fork do [projeto de Thiago Poiani](https://github.com/thpoiani/dio-spec-driven-development-hands-on) para o curso [Spec-Driven Development da DIO](https://github.com/thpoiani/dio-spec-driven-development). O original só conhecia Super Mario World. Este fork acrescenta:
 
-## Como executar
+- **Sonic the Hedgehog** (1991, Mega Drive), o jogo escolhido para o desafio;
+- **Mega Man 2**, só quatro fases, para testar se um terceiro jogo entra sem mudar o motor.
 
-Requisitos: **Node 22+**, npm e **Podman com `podman compose`** (broker MQTT na porta 1883).
+O jogo não roda aqui. Os eventos vêm de uma **fita de playthrough**: um arquivo JSON que simula uma partida.
 
-```bash
-npm install
-```
+## Por que Sonic
 
-### Demo (o momento canônico)
+O projeto original descartou o Sonic porque ele tem "pré-requisito fraco" ([`SCOPE.md`](./SCOPE.md), decisão 3). É verdade: no Sonic, quase nada bloqueia o caminho. Por isso ele é um bom teste. A regra do Mario não serve para ele, e copiar o motor não resolveria.
 
-O comando sobe o EMQX, espera o MQTTX CLI confirmar a subscrição em `game/#`, publica a fita no broker e imprime as recomendações no console enquanto os eventos aparecem no MQTTX — tudo sem comandos extras:
+No Sonic, o que se perde é a oportunidade:
 
-```bash
-npm run demo
-```
+- o final bom pede 6 Esmeraldas do Caos;
+- cada esmeralda fica em uma fase especial, e a entrada é um anel gigante;
+- o anel gigante só aparece com 50 anéis ou mais, no fim dos atos 1 e 2 das cinco primeiras zonas. São 10 chances.
 
-Uma fita específica, acelerada (o recomendado para ver o loop do casual na Forest of Illusion):
+O jogador pode perder o final bom sem perceber. O copiloto conta quantas esmeraldas faltam e quantas chances restam. Quando a conta não fecha mais, ele avisa.
 
-```bash
-npm run demo -- fita=casual speed=2
-```
+## Como rodar
 
-O broker também pode ser controlado à parte:
+Você precisa de Node 22 ou mais novo, npm e Podman ou Docker, com o comando `compose`. O contêiner roda o EMQX, o **broker**: o programa que recebe e distribui os eventos pelo protocolo MQTT.
 
 ```bash
-npm run broker:up     # podman compose up -d
-npm run broker:down   # podman compose down
+npm ci
+npm run demo -- jogo=sonic fita=completionist speed=5
 ```
 
-### App Nest
+A demo sobe o broker, publica a fita e imprime as recomendações. Ela também abre o MQTTX, um observador que mostra as mensagens que passam pelo broker. Por isso as duas saídas aparecem misturadas.
 
-Microserviço MQTT puro (sem HTTP); exige broker já rodando:
+| Opção | O que faz | Sem a opção |
+|---|---|---|
+| `jogo=` | `super-mario-world`, `sonic-the-hedgehog` ou `mega-man-2`. Aceita o começo do nome, se só um jogo combinar | `super-mario-world` |
+| `fita=` | A partida simulada: `casual`, `completionist` ou `speedrunner`. Mega Man 2 só tem `casual` | `casual` |
+| `speed=` | Divide as pausas da fita. `speed=5` roda cinco vezes mais rápido | `1` |
+| `broker=externo` | Usa um broker que já esteja em `127.0.0.1:1883`, sem subir outro | A demo usa o Podman ou, se ele não existir, o Docker |
+
+Um jogo ou uma fita que não existe gera um erro com a lista de opções.
+
+### Saída no console
+
+Demo do Sonic com a fita `completionist`:
+
+<!-- SAIDA-DEMO-SONIC -->
+
+Nessa fita, o jogador pega duas esmeraldas e depois deixa passar várias chances. As recomendações que os testes esperam de cada fita do Sonic estão em [`tests/__snapshots__/fitas-sonic-the-hedgehog.test.ts.snap`](./tests/__snapshots__/fitas-sonic-the-hedgehog.test.ts.snap).
+
+### Testes
 
 ```bash
-npm run broker:up
-npm start
+npm test             # testes do motor, dos jogos, das fitas e deste README
+npm run typecheck    # tipos do TypeScript
+npm run check:wiki   # campos, fontes e ligações das páginas da wiki
 ```
 
-A URL do broker é configurável por `MQTT_URL` (padrão: `mqtt://127.0.0.1:1883`). O broker é stock, sem usuário/senha — somente a porta 1883 é publicada. Ver [ADR-0001](./docs/adr/0001-mqtt-emqx.md).
+Esses três comandos não precisam de broker. O CI também roda a demo de cada jogo com o EMQX real.
 
-### Qualidade
+## As decisões da spec
 
-```bash
-npm test             # suíte (vitest)
-npm run test:watch   # suíte em watch
-npm run typecheck    # tsc --noEmit
-npm run check:wiki   # valida o schema da wiki OpenWiki
-```
+A spec foi escrita antes do código e está na [issue 1](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/1), com 14 perguntas e respostas. Estas são as que mais mudaram o projeto:
 
-### Wiki visual (grafo do conhecimento)
+| Pergunta | Decisão | Motivo |
+|---|---|---|
+| Como o evento diz de qual jogo ele é? | Campo `game`. Sem ele, vale `super-mario-world` | Quem já publicava eventos do Mario continua funcionando |
+| E se o jogo for desconhecido? | O evento é recusado, com um aviso | Não recomendar é melhor que recomendar sobre o jogo errado |
+| E se dois jogos usarem o mesmo `sessionId`? | São sessões separadas: a chave é (`game`, `sessionId`) | Um jogo não pode alterar o estado do outro |
+| Como registrar uma esmeralda? | Evento novo, `item_collected` | O Sonic não tem inventário |
+| Como registrar o anel gigante? | Fase concluída com a saída `giant-ring` | É uma saída alternativa, como a *keyhole* do Mario |
+| O que dizer a quem quer completar tudo? | Quantas esmeraldas faltam e quantas chances restam, mesmo quando não dá mais | Esconder a má notícia seria pior |
 
-A base de conhecimento (`openwiki/`) pode ser explorada como grafo interativo com leitor Markdown lado a lado:
+Os perfis são os três do projeto original. No Sonic, eles saem destas regras, nesta ordem:
 
-```bash
-npm install -g openwiki   # CLI (uma vez; Node 22.22+)
-openwiki visualize        # abre o navegador (loopback, padrão porta 4321)
-```
-
-O grafo é construído dos links Markdown entre as páginas (`## Conexões` em cada conceito) e atualiza ao vivo conforme a wiki é editada. Opções úteis:
-
-```bash
-openwiki visualize --port 4400 --no-open    # porta específica, sem abrir o browser
-openwiki visualize openwiki --export site/graph   # export estático (hospedável)
-```
-
-## O que roda hoje (`v0.8`)
-
-| Componente | O que faz |
+| Perfil | Regra |
 |---|---|
-| **MqttEventBus** | contrato `EventBusService` sobre `@nestjs/microservices`: `ClientProxy.emit` com QoS 1, ponte `@EventPattern('game/#')`, `drain()` com ack antes de fechar |
-| **EMQX + MQTTX CLI** | broker local sem credenciais (`compose.yaml`) e observador aberto automaticamente pela demo |
-| **PlayerProfiler** | infere o perfil (`casual`, `completionist`, `speedrunner`) pela agregação dos eventos com timestamps |
-| **ProgressionAdvisor** | gating (o loop da Forest of Illusion), power-up por contexto, objetivo da área — com `source` e `evidence` da wiki |
-| **knowledge-loader** | wiki OpenWiki (OKF) → `KnowledgeIndex`, fail fast por arquivo/campo |
-| **WorldAdvisor** | agente Python separado: assina `game/profile_changed`, lê a prosa da wiki via MCP e publica dica em pt-BR com `evidence.wikiPage` real — [como rodar](./agents/world-advisor/README.md) |
-| **Console UI** | imprime perfis e recomendações com a origem e a evidência |
+| `speedrunner` | Mediana do tempo por ato (o valor do meio) abaixo de 45 segundos e nenhum anel gigante usado |
+| `completionist` | 2 anéis gigantes usados ou 2 esmeraldas coletadas |
+| `casual` | Nenhum dos anteriores |
 
-O contrato de eventos (7 tópicos, payloads tipados) está em `src/domain/events/game-events.ts` e documentado no [ARCHITECTURE.md](./ARCHITECTURE.md).
+O perfil só é definido a partir do quinto evento. Até lá, as recomendações usam `casual`.
 
-## Estrutura
+## O que é comum e o que é de cada jogo
 
-```text
-src/
-├── domain/          # puro, sem Nest: tipos de evento, regras do profiler, KnowledgeIndex
-├── application/     # serviços Nest: EventBus, profiler, advisor
-├── infrastructure/  # adapters: knowledge-loader + mqtt (config e lifecycle do broker)
-├── presentation/    # console-ui
-└── game/            # fitas de playthrough (JSON), runner e demo
-```
+O **motor** é a parte comum. Ele não cita nenhum jogo: recebe uma **definição de jogo** e a aplica.
 
-O transporte in-memory (`@nestjs/event-emitter`) foi removido; os testes usam um double síncrono do contrato em `tests/helpers/`.
+| Motor | Definição de jogo |
+|---|---|
+| Recebe e publica os eventos | Diz quais eventos o jogo produz e confere os dados de cada um |
+| Guarda o estado de cada sessão | Diz em que área a partida começa |
+| Testa os perfis em uma ordem fixa | Define os limites de cada perfil e o que conta como coleta |
+| Aplica as regras em ordem; vale a primeira que responder | Traz as regras e o texto das recomendações |
+| Carrega e valida a wiki | Diz quais campos cada página precisa ter |
 
-## Documentação
+- O contrato está em [`src/domain/games/game-definition.ts`](./src/domain/games/game-definition.ts).
+- As definições ficam em `src/domain/games/<jogo>/`.
+- O registro, [`src/domain/games/registry.ts`](./src/domain/games/registry.ts), lista os jogos. É o único arquivo fora das pastas dos jogos que cita algum deles.
+- As alternativas que foram descartadas estão na [ADR-0003](./docs/adr/0003-definicao-de-jogo.md).
+
+O teste [`tests/motor-sem-jogo.test.ts`](./tests/motor-sem-jogo.test.ts) procura no código do motor os nomes de fases, chefes e itens de cada wiki. Se achar um, falha.
+
+As regras mostram por que a separação é necessária:
+
+| Jogo | Regra que só ele tem |
+|---|---|
+| Super Mario World | A saída normal da fase volta para a mesma fase: indica a saída secreta |
+| Sonic the Hedgehog | Conta as esmeraldas que faltam e as chances que restam |
+| Mega Man 2 | A ordem das fases é livre: indica o chefe que perde para uma arma que o jogador já tem |
+
+## Como acrescentar um jogo
+
+1. **Fontes.** Resuma os fatos do jogo, com os links de onde saíram, em `knowledge/sources/<fonte>.md`.
+2. **Wiki.** Crie `openwiki/<jogo>/schema.md`, `openwiki/<jogo>/world-map.md` e, ao lado, as pastas `areas`, `levels`, `power-ups` e `bosses`. Cada página precisa indicar a fonte no campo `sources`. As páginas de Sonic e de Mega Man 2 foram geradas com o [OpenWiki](https://github.com/langchain-ai/openwiki).
+3. **Definição.** Crie `src/domain/games/<jogo>/index.ts` com a definição de jogo e, ao lado, as regras.
+4. **Registro.** Acrescente o jogo à lista `GAMES`, em `src/domain/games/registry.ts`.
+5. **Fitas.** Grave pelo menos uma partida em `src/game/fitas/<jogo>/<perfil>.json`.
+6. **Testes.** Registre a saída esperada da fita, como em `tests/fitas-mega-man-2.test.ts`. Rode os três comandos da seção [Testes](#testes).
+
+O motor só muda se o jogo produzir um tipo de evento que ainda não existe. Foi o caso do `item_collected`, criado para o Sonic. Mega Man 2 não precisou de nenhum.
+
+## Dica com modelo de linguagem (opcional)
+
+As recomendações da demo vêm de regras fixas, sem inteligência artificial. O `WorldAdvisor` é um programa separado, em Python, que pede uma dica a um modelo de linguagem. Ele reage só à mudança de perfil, lê apenas as páginas da wiki daquele jogo e publica no máximo uma dica por jogo, sessão e perfil.
+
+Ele precisa de uma chave do OpenRouter, um serviço que dá acesso a vários modelos. O modelo padrão é pago. **Neste fork, essa parte não foi testada com um modelo real.** Os testes dela usam substitutos no lugar do modelo, da wiki e do broker. Veja [como rodar](./agents/world-advisor/README.md).
+
+## O que ficou de fora
+
+- Outras versões do Sonic: 8-bit, Sonic 2 em diante e relançamentos.
+- Contagem de anéis em tempo real. O evento diz que o anel gigante foi usado, não quantos anéis o jogador tinha.
+- Rotas dentro do ato, glitches e estratégias de recorde.
+- As outras fases de Mega Man 2. Como o recorte não tem saída secreta nem item para coletar, ele nunca dá o perfil `completionist`.
+- Leitura da tela do jogo, interface gráfica e gravação em disco. O estado das sessões some quando o programa fecha.
+
+## Issues e pull requests
+
+Cada ticket é uma issue e tem seu próprio pull request (PR). O código foi escrito com um agente de código, a partir da spec.
+
+| Issue | O que entrega | PR |
+|---|---|---|
+| [1](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/1) | Spec | |
+| [2](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/2) | Correção de três bugs do motor | [10](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/pull/10) |
+| [3](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/3) | Definição de jogo e registro | [11](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/pull/11) |
+| [4](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/4) | Wiki do Sonic | [12](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/pull/12) |
+| [5](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/5) | Regras e fitas do Sonic | [13](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/pull/13) |
+| [6](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/6) | Recorte de Mega Man 2 | [14](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/pull/14) |
+| [7](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/7) | `WorldAdvisor` com a wiki do jogo certo | [15](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/pull/15) |
+| [8](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/8) | Demo de cada jogo no CI, com EMQX real | |
+| [9](https://github.com/CaioFabio893/dio-spec-driven-development-hands-on/issues/9) | Esta documentação | |
+
+O PR 10 veio antes dos jogos novos para eles não herdarem os bugs. Um deles contava cada evento duas vezes ao definir o perfil.
+
+## Outros documentos
 
 | Documento | Conteúdo |
 |---|---|
-| [SCOPE.md](./SCOPE.md) | Escopo, decisões, non-goals, estágios |
-| [ARCHITECTURE.md](./ARCHITECTURE.md) | Arquitetura, componentes, contratos (eventos, perfis), fitas de demo |
-| [GLOSSARY.md](./GLOSSARY.md) | Vocabulário canônico e lista de *Avoid* (naming) |
-| [ADR-0001](./docs/adr/0001-mqtt-emqx.md) | Decisão do transporte MQTT/EMQX |
-| [slides/outline.md](./slides/outline.md) | Esqueleto da apresentação (skill dio-slides) |
-| [AGENTS.md](./AGENTS.md) | Guia para sessões de agente: estado, fluxo, decisões vinculantes |
+| [`SCOPE.md`](./SCOPE.md) | Escopo e decisões, do projeto original e do fork |
+| [`ARCHITECTURE.md`](./ARCHITECTURE.md) | Componentes, eventos e testes |
+| [`GLOSSARY.md`](./GLOSSARY.md) | Os termos usados no código e nos documentos |
+| [`docs/adr/`](./docs/adr/) | Decisões de arquitetura e alternativas descartadas |
+| [`AGENTS.md`](./AGENTS.md) | Instruções para agentes de código |
 
-## Como acompanhar
+## Crédito e licença
 
-- **Issues**: specs e tickets de cada estágio (issue-pai + sub-issues com dependências nativas) — labels `ready-for-agent` / `ready-for-human`.
-- **Pull Requests**: um PR por ticket, merged em ordem — os PRs merged são a evolução do projeto (as branches são removidas após o merge).
-- **Wiki**: `openwiki/` (OpenWiki, formato OKF) — a base de conhecimento do mundo do jogo (Super Mario World).
+O projeto original é de Thiago Poiani: [thpoiani/dio-spec-driven-development-hands-on](https://github.com/thpoiani/dio-spec-driven-development-hands-on). São dele a arquitetura de eventos, o motor e as regras de Super Mario World, o transporte MQTT, a wiki de Super Mario World, a primeira versão do `WorldAdvisor` e os slides em [`slides/`](./slides/).
+
+O repositório original não tem arquivo de licença. Este fork mantém essa situação e não acrescenta uma licença própria.

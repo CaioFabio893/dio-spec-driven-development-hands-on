@@ -1,6 +1,8 @@
 # Issue tracker: GitHub
 
-Issues and specs for this project live as **GitHub Issues** on `thpoiani/dio-spec-driven-development-hands-on` (repo público — os alunos enxergam specs, tickets e PRs). Use the `gh` CLI for all operations.
+Issues and specs for this project live as **GitHub Issues** on `CaioFabio893/dio-spec-driven-development-hands-on` (repo público). Use the `gh` CLI for all operations.
+
+Este repositório é um fork. Passe sempre `--repo CaioFabio893/dio-spec-driven-development-hands-on`, para o `gh` não abrir issue ou PR no original (`thpoiani/dio-spec-driven-development-hands-on`, remote `upstream`). Os números de issue citados nos estágios 01 a 08 de `AGENTS.md` e `SCOPE.md` são do original.
 
 ## Conventions
 
@@ -16,7 +18,7 @@ Issues and specs for this project live as **GitHub Issues** on `thpoiani/dio-spe
 
 ## Pull Requests por estágio
 
-**PRs as a triage/request surface: no.** Cada ticket tem um PR próprio para a `main` com `Closes #N` no corpo; o merge acontece no fechamento do ticket (com TDD/review verdes) e a branch `ticket/<issue>-<slug>` é removida. Os PRs merged, em ordem, são a evolução do projeto e ficam disponíveis para os alunos analisarem o diff de cada etapa. Issues e PRs compartilham o espaço de números (`#42` pode ser issue ou PR — resolver com `gh pr view 42` e fallback `gh issue view 42`).
+**PRs as a triage/request surface: no.** Cada ticket tem um PR próprio para a `main` com `Closes #N` no corpo; o merge acontece no fechamento do ticket (com TDD/review verdes) e a branch `ticket/<issue>-<slug>` é removida. Os PRs merged, em ordem, são a evolução do projeto e mostram o diff de cada etapa. Issues e PRs compartilham o espaço de números (`#42` pode ser issue ou PR — resolver com `gh pr view 42` e fallback `gh issue view 42`).
 
 ## When a skill says "publish to the issue tracker"
 
