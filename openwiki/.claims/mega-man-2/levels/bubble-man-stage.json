@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:5a7df34184d11c7de31a9b8cecd31329ff49b41da31a847057f9cb5ae99dd693",
+  "claims": [
+    {
+      "id": "claim_d9740e7aa83d42e1a27bdb21c00c56e3",
+      "statement": "A fase do Bubble Man dá a arma Bubble Lead.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L20-L20",
+          "version": "repo-lines-v1:sha256:bb299f1c35674dd7f396d2c610184b3b4896945cedd86888c33e2e0ebe5f0d31:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmIyOTlmMWMzNTY3NGRkN2YzOTZkMmM2MTAxODRiM2I0ODk2OTQ1Y2VkZDg2ODg4YzMzZTJlMGViZTVmMGQzMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmIyOTlmMWMzNTY3NGRkN2YzOTZkMmM2MTAxODRiM2I0ODk2OTQ1Y2VkZDg2ODg4YzMzZTJlMGViZTVmMGQzMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmU1NzNlNGZiZDlhNmE2MzcwNjNjY2FjOWY3OTVlMTNkYzEyYjdlYzYzNzkxNzMxYjcxZjQ0ZmY4NTAxNDczMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWQ4YmU4YzRjMTI2YTQwOTg1YjljY2Y1YTIzMzZkMzg3YTM2ODg1ODY2YTRhMWFkNDc0MjBmNzRlMDEyMDY4YiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_276d160953f349c0a7ac3d4eb054be96",
+      "statement": "Vencer um Robot Master dá a arma especial dele.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L12-L12",
+          "version": "repo-lines-v1:sha256:91bc83dc7dcba3d88595b5bdac3a7b74f4b81cb0172cb26f3c0f219a368ca4d9:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTFiYzgzZGM3ZGNiYTNkODg1OTViNWJkYWMzYTdiNzRmNGI4MWNiMDE3MmNiMjZmM2MwZjIxOWEzNjhjYTRkOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTFiYzgzZGM3ZGNiYTNkODg1OTViNWJkYWMzYTdiNzRmNGI4MWNiMDE3MmNiMjZmM2MwZjIxOWEzNjhjYTRkOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzVkOTY5YjZkOTc0NDZiZGNkYTI0OWY5ZDgwZjJkYjU1MWVlODhhNDYwYTdjMjQ1NTY4MmE4NmU4YWExN2RmNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGU4MTY5MDQ3Y2U3NDIzMmNmY2Q0MDc1NGI2OTJmZTBkOTliZTdkMDA3MDE5MjY2ZmU0M2UwZDQzYjFhYTg2OSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:06:50.152Z"
+  }
+}

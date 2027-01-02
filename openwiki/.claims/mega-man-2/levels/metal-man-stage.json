@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:326c8c9f7332690e968b405c6460174e98a4f23e860c64ee5f2b944d40036415",
+  "claims": [
+    {
+      "id": "claim_053f00f9b27e4bf39afba02bac5f4137",
+      "statement": "A fase do Metal Man dá a arma Metal Blade.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L19-L19",
+          "version": "repo-lines-v1:sha256:228273e09ef2b9030b56f9de58b96b4c62f6905a14b5f29e90235bdc5afb3792:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjI4MjczZTA5ZWYyYjkwMzBiNTZmOWRlNThiOTZiNGM2MmY2OTA1YTE0YjVmMjllOTAyMzViZGM1YWZiMzc5MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjI4MjczZTA5ZWYyYjkwMzBiNTZmOWRlNThiOTZiNGM2MmY2OTA1YTE0YjVmMjllOTAyMzViZGM1YWZiMzc5MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTYxMDM2ZDdhYzI0ODhlNWY4N2RkNTI2ZDI2ODJiOWY4MTNhMmQyNmIyMjRkNmY0ZjM5MWQ1NTIzNWI3NDczZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmQwMDA3ZWVjZGQzNzc0MDdhNjFkOGU3Y2E5NTEyMTc5NmViMmJhMjVlYTI1NGNjNzU1NGQ2M2I0NDUzMGUzMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_043bb5cb2ba0411dbce3f19edf8524a3",
+      "statement": "Vencer um Robot Master dá a arma especial dele.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L12-L12",
+          "version": "repo-lines-v1:sha256:91bc83dc7dcba3d88595b5bdac3a7b74f4b81cb0172cb26f3c0f219a368ca4d9:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTFiYzgzZGM3ZGNiYTNkODg1OTViNWJkYWMzYTdiNzRmNGI4MWNiMDE3MmNiMjZmM2MwZjIxOWEzNjhjYTRkOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTFiYzgzZGM3ZGNiYTNkODg1OTViNWJkYWMzYTdiNzRmNGI4MWNiMDE3MmNiMjZmM2MwZjIxOWEzNjhjYTRkOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzVkOTY5YjZkOTc0NDZiZGNkYTI0OWY5ZDgwZjJkYjU1MWVlODhhNDYwYTdjMjQ1NTY4MmE4NmU4YWExN2RmNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGU4MTY5MDQ3Y2U3NDIzMmNmY2Q0MDc1NGI2OTJmZTBkOTliZTdkMDA3MDE5MjY2ZmU0M2UwZDQzYjFhYTg2OSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:06:50.152Z"
+  }
+}

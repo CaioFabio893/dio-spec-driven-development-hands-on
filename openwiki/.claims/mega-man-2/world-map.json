@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:571dfbebf3aec096f394e8cf91d466428265fc9e62b5099646d176c964c197af",
+  "claims": [
+    {
+      "id": "claim_718824f400e346edbea2495eb535fbf9",
+      "statement": "O jogador escolhe a ordem das fases.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L11-L11",
+          "version": "repo-lines-v1:sha256:a58a71b8434d444b614e0b1ba1a42603567f08c0f7cc3bdfdc4f8250594e90e2:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTU4YTcxYjg0MzRkNDQ0YjYxNGUwYjFiYTFhNDI2MDM1NjdmMDhjMGY3Y2MzYmRmZGM0ZjgyNTA1OTRlOTBlMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTU4YTcxYjg0MzRkNDQ0YjYxNGUwYjFiYTFhNDI2MDM1NjdmMDhjMGY3Y2MzYmRmZGM0ZjgyNTA1OTRlOTBlMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzNlYzY1NWIwZGM4YmYxODM2YTJmZmZlMDE1Yzg5OGYzM2ZkMGM0YzE1ZjgyOWY3MjRmOWM0YzdlNDRlNWQ2NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzA1YWZkMzViZmUyZDAyNTRhNGQ0ODRlZTMxYzJhNmNmNjhmM2Q0MGE2YzFmZjZlNTk5MDFjZDdiYjY3NzI4ZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_8785c4093d31422b96f8ede308a40b7d",
+      "statement": "Bubble Man perde para Metal Blade.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L20-L20",
+          "version": "repo-lines-v1:sha256:bb299f1c35674dd7f396d2c610184b3b4896945cedd86888c33e2e0ebe5f0d31:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmIyOTlmMWMzNTY3NGRkN2YzOTZkMmM2MTAxODRiM2I0ODk2OTQ1Y2VkZDg2ODg4YzMzZTJlMGViZTVmMGQzMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmIyOTlmMWMzNTY3NGRkN2YzOTZkMmM2MTAxODRiM2I0ODk2OTQ1Y2VkZDg2ODg4YzMzZTJlMGViZTVmMGQzMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmU1NzNlNGZiZDlhNmE2MzcwNjNjY2FjOWY3OTVlMTNkYzEyYjdlYzYzNzkxNzMxYjcxZjQ0ZmY4NTAxNDczMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWQ4YmU4YzRjMTI2YTQwOTg1YjljY2Y1YTIzMzZkMzg3YTM2ODg1ODY2YTRhMWFkNDc0MjBmNzRlMDEyMDY4YiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_dc3e85898270420cae6aad280ac619ef",
+      "statement": "Heat Man perde para Bubble Lead.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L21-L21",
+          "version": "repo-lines-v1:sha256:2f412635e8c76e7eda13a97e5e738a7fe41ac5b1646bb493060431fec1a5ace6:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmY0MTI2MzVlOGM3NmU3ZWRhMTNhOTdlNWU3MzhhN2ZlNDFhYzViMTY0NmJiNDkzMDYwNDMxZmVjMWE1YWNlNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmY0MTI2MzVlOGM3NmU3ZWRhMTNhOTdlNWU3MzhhN2ZlNDFhYzViMTY0NmJiNDkzMDYwNDMxZmVjMWE1YWNlNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGQ3NTQzM2EzNzMyMGYxYTM1ODc3Yzc3MDQzNjM3MDM4MjI2ZmJhYzM0OTkxYjdmMWNmYjBiZmU4Y2U2MGRlMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjg2NGZlYzZlMTBjMTA4OTExNDFjOWIwM2U3OWU3MWU1ZTQzNGNkMDQyNzhhZTc5NTQ2Njc4ZDU5YTY4Y2RkYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_1fdc9bc8712c49d7949827a0dba8ad1f",
+      "statement": "Wood Man perde para Atomic Fire.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L22-L22",
+          "version": "repo-lines-v1:sha256:d9e0e3328d2ab9bf7bfef9adb9e125da0327b16a2ba1dfb426bf1e91b0d62e8f:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDllMGUzMzI4ZDJhYjliZjdiZmVmOWFkYjllMTI1ZGEwMzI3YjE2YTJiYTFkZmI0MjZiZjFlOTFiMGQ2MmU4ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDllMGUzMzI4ZDJhYjliZjdiZmVmOWFkYjllMTI1ZGEwMzI3YjE2YTJiYTFkZmI0MjZiZjFlOTFiMGQ2MmU4ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2RlNzI5OGZhNjlmMzFkMjc5NTFmMjY2ZTJjMzNiODMwNGVkNDI5NTJkOTE4MjhjMTg5NmExNjc1OWQ3ZmViNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTkxYWY2Nzc3MmI1NDRmNWY3ZDk5YWMxM2RkNmY4NjE3MTQ3MThmNmNhNmFmMjJhZGUzM2IwODk2OWM4MWIxNSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:06:50.152Z"
+  }
+}

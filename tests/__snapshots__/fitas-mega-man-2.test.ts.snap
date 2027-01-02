@@ -1,0 +1,15 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`fita de Mega Man 2 (app Nest completa) 1`] = `
+[
+  "0 casual: Escolha Metal Man: a arma que ele dá, Metal Blade, é a fraqueza de Bubble Man. <openwiki/mega-man-2/bosses/metal-man.md>",
+  "500 casual: Chefe Metal Man: você ainda não tem a arma da fraqueza dele. Dica: ele pula para o outro lado quando você chega perto; desvie da lâmina lançada no alto do pulo. <openwiki/mega-man-2/bosses/metal-man.md>",
+  "800 casual: Escolha Bubble Man: você tem Metal Blade, a fraqueza dele. <openwiki/mega-man-2/bosses/bubble-man.md>",
+  "1000 perfil casual",
+  "1300 casual: Chefe Bubble Man: use Metal Blade, a fraqueza dele. Dica: há espinhos no teto, então evite pulos altos; a Metal Blade pode ser mirada para cima. <openwiki/mega-man-2/bosses/bubble-man.md>",
+  "1600 casual: Escolha Heat Man: você tem Bubble Lead, a fraqueza dele. <openwiki/mega-man-2/bosses/heat-man.md>",
+  "2100 casual: Chefe Heat Man: use Bubble Lead, a fraqueza dele. Dica: espere as chamas apagarem, porque em fogo ele é imune à Bubble Lead. <openwiki/mega-man-2/bosses/heat-man.md>",
+  "2400 casual: Escolha Wood Man: você tem Atomic Fire, a fraqueza dele. <openwiki/mega-man-2/bosses/wood-man.md>",
+  "2900 casual: Chefe Wood Man: use Atomic Fire, a fraqueza dele. Dica: carregue a Atomic Fire ao máximo e atire quando ele estiver sem o escudo de folhas. <openwiki/mega-man-2/bosses/wood-man.md>",
+]
+`;

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:af84030716bf5305b9b3981db7220a8b9bb1a54a720602fa0a4506314e454c7e",
+  "claims": [
+    {
+      "id": "claim_2faf5aea4c0f441aac2cec2397d50887",
+      "statement": "Bubble Lead é a arma do Bubble Man.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L20-L20",
+          "version": "repo-lines-v1:sha256:bb299f1c35674dd7f396d2c610184b3b4896945cedd86888c33e2e0ebe5f0d31:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmIyOTlmMWMzNTY3NGRkN2YzOTZkMmM2MTAxODRiM2I0ODk2OTQ1Y2VkZDg2ODg4YzMzZTJlMGViZTVmMGQzMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmIyOTlmMWMzNTY3NGRkN2YzOTZkMmM2MTAxODRiM2I0ODk2OTQ1Y2VkZDg2ODg4YzMzZTJlMGViZTVmMGQzMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmU1NzNlNGZiZDlhNmE2MzcwNjNjY2FjOWY3OTVlMTNkYzEyYjdlYzYzNzkxNzMxYjcxZjQ0ZmY4NTAxNDczMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYWQ4YmU4YzRjMTI2YTQwOTg1YjljY2Y1YTIzMzZkMzg3YTM2ODg1ODY2YTRhMWFkNDc0MjBmNzRlMDEyMDY4YiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_21c4423eed8e47668e937c61bd84f52e",
+      "statement": "Bubble Lead é a fraqueza do Heat Man.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L21-L21",
+          "version": "repo-lines-v1:sha256:2f412635e8c76e7eda13a97e5e738a7fe41ac5b1646bb493060431fec1a5ace6:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmY0MTI2MzVlOGM3NmU3ZWRhMTNhOTdlNWU3MzhhN2ZlNDFhYzViMTY0NmJiNDkzMDYwNDMxZmVjMWE1YWNlNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmY0MTI2MzVlOGM3NmU3ZWRhMTNhOTdlNWU3MzhhN2ZlNDFhYzViMTY0NmJiNDkzMDYwNDMxZmVjMWE1YWNlNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGQ3NTQzM2EzNzMyMGYxYTM1ODc3Yzc3MDQzNjM3MDM4MjI2ZmJhYzM0OTkxYjdmMWNmYjBiZmU4Y2U2MGRlMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjg2NGZlYzZlMTBjMTA4OTExNDFjOWIwM2U3OWU3MWU1ZTQzNGNkMDQyNzhhZTc5NTQ2Njc4ZDU5YTY4Y2RkYSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:06:50.152Z"
+  }
+}

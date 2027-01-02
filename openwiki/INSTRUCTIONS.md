@@ -17,6 +17,7 @@ Cada jogo tem uma pasta com o slug do título (`openwiki/<game-slug>/`), contend
 - `super-mario-world/` — em construção (ingestão do detonado PC do Paulo + validação canônica via Super Mario Wiki).
 
 - `sonic-the-hedgehog/` — Sonic the Hedgehog (1991, Mega Drive): zonas, atos, chefes, itens e a conta das Esmeraldas do Caos.
+- `mega-man-2/` — Mega Man 2 (1988, NES), recorte de quatro fases: quem perde para qual arma.
 
 ## Regras de conteúdo (obrigatórias)
 
@@ -29,3 +30,4 @@ Cada jogo tem uma pasta com o slug do título (`openwiki/<game-slug>/`), contend
 
 - **super-mario-world**: perfis `casual`, `completionist`, `speedrunner`; eventos `area_entered`, `level_started`, `level_completed`, `inventory_opened`, `boss_engaged`. **Avoid**: "quest", "batalha", "grafo tipado".
 - **sonic-the-hedgehog**: mesmos perfis; eventos `area_entered`, `level_started`, `level_completed`, `item_collected`, `boss_engaged`. Zona é `area`, ato é `level`, e o anel gigante é a saída `giant-ring`. **Avoid**: "mundo" para zona, "castelo", "inventário".
+- **mega-man-2**: sem ordem fixa de fases. A arma do jogador é o prêmio das fases vencidas; `weakness` liga o chefe à arma. **Avoid**: "próxima fase", citar chefes fora do recorte como se tivessem página.

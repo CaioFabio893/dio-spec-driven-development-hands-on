@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:72fe44ca5ad985d0add07648a59efeea0c3216e3159e980c925ca5123a8f1a73",
+  "claims": [
+    {
+      "id": "claim_74b0a6fcb7b34e508c677dc8d30739df",
+      "statement": "A fase do Wood Man dá a arma Leaf Shield.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L22-L22",
+          "version": "repo-lines-v1:sha256:d9e0e3328d2ab9bf7bfef9adb9e125da0327b16a2ba1dfb426bf1e91b0d62e8f:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDllMGUzMzI4ZDJhYjliZjdiZmVmOWFkYjllMTI1ZGEwMzI3YjE2YTJiYTFkZmI0MjZiZjFlOTFiMGQ2MmU4ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDllMGUzMzI4ZDJhYjliZjdiZmVmOWFkYjllMTI1ZGEwMzI3YjE2YTJiYTFkZmI0MjZiZjFlOTFiMGQ2MmU4ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2RlNzI5OGZhNjlmMzFkMjc5NTFmMjY2ZTJjMzNiODMwNGVkNDI5NTJkOTE4MjhjMTg5NmExNjc1OWQ3ZmViNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTkxYWY2Nzc3MmI1NDRmNWY3ZDk5YWMxM2RkNmY4NjE3MTQ3MThmNmNhNmFmMjJhZGUzM2IwODk2OWM4MWIxNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_20c931fef1a848098d3bf7b698f0e624",
+      "statement": "Vencer um Robot Master dá a arma especial dele.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L12-L12",
+          "version": "repo-lines-v1:sha256:91bc83dc7dcba3d88595b5bdac3a7b74f4b81cb0172cb26f3c0f219a368ca4d9:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTFiYzgzZGM3ZGNiYTNkODg1OTViNWJkYWMzYTdiNzRmNGI4MWNiMDE3MmNiMjZmM2MwZjIxOWEzNjhjYTRkOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTFiYzgzZGM3ZGNiYTNkODg1OTViNWJkYWMzYTdiNzRmNGI4MWNiMDE3MmNiMjZmM2MwZjIxOWEzNjhjYTRkOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzVkOTY5YjZkOTc0NDZiZGNkYTI0OWY5ZDgwZjJkYjU1MWVlODhhNDYwYTdjMjQ1NTY4MmE4NmU4YWExN2RmNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGU4MTY5MDQ3Y2U3NDIzMmNmY2Q0MDc1NGI2OTJmZTBkOTliZTdkMDA3MDE5MjY2ZmU0M2UwZDQzYjFhYTg2OSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:06:50.152Z"
+  }
+}

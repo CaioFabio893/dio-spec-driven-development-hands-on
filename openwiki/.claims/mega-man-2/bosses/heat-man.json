@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:358124ee8c08b901f5af8d6428a427c8d25062b2aeecb25587cc710911a4a2e8",
+  "claims": [
+    {
+      "id": "claim_86504aab8e1e41a795711429dd8b04a8",
+      "statement": "A fraqueza do Heat Man: Bubble Lead.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L21-L21",
+          "version": "repo-lines-v1:sha256:2f412635e8c76e7eda13a97e5e738a7fe41ac5b1646bb493060431fec1a5ace6:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmY0MTI2MzVlOGM3NmU3ZWRhMTNhOTdlNWU3MzhhN2ZlNDFhYzViMTY0NmJiNDkzMDYwNDMxZmVjMWE1YWNlNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmY0MTI2MzVlOGM3NmU3ZWRhMTNhOTdlNWU3MzhhN2ZlNDFhYzViMTY0NmJiNDkzMDYwNDMxZmVjMWE1YWNlNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGQ3NTQzM2EzNzMyMGYxYTM1ODc3Yzc3MDQzNjM3MDM4MjI2ZmJhYzM0OTkxYjdmMWNmYjBiZmU4Y2U2MGRlMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjg2NGZlYzZlMTBjMTA4OTExNDFjOWIwM2U3OWU3MWU1ZTQzNGNkMDQyNzhhZTc5NTQ2Njc4ZDU5YTY4Y2RkYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_633faad918f84818a57e22415696ad43",
+      "statement": "Estratégia contra Heat Man: espere as chamas apagarem, porque em fogo ele é imune à Bubble Lead.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L28-L28",
+          "version": "repo-lines-v1:sha256:b4f82141bab097e970372cf10b6eefab37d71288b230e517ba73be1e355e25fa:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjRmODIxNDFiYWIwOTdlOTcwMzcyY2YxMGI2ZWVmYWIzN2Q3MTI4OGIyMzBlNTE3YmE3M2JlMWUzNTVlMjVmYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjRmODIxNDFiYWIwOTdlOTcwMzcyY2YxMGI2ZWVmYWIzN2Q3MTI4OGIyMzBlNTE3YmE3M2JlMWUzNTVlMjVmYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmE1MjUzZDNkZjIyMmFlZTMwN2UwMGE1YTFlNjdhZjhlNTIzN2NmMDMyMGRiNmRiNjA4OWZkYmZhN2VmMTYxYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTcwODIzY2MxOGQ5MTU3YjFiZDIyNWI1NmQ5ODY4NTlkNTQ3MTk1MmFkZmRkMTk2NTNkOWM4OTJhNGY5MDZkOCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:06:50.152Z"
+  }
+}

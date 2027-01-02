@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:fd887b01db4481257843885b61dcf74094649fe1f637fb6a3848ec9d51d4ce3f",
+  "claims": [
+    {
+      "id": "claim_b9c559a0309f489abdd0baa3fe99c27c",
+      "statement": "A fraqueza do Metal Man: Quick Boomerang, fora do recorte.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L19-L19",
+          "version": "repo-lines-v1:sha256:228273e09ef2b9030b56f9de58b96b4c62f6905a14b5f29e90235bdc5afb3792:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjI4MjczZTA5ZWYyYjkwMzBiNTZmOWRlNThiOTZiNGM2MmY2OTA1YTE0YjVmMjllOTAyMzViZGM1YWZiMzc5MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjI4MjczZTA5ZWYyYjkwMzBiNTZmOWRlNThiOTZiNGM2MmY2OTA1YTE0YjVmMjllOTAyMzViZGM1YWZiMzc5MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTYxMDM2ZDdhYzI0ODhlNWY4N2RkNTI2ZDI2ODJiOWY4MTNhMmQyNmIyMjRkNmY0ZjM5MWQ1NTIzNWI3NDczZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmQwMDA3ZWVjZGQzNzc0MDdhNjFkOGU3Y2E5NTEyMTc5NmViMmJhMjVlYTI1NGNjNzU1NGQ2M2I0NDUzMGUzMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_ba62041e01754230a285bf42148fdeb1",
+      "statement": "Estratégia contra Metal Man: ele pula para o outro lado quando você chega perto; desvie da lâmina lançada no alto do pulo.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/mega-man-wiki-mm2-recorte.md#L26-L26",
+          "version": "repo-lines-v1:sha256:4e16e6b386033b0250ee149fedb9a339b963033f2b131dea4e02352a4c70594e:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGUxNmU2YjM4NjAzM2IwMjUwZWUxNDlmZWRiOWEzMzliOTYzMDMzZjJiMTMxZGVhNGUwMjM1MmE0YzcwNTk0ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGUxNmU2YjM4NjAzM2IwMjUwZWUxNDlmZWRiOWEzMzliOTYzMDMzZjJiMTMxZGVhNGUwMjM1MmE0YzcwNTk0ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTkxYWY2Nzc3MmI1NDRmNWY3ZDk5YWMxM2RkNmY4NjE3MTQ3MThmNmNhNmFmMjJhZGUzM2IwODk2OWM4MWIxNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjg2NzExN2IwNTUwNTJmYjJkZTUxZTlmY2IzNmJmYjg2M2Y3OTM4ZTBlOGYwNWFmMTZlNTRjNWE1YjFiNTNmNSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:06:50.152Z"
+  }
+}
