@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:ccb2fd46ed8f2f0ccf5becee01c4b7874c2c048a3cd0c7c9d5de817e48da53ab",
+  "claims": [
+    {
+      "id": "claim_0ec42c524e4e4c0c87d632d37428d51b",
+      "statement": "Shield: absorve um golpe sem perder anéis nem vida.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-itens-e-perigos.md#L17-L17",
+          "version": "repo-lines-v1:sha256:dd41b523904490911d4ae3b71553c070b32f5d7e135964d33d256bf4d952a737:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGQ0MWI1MjM5MDQ0OTA5MTFkNGFlM2I3MTU1M2MwNzBiMzJmNWQ3ZTEzNTk2NGQzM2QyNTZiZjRkOTUyYTczNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGQ0MWI1MjM5MDQ0OTA5MTFkNGFlM2I3MTU1M2MwNzBiMzJmNWQ3ZTEzNTk2NGQzM2QyNTZiZjRkOTUyYTczNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGVlODMzNmU3OTkxMmE1MDdlMjI3ZGU0YmY4ZGY5NDk0MTI1MWYxMjViNWE1YzJjOGEzOTdhZDkyN2MzNGJmYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGI4MmM1ZGJmZjM2MmNjMTE5MmI5YjRjY2RhNzIwMTMzMWYwMjE2NWVlOTViZjdiNzRmNjc3ZWFiN2ExOTEyNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_c6cfdb9bdc4c4546912b2726a1e8dc51",
+      "statement": "Esmagamento, afogamento e queda custam uma vida com ou sem proteção de anéis.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-itens-e-perigos.md#L11-L11",
+          "version": "repo-lines-v1:sha256:0369a218adce49f3da6df702c4d0709bd4a9081961939f99902b955f0b660eb0:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDM2OWEyMThhZGNlNDlmM2RhNmRmNzAyYzRkMDcwOWJkNGE5MDgxOTYxOTM5Zjk5OTAyYjk1NWYwYjY2MGViMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDM2OWEyMThhZGNlNDlmM2RhNmRmNzAyYzRkMDcwOWJkNGE5MDgxOTYxOTM5Zjk5OTAyYjk1NWYwYjY2MGViMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjgzMGEzYjUzZDFkNGU2YTU4ZGNmNjgyOGZjOTIxNjI5OGQyMDAzMDk0MWU4Y2VlMDRkN2JjM2UzMjViNDlmOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2FmNjlkNDY1YTFmMDE0NTUyZjBkNzFlNmExOTg1ZWE0ZjFhOTJlZWY0YTZlYWEwMTNkZWRhNGJjZjNiN2VlZCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

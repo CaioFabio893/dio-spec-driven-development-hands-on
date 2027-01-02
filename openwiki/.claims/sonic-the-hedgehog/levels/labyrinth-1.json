@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:13779732d8acc1c0e21c80d8cf6fd324046de54a950db5843f09c4b8aec9e7db",
+  "claims": [
+    {
+      "id": "claim_7739ccc5d5844d73b34d475abe1b5172",
+      "statement": "Os atos são jogados em ordem.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L11-L11",
+          "version": "repo-lines-v1:sha256:4e2e4f96b12b27cf2b0f10ca811ed118fe8b7c7c556ddcef59041254910e0ebc:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGUyZTRmOTZiMTJiMjdjZjJiMGYxMGNhODExZWQxMThmZThiN2M3YzU1NmRkY2VmNTkwNDEyNTQ5MTBlMGViYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGUyZTRmOTZiMTJiMjdjZjJiMGYxMGNhODExZWQxMThmZThiN2M3YzU1NmRkY2VmNTkwNDEyNTQ5MTBlMGViYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTQ1ZDk4ZmNlNjA2MmQzMmJkMWQ5Mjc3MTcxYzViNDQ3ODVlNTFjYWQ0Yzc5ZjljNjUwYmRkYWIxN2QxMTJkMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOThhMzA0ZDkzMWFkN2EzZDVmNWYxNjM5NjI3MmQyZmIzZjc3YjVkZWY3YzNhZjZhMTUyMjNkZTg4ZTM1ZGJjMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_eb676ad9c0f34f3db31aed1077775cc1",
+      "statement": "Um Shield fica no canto direito, logo depois de uma bola de ferro giratória. Uma plataforma antes do segundo trecho de água permite passar boa parte do ato por cima.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L43-L43",
+          "version": "repo-lines-v1:sha256:973be5307ff08aaac007288576933679eb7fe0f04fb045951d6cbcf7e1bcd1f9:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTczYmU1MzA3ZmYwOGFhYWMwMDcyODg1NzY5MzM2NzllYjdmZTBmMDRmYjA0NTk1MWQ2Y2JjZjdlMWJjZDFmOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTczYmU1MzA3ZmYwOGFhYWMwMDcyODg1NzY5MzM2NzllYjdmZTBmMDRmYjA0NTk1MWQ2Y2JjZjdlMWJjZDFmOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDRhNDRkYmViYjkyNWQ4ZTkxODAwODc3ODk5MWM5ZGVmOTdiMzJlYTBjNGFkZDk4MjlhNDVkNGYzMDNiYTI2NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTU0ZGFiYzUzNDRkZjZjOGNmODIxMzdkZGYzMDU3NGNkNTEyYzM4NGE0M2RjY2IwNGE0ZWQxNTI0ZWI4ZjQzYyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b4f14d7396544281a70b23f6cd96f913",
+      "statement": "O anel gigante aparece no fim dos atos 1 e 2 das cinco primeiras zonas, com 50 anéis ou mais.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L29-L29",
+          "version": "repo-lines-v1:sha256:957cde31656ad991e1a9f1fac791364ab7c89393b7d4af7e1b822d3e3d5222bd:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU3Y2RlMzE2NTZhZDk5MWUxYTlmMWZhYzc5MTM2NGFiN2M4OTM5M2I3ZDRhZjdlMWI4MjJkM2UzZDUyMjJiZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU3Y2RlMzE2NTZhZDk5MWUxYTlmMWZhYzc5MTM2NGFiN2M4OTM5M2I3ZDRhZjdlMWI4MjJkM2UzZDUyMjJiZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTU5OGRiYTMyZDA1ODViNDMwNDljOWMxYzE0NDE0NTJlNWEyNmIwOTUwZmQyODEwMTA4OWE3MTc1NjFhNTU3OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzY4NzNmOTU1OTg4MjAyNDZhOTU4YTAyZjMwNTA1ZDBlZjExNDM3MTQ3ZWY3MzYzNDkyNDlmYzE3Y2E1NWFlYiJ9"
+        },
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L30-L30",
+          "version": "repo-lines-v1:sha256:b929b72069b072be66e02b5fd29c10e19233e5b416fd51b8997714ad745a2875:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjkyOWI3MjA2OWIwNzJiZTY2ZTAyYjVmZDI5YzEwZTE5MjMzZTViNDE2ZmQ1MWI4OTk3NzE0YWQ3NDVhMjg3NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjkyOWI3MjA2OWIwNzJiZTY2ZTAyYjVmZDI5YzEwZTE5MjMzZTViNDE2ZmQ1MWI4OTk3NzE0YWQ3NDVhMjg3NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTY1ZWI2Y2Y2YjBlYzc3YWRmM2RjZjhlMDNhZjllZTc2Mjc3ZjJmY2NhMjdkYzllZWQzOThiMjllYmU2MjUyZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTA1Mzc2ZTQwOWMyY2EzMmZjNzQ2MGE5NjZhMjUwZjhhOTU5MTA4ZDE5YTNkYzAwODhjZmNmM2NkZDg2N2MxZiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

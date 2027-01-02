@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:23601be27d7c279ad411506d012a1fe1ec412c98822a64b88372aded9c34259a",
+  "claims": [
+    {
+      "id": "claim_eca319fb61324b71890a01d7b94d5ed6",
+      "statement": "Os atos são jogados em ordem.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L11-L11",
+          "version": "repo-lines-v1:sha256:4e2e4f96b12b27cf2b0f10ca811ed118fe8b7c7c556ddcef59041254910e0ebc:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGUyZTRmOTZiMTJiMjdjZjJiMGYxMGNhODExZWQxMThmZThiN2M3YzU1NmRkY2VmNTkwNDEyNTQ5MTBlMGViYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGUyZTRmOTZiMTJiMjdjZjJiMGYxMGNhODExZWQxMThmZThiN2M3YzU1NmRkY2VmNTkwNDEyNTQ5MTBlMGViYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTQ1ZDk4ZmNlNjA2MmQzMmJkMWQ5Mjc3MTcxYzViNDQ3ODVlNTFjYWQ0Yzc5ZjljNjUwYmRkYWIxN2QxMTJkMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOThhMzA0ZDkzMWFkN2EzZDVmNWYxNjM5NjI3MmQyZmIzZjc3YjVkZWY3YzNhZjZhMTUyMjNkZTg4ZTM1ZGJjMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_538740c0ef5c4b86836fe71289ec7f36",
+      "statement": "No fim, Eggman abre o chão e Sonic cai nas ruínas alagadas do Ato 3.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L45-L45",
+          "version": "repo-lines-v1:sha256:21c7ffaf602616ea2c9c16247f957dbdd443a0a0431fcac53ee57e4af5440939:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjFjN2ZmYWY2MDI2MTZlYTJjOWMxNjI0N2Y5NTdkYmRkNDQzYTBhMDQzMWZjYWM1M2VlNTdlNGFmNTQ0MDkzOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjFjN2ZmYWY2MDI2MTZlYTJjOWMxNjI0N2Y5NTdkYmRkNDQzYTBhMDQzMWZjYWM1M2VlNTdlNGFmNTQ0MDkzOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjMxYTIxZjg3MzYwMDE3MjQyMjA1ZmVmNzQ4NzY5ODQyZjdkNGViNzYxYzBhMmZjNDdkMzdhY2JlZGU2ZjJhOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTU0NDIyMzgwMGZiZmJiYmNjZjgxNWVkNWQ4OWRlNDc0MjlkZjViZDU1MjdkYWMxYmNiOTEyYWYwNzFhMzEwMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_291fb78d8ff048a6bb51bebba0a3c3a1",
+      "statement": "A Scrap Brain Zone não dá acesso à fase especial.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L31-L31",
+          "version": "repo-lines-v1:sha256:5557f9e6bfde93327ae36ba7ed29a586c83b44dc7565f31508fd397f5e8ead80:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTU1N2Y5ZTZiZmRlOTMzMjdhZTM2YmE3ZWQyOWE1ODZjODNiNDRkYzc1NjVmMzE1MDhmZDM5N2Y1ZThlYWQ4MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTU1N2Y5ZTZiZmRlOTMzMjdhZTM2YmE3ZWQyOWE1ODZjODNiNDRkYzc1NjVmMzE1MDhmZDM5N2Y1ZThlYWQ4MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2M4Y2M4Y2UzZTc1ZDI4OTEwODI0OTIyMmNkMjkwMTYwOTUxMTNiMmVhNTQ3YWVhYzA2ODE4YjdiNzllYzViZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTVmM2RlZjRkMDRjNWEzMDc2NTBiN2VjMTg3MWM4NWFjZGYxNWRkODQ0N2Q3ZmQyMTIxODUzNmYzN2IxM2UzZCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

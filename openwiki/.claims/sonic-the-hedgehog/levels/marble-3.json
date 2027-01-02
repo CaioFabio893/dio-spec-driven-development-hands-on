@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:63140b9736344c3d37dc9592da28d04729f8803045f3f1038781fa50fbcaa0f9",
+  "claims": [
+    {
+      "id": "claim_02ffbf335ccf40f0827ab6ec003bb7f2",
+      "statement": "Os atos são jogados em ordem.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L11-L11",
+          "version": "repo-lines-v1:sha256:4e2e4f96b12b27cf2b0f10ca811ed118fe8b7c7c556ddcef59041254910e0ebc:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGUyZTRmOTZiMTJiMjdjZjJiMGYxMGNhODExZWQxMThmZThiN2M3YzU1NmRkY2VmNTkwNDEyNTQ5MTBlMGViYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGUyZTRmOTZiMTJiMjdjZjJiMGYxMGNhODExZWQxMThmZThiN2M3YzU1NmRkY2VmNTkwNDEyNTQ5MTBlMGViYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTQ1ZDk4ZmNlNjA2MmQzMmJkMWQ5Mjc3MTcxYzViNDQ3ODVlNTFjYWQ0Yzc5ZjljNjUwYmRkYWIxN2QxMTJkMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOThhMzA0ZDkzMWFkN2EzZDVmNWYxNjM5NjI3MmQyZmIzZjc3YjVkZWY3YzNhZjZhMTUyMjNkZTg4ZTM1ZGJjMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_faa232926efb43129e01e334cfd03519",
+      "statement": "Marble Zone Ato 3 termina com o chefe Egg Scorcher.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L20-L20",
+          "version": "repo-lines-v1:sha256:41ea6a26ea8aef987855343bbd2ec1ec42d0011a88b2900636fc6843bb00ea6b:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDFlYTZhMjZlYThhZWY5ODc4NTUzNDNiYmQyZWMxZWM0MmQwMDExYTg4YjI5MDA2MzZmYzY4NDNiYjAwZWE2YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDFlYTZhMjZlYThhZWY5ODc4NTUzNDNiYmQyZWMxZWM0MmQwMDExYTg4YjI5MDA2MzZmYzY4NDNiYjAwZWE2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDlhOWRkM2YyMDUwNjQwMWE2ZjlmZWFkNGI5NzhkNGVlZGNlZTA5MzM1NWQ3MTZhMDgzOWVjMjU3ZWY1NmE2MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzI2NDk0NmQwMGI0ODIzYzJlNzg0ZDQ1YzVlNGExNjQxYmJkYTI4ZjgyZDRjZTU3Yzk1MjFhMjBmN2ZhOWVmYSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

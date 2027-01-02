@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:3fc3a3b6e16bb523a30696600b0870ba228c2c04b0fad4430cb1717025782294",
+  "claims": [
+    {
+      "id": "claim_228a8f75f39a44718860309b0634ed5a",
+      "statement": "Star Light Zone é a zona de ordem 5 do jogo.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L23-L23",
+          "version": "repo-lines-v1:sha256:f3c79cb40f04293873cf4e44803a0551cc416c17bf02e636e3779d4f15872e5b:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjNjNzljYjQwZjA0MjkzODczY2Y0ZTQ0ODAzYTA1NTFjYzQxNmMxN2JmMDJlNjM2ZTM3NzlkNGYxNTg3MmU1YiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjNjNzljYjQwZjA0MjkzODczY2Y0ZTQ0ODAzYTA1NTFjYzQxNmMxN2JmMDJlNjM2ZTM3NzlkNGYxNTg3MmU1YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjQ3ZDA3N2Q1MjJmOTYzNDAzMjNjNjhjYzhlNTE4MGU1ODdkNmIzMmE1ZWY1MjA1YzFkYjljZGZlNWFmYTNhOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiY2I3NTk5ZDNmNzdjOGUxOWIxYmVhMWZmNGJhNjFjYzBmYTVlYjNlMjEyYTJmZmRkZTcwNTc1ZmQ3NjA2MTEzNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_a9b3bea4da284a7ab1d9765e94c693e0",
+      "statement": "O perigo principal da Star Light Zone: inimigos-bomba no caminho e ventiladores que empurram para trás.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-itens-e-perigos.md#L27-L27",
+          "version": "repo-lines-v1:sha256:ef34a7879b4b5ddb91b8f4fd23fd3510e40e9694bc3401a862a1e52bf5ad7ef8:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWYzNGE3ODc5YjRiNWRkYjkxYjhmNGZkMjNmZDM1MTBlNDBlOTY5NGJjMzQwMWE4NjJhMWU1MmJmNWFkN2VmOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWYzNGE3ODc5YjRiNWRkYjkxYjhmNGZkMjNmZDM1MTBlNDBlOTY5NGJjMzQwMWE4NjJhMWU1MmJmNWFkN2VmOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTFkN2UxZjY0OGRjMGY1ZDk1ZGY1ZDI3ZGRmZjI0NDk4MzkzOTc1Y2UxYjViZmQ2MGQ3Y2RjNzk4NmJkMmI0YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2YwYzUwYWYyZmM3ZjU3M2VjZGQzZDc5N2M2M2RkZGY2ZTVjZmY2YTc2YjVkNDFlNGI1MDQzMTk3MmJkMzQ2YiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f16fe5893e8b499dab7a5bc87458cbd0",
+      "statement": "A Star Light Zone é a última zona com anel gigante.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L32-L32",
+          "version": "repo-lines-v1:sha256:a598b3285f193ae9befeb38b056202cef461f77083985d421e13261444fabd11:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTU5OGIzMjg1ZjE5M2FlOWJlZmViMzhiMDU2MjAyY2VmNDYxZjc3MDgzOTg1ZDQyMWUxMzI2MTQ0NGZhYmQxMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTU5OGIzMjg1ZjE5M2FlOWJlZmViMzhiMDU2MjAyY2VmNDYxZjc3MDgzOTg1ZDQyMWUxMzI2MTQ0NGZhYmQxMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTAxZGVjZmMyYjRiODkyY2M0OTM1Y2EyY2MyZDAwNmU2YzBjYjI3YTMyNWViMmNlMjE3YmY3YmM1MzNmNDNhMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGFiYjJjNDU2MmRlM2M4ZjkzMWJjYTAxNWY1NWY3MDhkMjVlMjg4MzJhNWYzZTg1OGE3YjY1NjVkMmZhNjg0OCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

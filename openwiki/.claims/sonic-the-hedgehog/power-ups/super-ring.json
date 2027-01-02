@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:96281d05e8648d7c9cc247a6fa38ef8bf2c7e045b9caa30767b7ab120720300a",
+  "claims": [
+    {
+      "id": "claim_2e4ad88feb7444e3b2c60d1b8ff03cbc",
+      "statement": "Super Ring: dá anéis extras.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-itens-e-perigos.md#L20-L20",
+          "version": "repo-lines-v1:sha256:a7e4cc4e69bb487c3eb68870cd8000a6a936fa1dc4c78884b4ef72def5a3f6d3:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTdlNGNjNGU2OWJiNDg3YzNlYjY4ODcwY2Q4MDAwYTZhOTM2ZmExZGM0Yzc4ODg0YjRlZjcyZGVmNWEzZjZkMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTdlNGNjNGU2OWJiNDg3YzNlYjY4ODcwY2Q4MDAwYTZhOTM2ZmExZGM0Yzc4ODg0YjRlZjcyZGVmNWEzZjZkMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWMyZmY5ZTI2MGJlZThmZjUwYWU0MTkzY2IyY2RmNGY0ZDFiYjNkNmExODgxNjg1ZTFmMWEwZWQ1NmFjMjA5YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2ZlYzU2OTMxYWU1NmMwOWExZmE5NWRmYzMwOGE0MDA4Y2M0YWU3NGM2MzBmYjkxZTYxZjIyNzlkN2Y4ZmFhOSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

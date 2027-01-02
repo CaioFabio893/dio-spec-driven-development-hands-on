@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:cc9ce56684a38c82323892f7f8c7a45e8fa21c6ea973bd9fe8df5730628c7362",
+  "claims": [
+    {
+      "id": "claim_bb4e58ffd07b42fe996cb04d0c6dd88c",
+      "statement": "Estratégia contra Egg Scorcher: troque de plataforma quando o fogo cair na sua e ataque quando o chefe descer ao cruzar o centro.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L51-L51",
+          "version": "repo-lines-v1:sha256:338f8c4903a86d34babd4e61cc1adc9fde268f264bcfe019648ee570ae4e4552:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzM4ZjhjNDkwM2E4NmQzNGJhYmQ0ZTYxY2MxYWRjOWZkZTI2OGYyNjRiY2ZlMDE5NjQ4ZWU1NzBhZTRlNDU1MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzM4ZjhjNDkwM2E4NmQzNGJhYmQ0ZTYxY2MxYWRjOWZkZTI2OGYyNjRiY2ZlMDE5NjQ4ZWU1NzBhZTRlNDU1MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDRmY2RlYjYzODA2ZmIyOTdhMjEyZGNmYjU5ZjA5MTViY2MzOWFiZDhjM2EzNWI1ZmYzNWRhOTEyN2JmMGM2YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmJiYjU4MTYxNTA3MDBmZjc1MzRmYjBiNGQ1ZDJmNjU3ZTA4ZWUyYTg1Yzg2ZmU0ZGUxYWY5MmZjNTFjMTEwOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_fbbca12798da4a2ba00660f86d1a50ed",
+      "statement": "Os chefes caem com oito acertos, menos o da Labyrinth Zone.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L13-L13",
+          "version": "repo-lines-v1:sha256:cdf47504bebffcc33d4b25a0da1bc137bc009c680ed12c0446fdd09761c27fe0:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2RmNDc1MDRiZWJmZmNjMzNkNGIyNWEwZGExYmMxMzdiYzAwOWM2ODBlZDEyYzA0NDZmZGQwOTc2MWMyN2ZlMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2RmNDc1MDRiZWJmZmNjMzNkNGIyNWEwZGExYmMxMzdiYzAwOWM2ODBlZDEyYzA0NDZmZGQwOTc2MWMyN2ZlMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjcwMzI4ZmM0NjQwMzVhM2UyM2M3NjAwMzhlZDliMGY5YzJkYjExZDM3ODNiZDYwNzE4MTFlY2NkNjU1Y2Y0MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjA2YzYzODljMjVjNGZjNzVjNzMzYjA0MzI3YjRlYmY1MTk5OTNmOTllYTczZDIwZGRkMjNkYzdmNzhjZWI3MiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

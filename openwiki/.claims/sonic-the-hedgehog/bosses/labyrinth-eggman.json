@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:9d92d20b82967954baeae9339df988846a9acaa8fe0f30d8962353d213d4a3c0",
+  "claims": [
+    {
+      "id": "claim_c25638a075e04b559b1d775fffc7ca99",
+      "statement": "Estratégia contra Eggman da Labyrinth Zone: não tente acertá-lo: suba até o topo do corredor antes da água, desviando das armadilhas.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L53-L53",
+          "version": "repo-lines-v1:sha256:a567ac4fbb60795573fbb0b4b046577f328ca3f7b5ab76449049549ea2d6dea2:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTU2N2FjNGZiYjYwNzk1NTczZmJiMGI0YjA0NjU3N2YzMjhjYTNmN2I1YWI3NjQ0OTA0OTU0OWVhMmQ2ZGVhMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTU2N2FjNGZiYjYwNzk1NTczZmJiMGI0YjA0NjU3N2YzMjhjYTNmN2I1YWI3NjQ0OTA0OTU0OWVhMmQ2ZGVhMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzQyZWFkMmJhMWE1ZmY2MGJmNjU1MDM3MWI0ZTM1NWU4ZWE5YmE2YjQ3NjNiOTAyODFkMWMyY2I3NWMyZTRiMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWM3YTcyMzZmOGUwZjVjNzY5MWNlNjI3ZDY0YzI1OTlkY2UwNWEwNDQxZjQ2NmMxZGM3MjgwMTRkNzkxY2UyMiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_562426320dff4efc96b49ae43a4847b2",
+      "statement": "Os chefes caem com oito acertos, menos o da Labyrinth Zone.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L13-L13",
+          "version": "repo-lines-v1:sha256:cdf47504bebffcc33d4b25a0da1bc137bc009c680ed12c0446fdd09761c27fe0:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2RmNDc1MDRiZWJmZmNjMzNkNGIyNWEwZGExYmMxMzdiYzAwOWM2ODBlZDEyYzA0NDZmZGQwOTc2MWMyN2ZlMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2RmNDc1MDRiZWJmZmNjMzNkNGIyNWEwZGExYmMxMzdiYzAwOWM2ODBlZDEyYzA0NDZmZGQwOTc2MWMyN2ZlMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjcwMzI4ZmM0NjQwMzVhM2UyM2M3NjAwMzhlZDliMGY5YzJkYjExZDM3ODNiZDYwNzE4MTFlY2NkNjU1Y2Y0MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjA2YzYzODljMjVjNGZjNzVjNzMzYjA0MzI3YjRlYmY1MTk5OTNmOTllYTczZDIwZGRkMjNkYzdmNzhjZWI3MiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

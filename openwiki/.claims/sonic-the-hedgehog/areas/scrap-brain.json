@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:d5f6bde8b6e8bb11a7736d2d0a468a0e01d2693c2a8dcfe0ef0ea5b4b797b90a",
+  "claims": [
+    {
+      "id": "claim_1590d1b1fd4c475ab237c2e635956fd3",
+      "statement": "Scrap Brain Zone é a zona de ordem 6 do jogo.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L24-L24",
+          "version": "repo-lines-v1:sha256:13d25803492835342e768b4f6bb3e4909e9a4438cae6fd31c21671d8032270a9:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTNkMjU4MDM0OTI4MzUzNDJlNzY4YjRmNmJiM2U0OTA5ZTlhNDQzOGNhZTZmZDMxYzIxNjcxZDgwMzIyNzBhOSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTNkMjU4MDM0OTI4MzUzNDJlNzY4YjRmNmJiM2U0OTA5ZTlhNDQzOGNhZTZmZDMxYzIxNjcxZDgwMzIyNzBhOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzI2NDk0NmQwMGI0ODIzYzJlNzg0ZDQ1YzVlNGExNjQxYmJkYTI4ZjgyZDRjZTU3Yzk1MjFhMjBmN2ZhOWVmYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzI1ODhhOTYxOTI5NTE3MmIyODQ2YzlhYjg4OGZlZDA0YjE4NzU5ZWQ2NWExNmY5NmIxNWQ0NWY0YzI2ZWQyNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b330dd34eda640d083b8ec980280c748",
+      "statement": "O perigo principal da Scrap Brain Zone: lança-chamas, choques elétricos, serras e prensas.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-itens-e-perigos.md#L28-L28",
+          "version": "repo-lines-v1:sha256:35320d75f7b22e950e79488ad96859842bf4560fec7bbe42323e307b1f43019f:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzUzMjBkNzVmN2IyMmU5NTBlNzk0ODhhZDk2ODU5ODQyYmY0NTYwZmVjN2JiZTQyMzIzZTMwN2IxZjQzMDE5ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzUzMjBkNzVmN2IyMmU5NTBlNzk0ODhhZDk2ODU5ODQyYmY0NTYwZmVjN2JiZTQyMzIzZTMwN2IxZjQzMDE5ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2Q1ZWRlOWFjYjIzNjA4ZDFjMDk0YWQxMWQwMDVlNzA5MzBiOGQ3MDdmMWIyOWI5MjdkZTg5NWUxMGUxNDQxMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDNjOTY0OTIzZTIxMDc1MGYxMzJjMmRjZTRiMDVjOTdmMDgwYjU1ZDc3MjgyNzFjNmRiZDQzMjhkOTZmMzVkOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_57abee280c0447f3a224964fcef2c5f6",
+      "statement": "A Scrap Brain Zone não dá acesso à fase especial.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L31-L31",
+          "version": "repo-lines-v1:sha256:5557f9e6bfde93327ae36ba7ed29a586c83b44dc7565f31508fd397f5e8ead80:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTU1N2Y5ZTZiZmRlOTMzMjdhZTM2YmE3ZWQyOWE1ODZjODNiNDRkYzc1NjVmMzE1MDhmZDM5N2Y1ZThlYWQ4MCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTU1N2Y5ZTZiZmRlOTMzMjdhZTM2YmE3ZWQyOWE1ODZjODNiNDRkYzc1NjVmMzE1MDhmZDM5N2Y1ZThlYWQ4MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2M4Y2M4Y2UzZTc1ZDI4OTEwODI0OTIyMmNkMjkwMTYwOTUxMTNiMmVhNTQ3YWVhYzA2ODE4YjdiNzllYzViZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTVmM2RlZjRkMDRjNWEzMDc2NTBiN2VjMTg3MWM4NWFjZGYxNWRkODQ0N2Q3ZmQyMTIxODUzNmYzN2IxM2UzZCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

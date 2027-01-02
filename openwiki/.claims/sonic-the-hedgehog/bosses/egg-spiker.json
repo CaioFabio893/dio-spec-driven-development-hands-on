@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:1ef3f1ae12c34de97ceff92bdfe0b86dccc66dd9f15160f0b0e52d1dcba494d2",
+  "claims": [
+    {
+      "id": "claim_576822e914724c36bf34ed658587bf3b",
+      "statement": "Estratégia contra Egg Spiker: use as gangorras para devolver as bombas ou para subir até ele.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L54-L54",
+          "version": "repo-lines-v1:sha256:c1c98290829eab4bbff3859bd1ba5de88d7d5c914e458cdbb0de64052ef0f61c:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzFjOTgyOTA4MjllYWI0YmJmZjM4NTliZDFiYTVkZTg4ZDdkNWM5MTRlNDU4Y2RiYjBkZTY0MDUyZWYwZjYxYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYzFjOTgyOTA4MjllYWI0YmJmZjM4NTliZDFiYTVkZTg4ZDdkNWM5MTRlNDU4Y2RiYjBkZTY0MDUyZWYwZjYxYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTU3YzRlOGEyNjlmMmQzYzU3NWZlYTczNmZjYmJmZjA3MTE0MzNhMTllNmIwYzc3OTcxMjNiZWQ3ZGEwODM1NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjEsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2VkNTdkMzkyMTc5NjExMWQ5MGE5OWU4YWM2NjNiYTIyOWY4ZTY5OTBjMDNhNWQ3MGRhOThhNjgzODMwMWZmNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_10944f58ac8641d2a9ef48a4a2aa1425",
+      "statement": "Os chefes caem com oito acertos, menos o da Labyrinth Zone.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L13-L13",
+          "version": "repo-lines-v1:sha256:cdf47504bebffcc33d4b25a0da1bc137bc009c680ed12c0446fdd09761c27fe0:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2RmNDc1MDRiZWJmZmNjMzNkNGIyNWEwZGExYmMxMzdiYzAwOWM2ODBlZDEyYzA0NDZmZGQwOTc2MWMyN2ZlMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2RmNDc1MDRiZWJmZmNjMzNkNGIyNWEwZGExYmMxMzdiYzAwOWM2ODBlZDEyYzA0NDZmZGQwOTc2MWMyN2ZlMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjcwMzI4ZmM0NjQwMzVhM2UyM2M3NjAwMzhlZDliMGY5YzJkYjExZDM3ODNiZDYwNzE4MTFlY2NkNjU1Y2Y0MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjA2YzYzODljMjVjNGZjNzVjNzMzYjA0MzI3YjRlYmY1MTk5OTNmOTllYTczZDIwZGRkMjNkYzdmNzhjZWI3MiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

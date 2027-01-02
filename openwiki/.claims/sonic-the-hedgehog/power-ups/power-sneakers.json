@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:8b3e6a2e39658d55ccaeaa99478b3cab290ed506e5cb0773a64156ea8b9ff6c0",
+  "claims": [
+    {
+      "id": "claim_e7bfbfbf33af4019bd6030d3769ce48c",
+      "statement": "Power Sneakers: aumentam a velocidade por um tempo.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-itens-e-perigos.md#L18-L18",
+          "version": "repo-lines-v1:sha256:634f3c31963b732ef4ee437d3297e74ba29d7ca516232e652b0d0aa7676744a1:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjM0ZjNjMzE5NjNiNzMyZWY0ZWU0MzdkMzI5N2U3NGJhMjlkN2NhNTE2MjMyZTY1MmIwZDBhYTc2NzY3NDRhMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjM0ZjNjMzE5NjNiNzMyZWY0ZWU0MzdkMzI5N2U3NGJhMjlkN2NhNTE2MjMyZTY1MmIwZDBhYTc2NzY3NDRhMSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGVkYjVmZjI0OTQ3MWJjNmY3ODQ4ZTI1MTJmNGYxMWNlYWYxZTVjOTU3M2QyOTUwYWRjZGNkNDcxMTRkZWYyNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzI0OTI0NzEyYzRlYzU3YzliMDg5ZDY4NTgxMzVmMDUyNzE0MWVjYzEyMThiZDcyMGE5ZjRhNmE1OTQ5MzZiMiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

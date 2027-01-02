@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:77824da46265360b21e2d206941c99b6b40ef011ea45059d4d9921d1102552ee",
+  "claims": [
+    {
+      "id": "claim_1d882e63b70e485fa8bbc77722d94dca",
+      "statement": "Os atos são jogados em ordem.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L11-L11",
+          "version": "repo-lines-v1:sha256:4e2e4f96b12b27cf2b0f10ca811ed118fe8b7c7c556ddcef59041254910e0ebc:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGUyZTRmOTZiMTJiMjdjZjJiMGYxMGNhODExZWQxMThmZThiN2M3YzU1NmRkY2VmNTkwNDEyNTQ5MTBlMGViYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGUyZTRmOTZiMTJiMjdjZjJiMGYxMGNhODExZWQxMThmZThiN2M3YzU1NmRkY2VmNTkwNDEyNTQ5MTBlMGViYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTQ1ZDk4ZmNlNjA2MmQzMmJkMWQ5Mjc3MTcxYzViNDQ3ODVlNTFjYWQ0Yzc5ZjljNjUwYmRkYWIxN2QxMTJkMyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOThhMzA0ZDkzMWFkN2EzZDVmNWYxNjM5NjI3MmQyZmIzZjc3YjVkZWY3YzNhZjZhMTUyMjNkZTg4ZTM1ZGJjMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_420801a200a445f18b59347268d5edea",
+      "statement": "A parede do começo quebra com o Spin Attack e esconde até quatro monitores, entre eles um Invincible.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L44-L44",
+          "version": "repo-lines-v1:sha256:810bb894c8092a5f0289e84307728c84fea23d9b6ba1be303e0b6954f4228391:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODEwYmI4OTRjODA5MmE1ZjAyODllODQzMDc3MjhjODRmZWEyM2Q5YjZiYTFiZTMwM2UwYjY5NTRmNDIyODM5MSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODEwYmI4OTRjODA5MmE1ZjAyODllODQzMDc3MjhjODRmZWEyM2Q5YjZiYTFiZTMwM2UwYjY5NTRmNDIyODM5MSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTg5YTdhYjkxNDA5YTA4NjBkMjk5ZjNhNzVjMWI3OWZmYWRlNjk1MTE4YzkyZTVjZTE0MzBmMjQ0NjMwMmQzYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzdjOWQxOTFhNTM5ODNlZWIyMjQ1MzQxNjg3NTdiMjE1ZjM0OWFhNDExMTcyMDViNmU0NGQ3MGM2ZjBmNmI3NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_556acb11b7854075876454c14027f05a",
+      "statement": "O anel gigante aparece no fim dos atos 1 e 2 das cinco primeiras zonas, com 50 anéis ou mais.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L29-L29",
+          "version": "repo-lines-v1:sha256:957cde31656ad991e1a9f1fac791364ab7c89393b7d4af7e1b822d3e3d5222bd:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU3Y2RlMzE2NTZhZDk5MWUxYTlmMWZhYzc5MTM2NGFiN2M4OTM5M2I3ZDRhZjdlMWI4MjJkM2UzZDUyMjJiZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTU3Y2RlMzE2NTZhZDk5MWUxYTlmMWZhYzc5MTM2NGFiN2M4OTM5M2I3ZDRhZjdlMWI4MjJkM2UzZDUyMjJiZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTU5OGRiYTMyZDA1ODViNDMwNDljOWMxYzE0NDE0NTJlNWEyNmIwOTUwZmQyODEwMTA4OWE3MTc1NjFhNTU3OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzY4NzNmOTU1OTg4MjAyNDZhOTU4YTAyZjMwNTA1ZDBlZjExNDM3MTQ3ZWY3MzYzNDkyNDlmYzE3Y2E1NWFlYiJ9"
+        },
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L30-L30",
+          "version": "repo-lines-v1:sha256:b929b72069b072be66e02b5fd29c10e19233e5b416fd51b8997714ad745a2875:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjkyOWI3MjA2OWIwNzJiZTY2ZTAyYjVmZDI5YzEwZTE5MjMzZTViNDE2ZmQ1MWI4OTk3NzE0YWQ3NDVhMjg3NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjkyOWI3MjA2OWIwNzJiZTY2ZTAyYjVmZDI5YzEwZTE5MjMzZTViNDE2ZmQ1MWI4OTk3NzE0YWQ3NDVhMjg3NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTY1ZWI2Y2Y2YjBlYzc3YWRmM2RjZjhlMDNhZjllZTc2Mjc3ZjJmY2NhMjdkYzllZWQzOThiMjllYmU2MjUyZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTA1Mzc2ZTQwOWMyY2EzMmZjNzQ2MGE5NjZhMjUwZjhhOTU5MTA4ZDE5YTNkYzAwODhjZmNmM2NkZDg2N2MxZiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

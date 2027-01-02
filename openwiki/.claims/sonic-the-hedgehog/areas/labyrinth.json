@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:27e21563819cb525311fda2fbff1243e409e1bab4faf8b0aa8f2f5a68a55734c",
+  "claims": [
+    {
+      "id": "claim_88808492d0fa4bb48dd9c6ee701015b7",
+      "statement": "Labyrinth Zone é a zona de ordem 4 do jogo.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-zonas.md#L22-L22",
+          "version": "repo-lines-v1:sha256:b83086e9aaaec0b36c44b67da0d704c2caef99bcc3a762d1308f97585d0bb9c0:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjgzMDg2ZTlhYWFlYzBiMzZjNDRiNjdkYTBkNzA0YzJjYWVmOTliY2MzYTc2MmQxMzA4Zjk3NTg1ZDBiYjljMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjgzMDg2ZTlhYWFlYzBiMzZjNDRiNjdkYTBkNzA0YzJjYWVmOTliY2MzYTc2MmQxMzA4Zjk3NTg1ZDBiYjljMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjEwMjIyN2I2OWE3MTM1MGZhN2ZjYjI5ZGY0NzNkZjY1ZGNhYTA5YzQ4YzNkNTU5NTUxZTg5OWFiZjUyOGY3MyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWViY2M2MWQ1MDFiZmIwZDgwMGZiNDY1N2VmMjBkODkzNzhjOTUwNjA4MzFlZjZkNGIzYTczZGY1Y2UyNjI2ZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_259207eb7cf4432c9b8cf8e133a882cf",
+      "statement": "O perigo principal da Labyrinth Zone: afogamento: debaixo d'água Sonic fica lento e sem ar.",
+      "evidence": [
+        {
+          "resource": "repo://knowledge/sources/sonic-wiki-itens-e-perigos.md#L26-L26",
+          "version": "repo-lines-v1:sha256:73e87820ab64a778560233ee46f0389805aab62576df5353202641e20ccb9703:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzNlODc4MjBhYjY0YTc3ODU2MDIzM2VlNDZmMDM4OTgwNWFhYjYyNTc2ZGY1MzUzMjAyNjQxZTIwY2NiOTcwMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzNlODc4MjBhYjY0YTc3ODU2MDIzM2VlNDZmMDM4OTgwNWFhYjYyNTc2ZGY1MzUzMjAyNjQxZTIwY2NiOTcwMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmE4N2JhZWI5ZDYxMzkyYTQzZWEwOThjZjY2MjgzN2RiZTAzMWI2ZjYzZTdmMzA2M2Y1NzYzNzA1Nzc5OWRlNiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODc5ZTJkZWYzYTY2MWNhNzkwMmFhYmI1MjZkOWEwNTAzZmRhMDg1YzViYzVkNDdkOGJmOTljZTBkYzYyZDEyZCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2027-01-02T00:00:51.208Z"
+  }
+}

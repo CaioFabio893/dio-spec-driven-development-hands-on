@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-16T19:04:57.823Z",
+  "updatedAt": "2027-01-02T00:01:00.800Z",
   "command": "update",
   "gitHead": "ec4ff419c2978d7075a7922e5792524cc6e4c0a8",
   "model": "host-agent/opencode",
-  "status": "complete",
+  "status": "interrupted",
   "language": "pt"
 }
