@@ -19,6 +19,51 @@ jobs:
       - run: npm test
       - run: npm run check:wiki
 
+  demo:
+    name: demo (${{ matrix.runtime }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        runtime: [podman, docker]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Deixar só o Docker
+        if: matrix.runtime == 'docker'
+        run: sudo rm -f "$(command -v podman)"
+      - name: Ligar o socket do Podman
+        if: matrix.runtime == 'podman'
+        run: systemctl --user start podman.socket
+      - name: Demo sobe o broker
+        shell: bash
+        run: |
+          timeout -k 10 300 npm run demo -- speed=5 | tee subida.log
+          npx tsx scripts/conferir-demo.ts super-mario-world casual subida.log
+          ${{ matrix.runtime }} ps --filter name=game-copilot-emqx --format '{{.Names}} {{.Image}}' | grep emqx
+      - name: Todas as fitas de todos os jogos
+        shell: bash
+        run: |
+          falhas=0
+          for arquivo in src/game/fitas/*/*.json; do
+            jogo=$(basename "$(dirname "$arquivo")")
+            fita=$(basename "$arquivo" .json)
+            echo "::group::$jogo/$fita"
+            timeout -k 10 120 npm run demo -- jogo="$jogo" fita="$fita" speed=5 broker=externo | tee demo.log \
+              || { echo "::error::$jogo/$fita: a demo falhou ou passou do tempo"; falhas=1; }
+            echo "::endgroup::"
+            npx tsx scripts/conferir-demo.ts "$jogo" "$fita" demo.log || falhas=1
+          done
+          exit "$falhas"
+      - name: Log do broker
+        if: failure()
+        run: ${{ matrix.runtime }} logs game-copilot-emqx
+
   world-advisor:
     runs-on: ubuntu-latest
     defaults:

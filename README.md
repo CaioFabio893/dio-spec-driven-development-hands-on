@@ -6,7 +6,7 @@ Assistente de gameplay: **telemetria de gameplay → barramento de eventos → m
 
 ## Como executar
 
-Requisitos: **Node 22+**, npm e **Podman com `podman compose`** (broker MQTT na porta 1883).
+Requisitos: **Node 22+**, npm e **Podman com `podman compose`** ou, na falta dele, **Docker com `docker compose`** (broker MQTT na porta 1883).
 
 ```bash
 npm install
@@ -26,7 +26,13 @@ Uma fita específica, acelerada (o recomendado para ver o loop do casual na Fore
 npm run demo -- fita=casual speed=2
 ```
 
-O broker também pode ser controlado à parte:
+Com um broker já rodando em `127.0.0.1:1883`, `broker=externo` pula a subida do container:
+
+```bash
+npm run demo -- jogo=sonic fita=completionist speed=5 broker=externo
+```
+
+O broker também pode ser controlado à parte (com Docker, use `docker compose` no lugar):
 
 ```bash
 npm run broker:up     # podman compose up -d
